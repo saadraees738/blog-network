@@ -1,0 +1,96 @@
+---
+title: 'ARTEX AI attack framework explained - what small businesses should check now'
+description: 'Microsoft says several threat groups abuse ARTEX, an AI agent attack framework. See what it reported and the account and web server checks to make.'
+status: published
+queueReason: ''
+publishDate: 2026-11-28
+lastVerified: 2026-11-28
+category: AI Safety
+author: saad-r
+heroImage: /images/site1/artex-ai-attack-framework-small-business-defences-cover.jpg
+heroAlt: 'AI-generated illustration of a glowing green shield and padlock in a dark aisle of server racks, with the title ARTEX AI attacks: what to check'
+imageCredit: 'Cover image generated with AI (FLUX.1 schnell via Cloudflare Workers AI); title and layout added by Stackbrook'
+affiliateLinks: false
+testedFirstHand: false
+quickAnswer: ARTEX is an AI agent framework that Microsoft says state-sponsored and money-driven attackers are abusing. Microsoft reports that it uses no new attack techniques but can move quickly. Small businesses should turn on multifactor authentication, block legacy sign-in, find and fix exposed web systems, keep secrets out of code and collect sign-in logs.
+sources:
+  - title: 'What defenders need to know about ARTEX (Microsoft Security Blog, 25 November 2026)'
+    url: https://www.microsoft.com/en-us/security/blog/2026/11/25/what-defenders-need-to-know-artex-agentic-ai-framework-threat-actors-abuse/
+    accessed: 2026-11-28
+  - title: 'AI-driven, large-scale nation-state campaign using ARTEX enables supply chain compromise (Microsoft Security Blog, 21 October 2026)'
+    url: https://www.microsoft.com/en-us/security/blog/2026/10/21/storm-0940-uses-artex-agentic-ai-connectwise-supply-chain-compromise/
+    accessed: 2026-11-28
+  - title: 'ARTEX abuse expands as cybercriminals target financial sector (Microsoft Security Blog, 6 November 2026)'
+    url: https://www.microsoft.com/en-us/security/blog/2026/11/06/artex-abuse-expands-as-cybercriminals-target-financial-sector/
+    accessed: 2026-11-28
+  - title: 'Security defaults in Microsoft Entra ID (Microsoft Learn)'
+    url: https://learn.microsoft.com/en-us/entra/fundamentals/security-defaults
+    accessed: 2026-11-28
+factCheck:
+  status: passed
+  reviewStatus: approved
+  notes: 'Drafted by Claude. One independent AI review round against the cited pages (REVISE with 14 findings - 1 high, 6 medium, 7 low - all applied; no second round). Not verified - all four Microsoft pages were read only partly through fetch-tool summaries, so hunting indicators and some details were left out and the copied-text check was partial; pricing of Microsoft Defender tools was not checked.'
+---
+
+On 25 November 2026, Microsoft Threat Intelligence published a guide for defenders about ARTEX, a framework that lets AI agents carry out parts of a cyberattack. You do not need to be a security specialist to act on it. Most of the useful steps are ordinary account and server hygiene, and this post sorts them for a small team. It is general information, not legal advice or a substitute for a security professional.
+
+*Disclosure: this post was drafted by Claude, an AI assistant made by Anthropic, and checked by a separate AI reviewer against the cited pages for figures, dates and wording. This is not a full human review. Microsoft sells security products that its articles recommend. Stackbrook did not test ARTEX or any product named here, and has no affiliate relationship with any company mentioned at the time of writing. The header image is AI-generated.*
+
+## What ARTEX is
+
+An agentic framework is software in which an AI model plans steps, runs tools, reads the results and chooses what to try next. According to Microsoft, a GitHub user published ARTEX as open source in July 2026 with a Chinese-language interface. The original developer removed the source in October, but copies made by others continue. In November, a company called ThreatBook claimed ownership and offered a commercial version.
+
+Microsoft says that as of November 2026 it has seen both state-sponsored and financially motivated groups using ARTEX. It names Storm-0940, Storm-3358, Onyx Sleet, Pearl Sleet, Crystal Typhoon and Salt Typhoon. These are Microsoft's own tracking names for groups of activity.
+
+The most useful sentence for a business owner is this one: "ARTEX does not introduce new attack techniques." The concern is pace. Microsoft says that, depending on how it is set up and how well the target is defended, ARTEX can get from early scouting to lasting, high-level access in minutes. It also says ARTEX does not try to hide its activity by default, and that patterns of behaviour are the most reliable way to spot it, because attackers can change details such as network addresses.
+
+## What Microsoft says has happened
+
+![Timeline of events Microsoft reported: July 2026 ARTEX open source release; as early as September Storm-0940 use targeting hundreds of organisations; October 10 to 14 a Storm-0940 password spray; October source removed and Storm-3358 targeting financial firms; November ownership claim and defender guide](/images/site1/artex-ai-attack-framework-small-business-defences-chart.svg)
+*Chart created by Stackbrook from the cited pages.*
+
+In a report dated 21 October, Microsoft described Storm-0940, which it calls a China-state aligned actor. It says that as early as September 2026 the group used ARTEX in attacks targeting hundreds of organisations, and that in several attacks it reached privileged cloud access less than 3 hours after first targeting.
+
+The same report describes password spraying (trying likely passwords against many accounts) run from Storm-0940 infrastructure. The passages we read do not say ARTEX ran this particular spray. Between 10 and 14 October, 327 accounts at eight organisations were targeted, producing more than 151,000 failed sign-ins and a peak of 2,900 failures a minute. Lockouts made up nearly 98% of that activity, and Microsoft observed no successful sign-in from it.
+
+That result does not mean every part of the campaign failed. Microsoft also assesses that Storm-0940 was behind a recently disclosed compromise involving a ConnectWise application used across many customer organisations, and says the group used ARTEX to attempt sign-ins to more than 2,250 tenants (separate Microsoft cloud directories). Microsoft cautions that finding an affected app, or even a successful sign-in, does not necessarily mean customer data was accessed or taken. It also says the activity did not come from a compromise of, or a flaw in, Microsoft's own systems or products.
+
+On 6 November, Microsoft added that Storm-3358, a financially motivated group, began targeting financial organisations with ARTEX in October, mainly in Southeast Asia, with a smaller number of large firms elsewhere. It says the group combined ARTEX with other automated tools, exploited weaknesses in internet-facing web applications and installed remote access malware.
+
+## What to check this week
+
+These steps come from Microsoft's recommendations, put in plain language. Microsoft's versions of several of them use its own products, such as its Azure firewall services, and some may need extra licences. Ask whoever manages your IT to confirm each one.
+
+**Sign-ins**
+
+- Require multifactor authentication (MFA), a second proof of identity, for everyone. Give administrators a phishing-resistant method.
+- Block legacy authentication, meaning older sign-in methods that cannot handle MFA properly.
+- Ban weak passwords and review your account lockout settings.
+
+**Anything exposed to the internet**
+
+- List your websites, remote access tools and servers, including forgotten ones, and fix exposed weaknesses first.
+- Put a web application firewall in front of web apps, tune it, then set it to block. Add rate limits and bot protection.
+- Run security software with tamper protection on every internet-facing server, Linux included.
+- Limit which outside destinations your web servers may contact.
+
+**Secrets, apps and records**
+
+- Remove passwords and API keys from code, replace any that leaked and turn on secret scanning where your code host offers it.
+- Give apps and service accounts only the access they need, and restrict who can approve new app permissions.
+- Watch for new credentials added to apps and new administrator roles.
+- Check that sign-in, audit, web server and firewall logs are actually being collected, because some are not collected by default.
+
+## If you use Microsoft 365 or Entra
+
+Microsoft's security defaults are a free baseline setting in Entra ID, the sign-in system behind its business cloud services. Its documentation says they require everyone to register for MFA, require it at every sign-in for listed administrator roles, prompt other users when Microsoft judges it necessary, require it for Azure management tools and block legacy authentication. Do not treat them as meeting every sign-in step above, such as phishing-resistant methods for administrators. They also block device code flow, a method that signs in a device using a code entered elsewhere. Check that nothing you rely on uses the blocked methods.
+
+New tenants have the setting on from creation, with a 24-hour grace period, and tenants created since 22 October 2019 might have it on too. Organisations with Entra ID P1 or P2 licences are told the defaults are probably not right for them; the finer-grained Conditional Access rules need at least P1. When switching the defaults on, Microsoft recommends revoking existing sign-in sessions. It also recommends two emergency administrator accounts, so set those up carefully. Check what your plan includes before assuming you have a tool named in the ARTEX guides.
+
+## If you used the affected ConnectWise apps
+
+Microsoft's 21 October report tells affected customers to keep the connections disabled until ConnectWise gives restoration guidance. Do not delete the enterprise apps as a first move, because that can lose evidence. Preserve sign-in and audit records, then review activity from at least 15 October, and extend the review of app (service principal) sign-ins back to 1 October where records exist. Check for added app credentials, new owners, permission approvals and role changes. Once evidence is saved, have an authorised responder remove confirmed unauthorised credentials, permissions and identities and rotate credentials. Do not delay containment while waiting for log exports. Match the apps by the application IDs in Microsoft's report, not by name alone, and check ConnectWise's current advisories, since guidance may have changed since October.
+
+## What we do not know
+
+We found no figure for how many small businesses were affected in what we could read. Parts of the longer articles were only available to us as summaries, so we left out details we could not read in full, including indicators used to hunt for intruders. Defenders should read the originals. Completing this list lowers risk but cannot guarantee that an attack will fail.
