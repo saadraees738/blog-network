@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" font-family="DejaVu Sans, Arial, sans-serif">
+<rect width="1200" height="630" fill="#ffffff"/>
+<text x="60" y="55" font-size="32" font-weight="bold" fill="#0f172a">Largest possible share at each end of the cost range</text>
+<rect x="60" y="82" width="20" height="20" fill="#1d4ed8"/><text x="90" y="99" font-size="20" fill="#334155">Sovereign provider (up to 80%)</text>
+<rect x="520" y="82" width="20" height="20" fill="#f59e0b"/><text x="550" y="99" font-size="20" fill="#334155">Other Canadian-based provider (up to 50%)</text>
+<rect x="120" y="180" width="380" height="340" fill="none" stroke="#94a3b8" stroke-dasharray="6 6"/>
+<text x="310" y="170" font-size="16" text-anchor="middle" fill="#64748b">dashed outline = full eligible cost</text>
+<rect x="145" y="248.0" width="160" height="272.0" rx="4" fill="#1d4ed8"/>
+<text x="225" y="284.0" font-size="23" font-weight="bold" text-anchor="middle" fill="#ffffff">$80,000</text>
+<rect x="335" y="350.0" width="160" height="170.0" rx="4" fill="#f59e0b"/>
+<text x="415" y="386.0" font-size="23" font-weight="bold" text-anchor="middle" fill="#111827">$50,000</text>
+<line x1="100" y1="520" x2="520" y2="520" stroke="#0f172a" stroke-width="2"/>
+<text x="310" y="554" font-size="23" font-weight="bold" text-anchor="middle" fill="#0f172a">Eligible cost $100,000</text>
+<rect x="690" y="180" width="380" height="340" fill="none" stroke="#94a3b8" stroke-dasharray="6 6"/>
+<text x="880" y="170" font-size="16" text-anchor="middle" fill="#64748b">dashed outline = full eligible cost</text>
+<rect x="715" y="248.0" width="160" height="272.0" rx="4" fill="#1d4ed8"/>
+<text x="795" y="284.0" font-size="23" font-weight="bold" text-anchor="middle" fill="#ffffff">$4 million</text>
+<rect x="905" y="350.0" width="160" height="170.0" rx="4" fill="#f59e0b"/>
+<text x="985" y="386.0" font-size="23" font-weight="bold" text-anchor="middle" fill="#111827">$2.5 million</text>
+<line x1="670" y1="520" x2="1090" y2="520" stroke="#0f172a" stroke-width="2"/>
+<text x="880" y="554" font-size="23" font-weight="bold" text-anchor="middle" fill="#0f172a">Eligible cost $5 million</text>
+<text x="60" y="602" font-size="16" fill="#475569">Stackbrook arithmetic from ISED rates, checked 28 Nov 2026. Each panel has its own scale. Actual funding is set in the offer.</text></svg>

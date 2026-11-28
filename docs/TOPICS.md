@@ -111,3 +111,4 @@ P76. published | Messaging Apps | WhatsApp scheduled messages how-to and Busines
 P77. published | AI 3D | World Labs Atlas explained, tools, credit costs and output rights (2026-11-28; World Labs announcement, release page, terms, Atlas docs + AMD completion release)
 P78. published | AI Hardware | llama.cpp benchmark dashboard for AMD Ryzen and Radeon explained (2026-11-28; ggml-org blog 26 Nov + Space, llama-bench README, community discussions 15021 and 10879, AMD spec pages, llama.app docs, v1.0.0 post; live dashboard numbers not read)
 P79. published | AI Safety | ARTEX AI agent attack framework, small-business checks (2026-11-28; Microsoft Security blogs 25 Nov, 6 Nov, 21 Oct + Entra security defaults docs; all read partly)
+P80. published | AI Business | Canada AI Compute Access Fund expansion and health call explained (2026-11-28; Canada.ca release 26 Nov + ISED program guide and program page)
