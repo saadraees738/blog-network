@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" font-family="Inter, Arial, sans-serif">
+<rect width="1200" height="630" fill="#ffffff"/>
+<text x="40" y="56" font-size="32" font-weight="700" fill="#0f172a">Zoom AI features by expected date</text>
+<text x="40" y="90" font-size="19" fill="#475569">Selected items from Zoom's 20 October 2026 announcements, read 29 November 2026</text>
+<path d="M60 160H1140" stroke="#94a3b8" stroke-width="6"/>
+<g fill="#2563eb"><circle cx="165" cy="160" r="14"/><circle cx="525" cy="160" r="18" fill="#d97706"/><circle cx="855" cy="160" r="14"/><circle cx="1055" cy="160" r="14"/></g>
+<g font-size="22" font-weight="700" fill="#0f172a" text-anchor="middle"><text x="165" y="132">November 2026</text><text x="525" y="132">December 2026</text><text x="855" y="132">January 2027</text><text x="1055" y="132">Q1 2027</text></g>
+<rect x="40" y="200" width="250" height="360" rx="12" fill="#eff6ff" stroke="#2563eb" stroke-width="2"/>
+<rect x="310" y="200" width="430" height="360" rx="12" fill="#fffbeb" stroke="#d97706" stroke-width="3"/>
+<rect x="760" y="200" width="190" height="360" rx="12" fill="#eff6ff" stroke="#2563eb" stroke-width="2"/>
+<rect x="970" y="200" width="190" height="360" rx="12" fill="#eff6ff" stroke="#2563eb" stroke-width="2"/>
+<g font-size="19" fill="#0f172a">
+<text x="58" y="240">Enriched notes*</text><text x="58" y="290">Customer Profiles</text><text x="58" y="340">Virtual Agent Kiosk</text>
+<text x="332" y="240" font-weight="700">Deepfake Risk Detection (paid add-on)</text><text x="332" y="285">Follow Meeting in My Notes</text><text x="332" y="330">Standalone My Notes mobile app</text><text x="332" y="375">Centralized AI Management</text><text x="332" y="420">Pose Correction</text><text x="332" y="465">Touch up my Voice</text>
+<text x="776" y="240">Compliance</text><text x="776" y="266">Manager for</text><text x="776" y="292">My Notes and</text><text x="776" y="318">Zoom Canvas</text>
+<text x="986" y="240">Custom AI</text><text x="986" y="266">guardrails</text><text x="986" y="320">Live Meeting</text><text x="986" y="346">AI Agent</text>
+</g>
+<text x="40" y="588" font-size="17" fill="#475569">Expected dates, not confirmed releases. *Zoom's product post puts transcript screen capture, a similar item, in December.</text><text x="40" y="614" font-size="17" fill="#475569">Not plotted: the new Zoom Chat experience, dated December 2026 in one Zoom release and Q1 2027 in another.</text>
+</svg>

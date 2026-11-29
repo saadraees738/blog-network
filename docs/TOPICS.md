@@ -119,3 +119,5 @@ P84. published | AI Explainers | ChatGPT Intelligent UI explained and how to get
 P85. published | Robots | ROBOTERA humanoid robots at China Post parcel numbers explained (2026-11-29; three ROBOTERA PR Newswire releases of 17, 19 and 26 Nov + Gasgoo and Interesting Engineering; company site had no readable body)
 P86. published | Online Safety | 1Password November 2026 security incident, what was copied and what to check (2026-11-29; 1Password blog 25 Nov + community thread + four support pages + BleepingComputer; SecurityWeek read, Register not relied on)
 P87. published | AI in Cars | Gemini Personal Intelligence in the car, eligibility and controls (2026-11-29; Google blog 20 Oct + four Gemini Apps Help pages + Cars with Google built-in help)
+
+P88. published | AI Meetings | Zoom AI features due December, deepfake detection and My Notes (2026-11-29; Zoomtopia posts of 20 Oct, May My Notes post, What's New, deepfake library page, My Notes product page and whitepaper)
