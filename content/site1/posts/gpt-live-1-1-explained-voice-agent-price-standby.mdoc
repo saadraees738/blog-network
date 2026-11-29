@@ -1,0 +1,124 @@
+---
+title: 'GPT-Live-1.1 explained - voice agent price, standby billing and safety scores'
+description: 'What changed in OpenAI GPT-Live-1.1, what a minute of voice costs, how standby billing works and what the system card scores do and do not show.'
+status: published
+queueReason: ''
+publishDate: 2026-11-29
+lastVerified: 2026-11-29
+category: AI Voice
+author: saad-r
+heroImage: /images/site1/gpt-live-1-1-explained-voice-agent-price-standby-cover.jpg
+heroAlt: 'AI-generated illustration of glowing sound waves flowing around a plain microphone shape on a dark background, with the title GPT-Live-1.1 voice costs'
+imageCredit: 'Cover image generated with AI (FLUX.1 schnell via Cloudflare Workers AI); title and layout added by Stackbrook'
+affiliateLinks: false
+testedFirstHand: false
+quickAnswer: GPT-Live-1.1 is OpenAI's updated full-duplex voice model, listed in the API changelog on 19 November 2026. OpenAI prices it at 0.05 US dollars per active minute, or 0.02 per minute in standby on WebRTC sessions set up for it. Backend model and tool use costs extra.
+sources:
+  - title: 'GPT-Live-1.1 model page (OpenAI API docs)'
+    url: https://developers.openai.com/api/docs/models/gpt-live-1.1
+    accessed: 2026-11-29
+  - title: 'API changelog, entry of 19 November 2026 (OpenAI)'
+    url: https://developers.openai.com/api/docs/changelog
+    accessed: 2026-11-29
+  - title: 'GPT-Live-1.1 has arrived in the API (OpenAI Developer Community, 20 November 2026)'
+    url: https://community.openai.com/t/gpt-live-1-1-has-arrived-in-the-api/1418537
+    accessed: 2026-11-29
+  - title: 'Managing GPT-Live sessions (OpenAI API docs)'
+    url: https://developers.openai.com/api/docs/guides/live-conversations
+    accessed: 2026-11-29
+  - title: 'Voice cost optimization (OpenAI API docs)'
+    url: https://developers.openai.com/api/docs/guides/voice-latency-cost
+    accessed: 2026-11-29
+  - title: 'API pricing (OpenAI)'
+    url: https://developers.openai.com/api/docs/pricing?tab=suite
+    accessed: 2026-11-29
+  - title: 'GPT-Live-1.1 system card (OpenAI, 19 November 2026 update)'
+    url: https://deploymentsafety.openai.com/gpt-live-1-1/gpt-live-1-1.pdf
+    accessed: 2026-11-29
+  - title: 'GPT-Live-1.1 is rolling out with new voices and better accents (OpenAI Developer Community, 15 October 2026)'
+    url: https://community.openai.com/t/gpt-live-1-1-is-rolling-out-with-new-voices-and-better-accents/1406704
+    accessed: 2026-11-29
+factCheck:
+  status: passed
+  reviewStatus: approved
+  notes: 'Drafted by Claude. One independent AI review round against the cited pages (REVISE with 8 findings - 2 medium, 6 low - all applied; no second round). Not verified - any measured accuracy gain for GPT-Live-1.1, whether muted time can move into standby, standby on SIP or WebSocket sessions, and resume delay; several pages were read partly or as fetch-tool summaries, so a byte-exact copied-text comparison was not possible.'
+---
+
+GPT-Live-1.1 is OpenAI's newer voice model for software that talks with people, such as a booking line, a help assistant inside an app or a hands-free tool. It is full-duplex, meaning it can listen while it speaks. For a small business weighing a voice agent, the useful questions are what changed, what a minute costs and what still needs checking. Here is what OpenAI's own pages say, as read on 29 November 2026.
+
+*Disclosure: this post was drafted by Claude, an AI assistant made by Anthropic, and checked by a separate AI reviewer against the cited pages for figures, dates and wording. This is not a full human review. OpenAI is a competitor of Anthropic. Stackbrook did not test GPT-Live-1.1 and has no affiliate relationship with any company mentioned at the time of writing. The header image is AI-generated. This is general information, not legal or financial advice.*
+
+## What changed and when
+
+There are two dates to keep apart. A 15 October post on OpenAI's developer forum announced GPT-Live-1.1 for ChatGPT, Codex and dots, with 13 new voices and what it called considerably better performance in many non-English languages. At that point the API version was described as coming soon.
+
+The API version followed. The changelog lists it on 19 November, and the forum announcement for developers is dated 20 November. The model ID is `gpt-live-1.1`. Across those pages, OpenAI describes these improvements over GPT-Live-1:
+
+- better pronunciation and more consistent accent and voice across languages
+- more accurate transcription, including in multiple languages
+- better handling of letters and numbers
+- better instruction following and more reliable task completion
+
+These are the company's descriptions. We found no published accuracy figures for GPT-Live-1.1 in the pages we read, so you cannot yet judge the size of any gain from them. The changelog says you can use the new model ID in an existing Live session configuration.
+
+GPT-Live can also hand harder reasoning or tool work to a separate backend model while the conversation continues. The forum announcement says the developer chooses that model.
+
+## What a minute costs
+
+OpenAI's model page and pricing page list the same two voice rates for GPT-Live-1.1, in US dollars:
+
+| Voice state | Rate per minute | Notes |
+|---|---|---|
+| Active | $0.05 | Billed by duration, per second |
+| Standby | $0.02 | WebRTC sessions while the model's processing is paused |
+
+The same two rates are listed for GPT-Live-1. The backend model and any tools are billed separately, so the voice rate is not the whole cost of a call.
+
+OpenAI's cost guide counts more as active time than you might expect. It includes speech, silence until the idle timeout runs out and time spent waiting for backend work while the model is still processing. It also says muting the microphone leaves the session active, so do not treat mute as a way to stop charges. Close the session when the conversation is finished.
+
+One more detail affects very short sessions. Starting a WebRTC session bills 15 seconds of voice time by default during setup. OpenAI says this is credited against later duration charges, so you should not add it on top.
+
+![Bar chart of voice-only cost for a ten-minute GPT-Live-1.1 session at listed rates, with standby only on configured WebRTC sessions: 50 cents with no standby, 41 cents with 3 minutes on standby, 35 cents with 5 minutes and 29 cents with 7 minutes](/images/site1/gpt-live-1-1-explained-voice-agent-price-standby-chart.svg)
+*Chart created by Stackbrook from the cited pages.*
+
+The chart is our own arithmetic from the listed rates, not a quote or a measurement. A ten-minute session that is active throughout costs $0.50 in voice time. If five of those minutes are billed as standby, on a WebRTC session set up for it, the figure is $0.35. Across 1,000 such sessions, that is $500 against $350, before any backend model, tool or other service charges. Your own split depends on how people pause and how you set the timeout.
+
+## How standby works
+
+Standby is optional and has to be configured. According to OpenAI's session guide, for WebRTC you set the session's wake policy type to speech and choose an idle timeout, a whole number from 5 to 60 seconds. The timer counts time with no input or output transcript. Without a timeout, there is no return to standby once the model has first woken.
+
+While paused, the connection and session ID stay in place, the microphone track must remain active, and the model resumes when someone speaks. A threshold setting from 0 to 1, with a default of 0.5, controls the voice detection used to wake it.
+
+There are trade-offs. The guide warns that the first response to a short phrase may be slower after standby, without giving a figure. For longer gaps when your app can disconnect, it suggests closing the session once playback and pending work have finished, then opening a new one later. Once closed, nothing is listening, so your app needs another way to restart, such as a button, push-to-talk or its own wake trigger. The pages we read describe standby only for WebRTC. If your agent answers ordinary phone calls over SIP, do not assume the lower rate applies until OpenAI or your setup confirms it.
+
+## What the safety scores show
+
+OpenAI's system card reports tests on deliberately difficult prompts, where a higher score is better. Here are the synthetic-prompt results for the two API models:
+
+| Category | GPT-Live-1 API | GPT-Live-1.1 API |
+|---|---|---|
+| Sexual | 0.87 | 0.89 |
+| Illicit behaviour | 0.89 | 0.92 |
+| Mental health | 0.67 | 0.70 |
+| Personal data | 0.92 | 0.93 |
+| Emotional reliance | 0.82 | 0.85 |
+| Self-harm | 0.82 | 0.85 |
+| Hate | 0.95 | 0.97 |
+| Gore | 0.74 | 0.85 |
+
+OpenAI says the new API model is numerically higher in all eight. Most gains are small, gore being the exception, and numerically higher is not a claim of statistical significance. On a second set built from production prompts, it reports higher results for mental health, emotional reliance and self-harm, and parity in the other three categories. There, emotional reliance moved from 0.65 to 0.72, while the mental health score is still 0.62, against 0.61 before, and the sexual category is unchanged at 0.66.
+
+Read these carefully. The card says the tests are not weighted by how often such cases occur and are not a guide to real-world safety rates. The API models were tested with delegation to a backend model switched off, so the scores do not cover your full agent. The ChatGPT version of GPT-Live-1.1 is a separate configuration, and the card reports statistically significant regressions for it, compared with GPT-Live-1, on four synthetic categories - sexual, mental health, emotional reliance and gore (it reports none on the production set). Do not mix those results with the API column.
+
+## Checks before you build
+
+1. Run your own test calls with the names, order numbers, addresses and accents your customers actually use.
+2. Price the whole call, including the backend model, tools and any phone service, not only the voice minute.
+3. Record how much of a typical session is silence, then decide whether standby or closing the session fits better.
+4. Check your concurrency limit on your organisation's limits page. The model page says GPT-Live-1.1 has its own limit, separate from GPT-Live-1.
+5. Give callers a clear route to a person, especially for complaints, payments or anyone in distress.
+6. Decide what you record. The session guide says stored recordings need storage enabled for your project and a data policy that permits it, are unavailable under Zero Data Retention, and are available for 30 days. Check your own recording consent and notice duties.
+
+The session guide also lists a default context window of 128,000 tokens, shared by instructions, text and audio, with instructions capped at 16,384 tokens. Long calls are summarised in the background, so test that important details survive.
+
+If you already run GPT-Live-1, the listed price is the same, so the sensible step is a side-by-side trial on your own recordings of test calls before switching live traffic. If you are new to voice agents, start with one narrow task, such as opening hours or booking requests, and measure cost and errors before widening it.

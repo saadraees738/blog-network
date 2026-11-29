@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" font-family="Inter, Arial, sans-serif">
+<rect width="1200" height="630" fill="#ffffff"/>
+<text x="60" y="70" font-size="36" font-weight="700" fill="#101828">Voice cost of one 10-minute GPT-Live-1.1 session</text>
+<text x="60" y="110" font-size="22" fill="#475467">At $0.05 per active minute and $0.02 per standby minute. Stackbrook arithmetic.</text>
+<text x="60" y="195" font-size="24" font-weight="600" fill="#101828">No standby</text>
+<text x="60" y="223" font-size="18" fill="#475467">10 active, 0 standby</text>
+<rect x="300" y="165" width="660" height="66" rx="8" fill="#0f766e"/>
+<text x="978" y="208" font-size="30" font-weight="700" fill="#101828">$0.50</text>
+<text x="60" y="291" font-size="24" font-weight="600" fill="#101828">3 min standby</text>
+<text x="60" y="319" font-size="18" fill="#475467">7 active, 3 standby</text>
+<rect x="300" y="261" width="541" height="66" rx="8" fill="#0f766e"/>
+<text x="859" y="304" font-size="30" font-weight="700" fill="#101828">$0.41</text>
+<text x="60" y="387" font-size="24" font-weight="600" fill="#101828">5 min standby</text>
+<text x="60" y="415" font-size="18" fill="#475467">5 active, 5 standby</text>
+<rect x="300" y="357" width="462" height="66" rx="8" fill="#0f766e"/>
+<text x="780" y="400" font-size="30" font-weight="700" fill="#101828">$0.35</text>
+<text x="60" y="483" font-size="24" font-weight="600" fill="#101828">7 min standby</text>
+<text x="60" y="511" font-size="18" fill="#475467">3 active, 7 standby</text>
+<rect x="300" y="453" width="383" height="66" rx="8" fill="#0f766e"/>
+<text x="701" y="496" font-size="30" font-weight="700" fill="#101828">$0.29</text>
+<text x="60" y="590" font-size="19" fill="#475467">Standby rate: configured WebRTC sessions only. Excludes backend and tool charges. Rates read 29 November 2026.</text>
+</svg>

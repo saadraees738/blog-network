@@ -114,3 +114,4 @@ P79. published | AI Safety | ARTEX AI agent attack framework, small-business che
 P80. published | AI Business | Canada AI Compute Access Fund expansion and health call explained (2026-11-28; Canada.ca release 26 Nov + ISED program guide and program page)
 P81. published | AI Models | Mistral Large 4 open weights, licence, hardware and API price (2026-11-29; two Mistral posts + docs model and pricing pages + Hugging Face card, LICENSE, blog and Unsloth GGUF page)
 P82. published | AI Browsers | Firefox Smart Window explained, models, privacy, form filling and how to block it (2026-11-29; Mozilla blog posts of 18 Aug, 16 Sep and 27 Oct + Mistral post + five Mozilla Support pages; Mozilla Connect France thread unfetchable)
+P83. published | AI Voice | GPT-Live-1.1 price, standby billing and system card scores explained (2026-11-29; OpenAI model, pricing, changelog and two guide pages, system card, two OpenAI community posts)
