@@ -118,3 +118,4 @@ P83. published | AI Voice | GPT-Live-1.1 price, standby billing and system card 
 P84. published | AI Explainers | ChatGPT Intelligent UI explained and how to get simpler answers (2026-11-29; two OpenAI Help Center articles + OpenAI announcement of 7 Oct; both ChatGPT release-notes pages unreadable)
 P85. published | Robots | ROBOTERA humanoid robots at China Post parcel numbers explained (2026-11-29; three ROBOTERA PR Newswire releases of 17, 19 and 26 Nov + Gasgoo and Interesting Engineering; company site had no readable body)
 P86. published | Online Safety | 1Password November 2026 security incident, what was copied and what to check (2026-11-29; 1Password blog 25 Nov + community thread + four support pages + BleepingComputer; SecurityWeek read, Register not relied on)
+P87. published | AI in Cars | Gemini Personal Intelligence in the car, eligibility and controls (2026-11-29; Google blog 20 Oct + four Gemini Apps Help pages + Cars with Google built-in help)

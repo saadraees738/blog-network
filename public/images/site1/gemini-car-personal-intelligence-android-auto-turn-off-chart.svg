@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" font-family="Inter, Arial, sans-serif">
+<rect width="1200" height="630" fill="#ffffff"/>
+<defs><marker id="a" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0 0L10 5L0 10z" fill="#475569"/></marker></defs>
+<text x="40" y="56" font-size="32" font-weight="700" fill="#0f172a">Can Gemini personalize answers in your car?</text>
+<text x="40" y="90" font-size="19" fill="#475569">Based on Google's 20 October 2026 post and Gemini Apps Help, read 29 November 2026</text>
+<g fill="#eff6ff" stroke="#2563eb" stroke-width="2">
+<rect x="40" y="130" width="330" height="170" rx="12"/><rect x="435" y="130" width="330" height="170" rx="12"/><rect x="830" y="130" width="330" height="170" rx="12"/>
+</g>
+<g font-size="21" fill="#0f172a">
+<text x="60" y="166" font-weight="700">1. Your account</text><text x="60" y="204">Personal Google Account</text><text x="60" y="234">Age 18 or over</text><text x="60" y="264">No work, school or supervised</text>
+<text x="455" y="166" font-weight="700">2. Your location</text><text x="455" y="204">Not offered in the EEA,</text><text x="455" y="234">Switzerland, the UK</text><text x="455" y="264">or Nigeria</text>
+<text x="850" y="166" font-weight="700">3. Your choice</text><text x="850" y="204">Keep Activity (or History) on</text><text x="850" y="234">You connect the apps</text><text x="850" y="264">Off until you opt in</text>
+</g>
+<g stroke="#475569" stroke-width="3" fill="none" marker-end="url(#a)"><path d="M370 215H430"/><path d="M765 215H825"/><path d="M995 300V345H320V385"/><path d="M880 345V385"/></g>
+<text x="600" y="332" font-size="19" text-anchor="middle" fill="#475569">Then it depends on the kind of car system</text>
+<rect x="40" y="392" width="545" height="150" rx="12" fill="#ecfdf5" stroke="#059669" stroke-width="2"/>
+<rect x="615" y="392" width="545" height="150" rx="12" fill="#fffbeb" stroke="#d97706" stroke-width="2"/>
+<g font-size="21" fill="#0f172a">
+<text x="62" y="430" font-weight="700">Android Auto (runs from your phone)</text><text x="62" y="470">Rollout started 20 October 2026</text><text x="62" y="504">for eligible accounts</text>
+<text x="637" y="430" font-weight="700">Cars with Google built-in</text><text x="637" y="470">Announced for the coming months</text><text x="637" y="504">as of 20 October 2026</text>
+</g>
+<text x="40" y="592" font-size="18" fill="#475569">Rollouts are gradual and availability varies. Passing these checks does not guarantee the feature has reached you.</text>
+</svg>
