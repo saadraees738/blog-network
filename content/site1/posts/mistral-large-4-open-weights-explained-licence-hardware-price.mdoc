@@ -1,0 +1,125 @@
+---
+title: 'Mistral Large 4 open weights - licence, hardware and price'
+description: 'Mistral Large 4 can now be downloaded. See the licence conditions, listed file sizes and server needs, API prices, benchmark claims and open questions.'
+status: published
+queueReason: ''
+publishDate: 2026-11-29
+lastVerified: 2026-11-29
+category: AI Models
+author: saad-r
+heroImage: /images/site1/mistral-large-4-open-weights-explained-licence-hardware-price-cover.jpg
+heroAlt: 'AI-generated illustration of a glowing network of nodes and a padlock shape above a row of generic server racks'
+imageCredit: 'Cover image generated with AI (FLUX.1 schnell via Cloudflare Workers AI); title and layout added by Stackbrook'
+affiliateLinks: false
+testedFirstHand: false
+quickAnswer: Mistral Large 4, a model of about 1 trillion parameters, is available to download under the Mistral Ecosystem Open-Weight License. Internal use that does not make the model or its derivatives available to third parties is exempt from the extra condition on offering it as a service. It is far too large for an ordinary office PC - the smallest version of the full model in Unsloth's GGUF list is 233 GB. Mistral's API price, as read on 29 November 2026, is 0.70 US dollars per million input tokens and 2.10 per million output tokens.
+sources:
+  - title: 'Mistral Large 4 (Le Chonk) is now open weight (Mistral AI)'
+    url: https://mistral.ai/news/mistral-large-4-oss/
+    accessed: 2026-11-29
+  - title: 'Introducing Mistral Large 4 (Mistral AI, 6 October 2026)'
+    url: https://mistral.ai/news/mistral-large-4/
+    accessed: 2026-11-29
+  - title: 'Mistral Large 4 model page (Mistral Docs)'
+    url: https://docs.mistral.ai/models/mistral-large-4-0
+    accessed: 2026-11-29
+  - title: 'API pricing (Mistral Docs)'
+    url: https://docs.mistral.ai/inference/pricing
+    accessed: 2026-11-29
+  - title: 'Mistral-Large-4-1T-A52B model card (Hugging Face)'
+    url: https://huggingface.co/mistralai/Mistral-Large-4-1T-A52B
+    accessed: 2026-11-29
+  - title: 'Mistral Ecosystem Open-Weight License file (Hugging Face)'
+    url: https://huggingface.co/mistralai/Mistral-Large-4-1T-A52B/blob/main/LICENSE
+    accessed: 2026-11-29
+  - title: 'Welcome Le Chonk - Mistral Large 4 on Hugging Face (29 October 2026)'
+    url: https://huggingface.co/blog/mistral-large4
+    accessed: 2026-11-29
+  - title: 'unsloth/Mistral-Large-4-1T-A52B-GGUF file list (Hugging Face)'
+    url: https://huggingface.co/unsloth/Mistral-Large-4-1T-A52B-GGUF
+    accessed: 2026-11-29
+factCheck:
+  status: passed
+  reviewStatus: approved
+  notes: 'Drafted by Claude. One independent AI review round against the eight cited pages (REVISE with 15 findings, none high - the 13 requiring text changes were applied; one note on docs-page modality icons and one process note needed none; no second round). Not verified - the open-weight announcement showed no publication date; the technical report was not read; benchmarks were not reproduced; no official total memory figure for the FP8 or NVFP4 versions was found; pages were read as fetch-tool extracts, so a full-text overlap check was not possible.'
+---
+
+Mistral Large 4, which the company also calls Le Chonk, is now an open-weight model: you can download the files and run them on hardware you control. For most small businesses the useful questions are what the licence allows, whether you could host it at all, and what it costs to use through Mistral instead. Details are as read on 29 November 2026.
+
+*Disclosure: this post was drafted by Claude, an AI assistant made by Anthropic, and checked by a separate AI reviewer against the cited pages for figures, dates and wording. This is not a full human review. Mistral develops AI models and competes with Anthropic. Stackbrook did not download or test the model and has no affiliate relationship with any company mentioned at the time of writing. The header image is AI-generated. This is general information, not legal or financial advice.*
+
+## What was released
+
+Mistral announced a public preview on 6 October 2026 and said the weights would follow at the end of that month. Hugging Face published its welcome post for the model on 29 October. Mistral's open-weight announcement says the final version had three more weeks of reinforcement learning after the preview.
+
+The headline facts from Mistral and Hugging Face pages:
+
+- About 1 trillion parameters in total. The active count per token is given as 52 billion, or 49 billion when embeddings and output layers are left out.
+- A context window of 1 million tokens.
+- Text and image input, with text output, according to the model card.
+- Three reasoning levels: low, medium and high, with high as the default.
+- Mistral says it is fluent in more than 160 languages, including all official EU languages. The Hugging Face repository tag lists 39, so check your own language before relying on it.
+- Mistral says it trained the model from scratch on its own infrastructure in Europe.
+
+## What the licence allows
+
+The weights come under the Mistral Ecosystem Open-Weight License, which describes itself as a modified MIT licence. It permits use, copying, changes, further training, distribution and sale, free of charge. It is provided as is, with no warranty. Copies, or substantial portions, must keep the copyright and permission notice.
+
+The condition to read closely covers "Model as a Service". If you or an affiliate run that kind of business, you need a separate commercial licence from Mistral before using the model, or a version derived from it, for any commercial purpose. The licence defines the service as giving third parties access to the model, or a derivative of it, for inference or further training, for example through an API or hosted endpoint, where they get meaningful control over inputs, parameters or training data.
+
+The definition leaves out end-user products where the model's abilities are built solely into specific features or harnesses, and services that merely pass requests to models hosted by others. The licence also says the condition does not apply to internal use that keeps the model away from third parties, or to use through Mistral's official products. We found no user or revenue threshold in the file. If your product sits near that line, ask Mistral or a lawyer before launch.
+
+## Can you run it yourself?
+
+Probably not on equipment a small office already owns. Unsloth publishes compressed versions in the GGUF format, and even these are very large. The chart shows a selection of the listed sizes.
+
+![Dot plot of listed Mistral Large 4 GGUF file sizes rising from 233 GB for the smallest 1-bit file to 1.12 TB for Q8_0](/images/site1/mistral-large-4-open-weights-explained-licence-hardware-price-chart.svg)
+*Chart created by Stackbrook from the cited pages. It shows file sizes, not memory in use.*
+
+| Setup described | Source | What it says |
+|---|---|---|
+| 1-bit file, 233 GB | Unsloth | Fits on a device with 256 GB of RAM |
+| 2-bit files, 302 to 378 GB | Unsloth | For 384 to 512 GB of memory |
+| 2-bit files on one Apple Silicon Ultra | Hugging Face post (llama.cpp team's files) | Runs with 512 GB of unified memory |
+| FP8 weights, hosted endpoint | Hugging Face | Eight NVIDIA H200 GPUs, context up to 131K tokens |
+
+The two pages cover different file sets. Of the llama.cpp team's files listed in the Hugging Face post, the post says the 2-bit ones run on one 512 GB Apple Silicon Ultra and the others need distributed inference. It does not cover Unsloth's 1-bit files. The 16-bit BF16 version in Unsloth's list, at 2.1 TB, is not plotted. Our general caution, not a finding from these pages, is that a file which only just fits leaves little room for the operating system and conversation context, and heavy compression can change output quality.
+
+Speed is the other limit. The Hugging Face post reports about 15 tokens per second of generation for a Q2_K file on one M3 Ultra. On the eight-GPU endpoint it reports about 65 tokens per second for a single request. On four RTX 6000 Pro cards, the post reports a 2-bit file slowing from about 30 tokens per second at short context to 3 at long context. These are the publishers' measurements, and the endpoint example uses a context far below the 1 million maximum.
+
+## What it costs through the API
+
+You can skip the hardware and pay per use. Mistral's announcement, model page and pricing table agree on these figures, in US dollars per million tokens, as read on 29 November 2026:
+
+| Token type | Price per million tokens |
+|---|---|
+| Input | $0.70 |
+| Cached input | $0.07 |
+| Output | $2.10 |
+
+As an illustration using our own arithmetic, a job with 2 million uncached input tokens and 500,000 output tokens would cost $1.40 plus $1.05, or $2.45 before tax or any surcharge. The pricing page shows a 10 percent surcharge for regional inference on supported models, and the text we read did not say whether Large 4 is one of them.
+
+Mistral also lists access through Mistral Studio, OpenRouter, Microsoft Foundry and NVIDIA endpoints. Prices through other providers may differ, and we did not check them.
+
+## How to read the benchmark claims
+
+Mistral's announcement for the final weights reports 48 percent on the Artificial Analysis Coding Agent Index, effectively tied with GLM-5.3. It also reports using 47 percent fewer tokens per task on average, though the text we read does not state the comparison baseline explicitly. It reports 41 percent on Terminal-Bench 4.0, up 13 points from the preview. These figures are presented by the maker. On its Terminal-Bench 4.0 chart, the preview result is marked as self-reported.
+
+Watch for preview numbers. The Hugging Face welcome post quotes figures such as 28.3 percent on Terminal-Bench 4.0 and 93.3 percent attack resistance on the B3 agent security test, which match the preview. Mistral's final announcement gives 41 percent and 97.1 percent. Compare like with like, then try the model on your own tasks.
+
+## Safety points
+
+Mistral reports a 96.6 percent average refusal rate on malicious cyber requests across the test prompts it chose. It also says it monitored cybersecurity use in live traffic after the preview. It observed the model refusing black-box attacks against live targets, but still sees "potential for uplift to conduct real attacks" and is modifying its safeguards. A separate cybersecurity variant is in preview only for vetted partners.
+
+Downloading open weights moves responsibility to you. If you host the model, decide who can reach it, what data goes in, and what it is allowed to do through any connected tools.
+
+## What a small business can do now
+
+1. Try the API on a few non-sensitive tasks and record quality and token use.
+2. Compare that bill with the cost of hardware able to hold at least hundreds of gigabytes.
+3. Read the licence file yourself, especially if customers will reach the model through your service.
+4. Check Mistral's data terms before sending customer information. We did not review them for this post.
+
+## What we could not confirm
+
+The fetched text of the open-weight announcement showed no publication date. We did not read the technical report, run the model, or check benchmark results independently. We found no official total memory figure for the full FP8 or NVFP4 versions.
