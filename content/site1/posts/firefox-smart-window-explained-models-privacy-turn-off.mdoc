@@ -1,0 +1,128 @@
+---
+title: 'Firefox Smart Window explained - AI models, privacy and how to turn it off'
+description: 'Who can use the Firefox Smart Window beta, the three built-in AI models, what Mozilla says happens to your chats, and how to block the feature.'
+status: published
+queueReason: ''
+publishDate: 2026-11-29
+lastVerified: 2026-11-29
+category: AI Browsers
+author: saad-r
+heroImage: /images/site1/firefox-smart-window-explained-models-privacy-turn-off-cover.jpg
+heroAlt: 'AI-generated illustration of a blank browser window with a glowing orb and small floating message tiles, with the title Firefox Smart Window, explained'
+imageCredit: 'Cover image generated with AI (FLUX.1 schnell via Cloudflare Workers AI); title and layout added by Stackbrook'
+affiliateLinks: false
+testedFirstHand: false
+quickAnswer: Smart Window is an optional AI window in desktop Firefox, in early beta. Mozilla lists it for the US and Canada from Firefox 150 and France from Firefox 155, in US or Canadian English or French, with a Mozilla account required. To block it, open Settings, then AI controls, and set Smart Window to Blocked.
+sources:
+  - title: 'Smart Window: Finish what you start online (Mozilla blog, 18 August 2026, updated 16 September 2026)'
+    url: https://blog.mozilla.org/en/firefox/firefox-smart-window/
+    accessed: 2026-11-29
+  - title: 'Smart Window adds new form filling and page watching features (Mozilla blog, 27 October 2026)'
+    url: https://blog.mozilla.org/en/firefox/skip-the-busywork-with-smart-window/
+    accessed: 2026-11-29
+  - title: 'Mozilla and Mistral partnership announcement (Mozilla blog, 16 September 2026)'
+    url: https://blog.mozilla.org/en/firefox/mozilla-mistral-partnership/
+    accessed: 2026-11-29
+  - title: 'Mistral and Mozilla announcement (Mistral AI, 16 September 2026)'
+    url: https://mistral.ai/news/mistral-x-mozilla/
+    accessed: 2026-11-29
+  - title: 'Get started with Smart Window (Mozilla Support)'
+    url: https://support.mozilla.org/en-US/kb/smart-window
+    accessed: 2026-11-29
+  - title: 'Model choices in Smart Window (Mozilla Support, updated 19 October 2026)'
+    url: https://support.mozilla.org/en-US/kb/smart-window-models
+    accessed: 2026-11-29
+  - title: 'Memories in Smart Window (Mozilla Support)'
+    url: https://support.mozilla.org/en-US/kb/smart-window-memories
+    accessed: 2026-11-29
+  - title: 'Is Smart Window safe and private (Mozilla Support)'
+    url: https://support.mozilla.org/en-US/kb/smart-window-safety
+    accessed: 2026-11-29
+  - title: 'Custom Models in Smart Window (Mozilla Support)'
+    url: https://support.mozilla.org/en-US/kb/smart-window-byom
+    accessed: 2026-11-29
+factCheck:
+  status: passed
+  reviewStatus: approved
+  notes: 'Drafted by Claude. One independent AI review round against the cited pages (REVISE with 11 findings - 1 high, 4 medium, 6 low - all applied, including adding the 27 October form filling and page watching post; no second round). Not verified - the daily chat limit number, how the data opt-in works, retention for page watching tasks, search query routing, and any UK or German launch; the model page shows two model sets without saying which applies; pages were read through fetch tools, so a byte-exact copied-text comparison was not possible.'
+---
+
+Smart Window is Mozilla's attempt to put an AI assistant inside Firefox without making it the only way to browse. It is a separate kind of window that you open when you want help, next to the ordinary one. If you have seen it mentioned, or found the option in your menu, here is what Mozilla's own pages say about it, as read on 29 November 2026.
+
+*Disclosure: this post was drafted by Claude, an AI assistant made by Anthropic, and checked by a separate AI reviewer against the cited pages for figures, dates and wording. This is not a full human review. Companies named here, including Google, Alibaba, Mistral AI and OpenAI, offer AI models that compete with Anthropic's. Stackbrook did not test Smart Window and has no affiliate relationship with any company mentioned at the time of writing. The header image is AI-generated. This is general information, not legal or financial advice.*
+
+## What Smart Window does
+
+Mozilla's help page describes an optional window with a built-in assistant. It can summarise pages, compare information, make recommendations and help plan tasks using the tabs you have open. The page you are on is used as context in the sidebar, and you can add other tabs with the plus button or by typing @.
+
+It also searches the web on its own when needed, through Exa, which Mozilla names as its search partner. Mozilla's August product post, updated in September, says answers can show their sources. It also lists suggested tab groups, spotting and closing duplicate tabs, and visual previews of pages from your history. You can ask in plain language for tabs to be grouped or closed.
+
+The limits matter just as much. According to the help page, the assistant cannot click buttons, fill in forms, buy things, book trips, change settings or sign in to websites. A newer Mozilla post, covered next, adds a separate form-filling feature that the help page's list does not reflect.
+
+## New since October: form filling and page watching
+
+On 27 October, Mozilla announced two additions to the desktop beta. Both are listed for English in the United States and Canada only, with more markets due in the coming months.
+
+- **Fill from sources.** Click into a form field. If the form has at least four text fields Smart Window can help with, this option appears. You pick the tabs it should draw from, then review and edit the suggestions. It does not submit the form. Drop-down menus and PDF forms are not supported yet.
+- **Page watching.** Type /watch in the chat, describe the change you want, add up to five pages and choose daily or weekly checks. You can have up to 15 active tasks. Checks run only while the browser is open. Tasks pause after 60 days without a matching change, and checking stops if 90 days pass without one.
+
+Form filling shares information from your selected source pages with Gemini 3.1 Flash Lite, and Mozilla says the generated fill data is not saved. Page watching uses a Qwen model to spot matching changes. The post names those models for these features and says your chosen chat model stays the same. The post does not say what is retained for watch tasks.
+
+## Who can get it
+
+This is an early beta for desktop Firefox, and you need a Mozilla account. The help page lists the United States and Canada starting with Firefox 150, and France starting with Firefox 155, with a waitlist available. It also says the feature is currently only for users on US English, Canadian English and French.
+
+Mozilla's 16 September updates announced the French rollout. On the same day, Mistral wrote that the United Kingdom and Germany were expected to follow later in 2026. Mozilla's partnership announcement only mentions more European expansion later in the year, without naming countries. We found no page that confirms a UK or German launch, so treat those as expected, not available.
+
+## How to open it, or block it
+
+To try it, open the Firefox menu and choose New Smart Window. You can also switch an ordinary window through the same menu, and your tabs stay open. From Firefox 151.0.2, once you have finished setup, you can make it your default in Settings, then AI Controls, then Smart Window settings.
+
+To keep it off:
+
+1. Open Settings.
+2. Go to AI controls.
+3. Set Smart Window to Blocked.
+
+The help page also mentions a broader Block AI enhancements control in the same area, which blocks Smart Window too.
+
+## Which AI models answer you
+
+Mozilla's model page, updated 19 October, shows two different sets of models, in both its tables and its question and answer section. We found no note saying which applies when. The older set names Gemini 2.5 or 3.1 Flash Lite, a Qwen3 235B model and OpenAI's gpt-oss-120B. Below is the newer set, which includes the Mistral Small 4 model announced in September, and there is also an option to bring your own. You pick a model on first use, can change the default in Smart Window settings under Assistant model, and can switch for a single chat from the model selector.
+
+| Choice | Model | Maker | Hosted by |
+|---|---|---|---|
+| Fast | Gemini 3.1 Flash Lite | Google | Google Cloud |
+| Flexible | Qwen3.8-Flash-Next | Alibaba | Together.ai |
+| Personalized | Mistral Small 4 | Mistral AI | Mistral AI |
+
+Check the picker in your own copy, because Mozilla says it may add or remove models. It may also fall back to another one if a hosted model does not respond, and says fallback hosts will always provide zero data retention.
+
+There are daily chat limits that reset at midnight Eastern Time. The help page we read gives no number, so we cannot say how many chats you get.
+
+## What happens to your data
+
+Mozilla's pages say requests go to Mozilla's servers and are then forwarded to the AI provider. The safety page says this proxy means the AI service does not see your browser identifier or IP address. The help page says chat data is not stored by Mozilla or the model providers. Chats are saved automatically on your own device and you can delete them.
+
+The safety page adds that conversations are not collected for training or human review unless you opt in. We did not find an explanation of how that opt-in works in the pages we read. Smart Window also cannot access Private Windows, passwords, payment information, unread emails or local files, according to the help page. It can use the page you are viewing, other tabs you add with @ or the plus button, and history you specifically ask about. Think before involving pages with customer or personal details, and remember that form filling sends information from your chosen source tabs to Gemini 3.1 Flash Lite.
+
+![Flow diagram showing a Smart Window request going from your Firefox browser to a Mozilla proxy and then to a model host, with chats saved on your device and Exa shown separately as the web search partner](/images/site1/firefox-smart-window-explained-models-privacy-turn-off-chart.svg)
+*Chart created by Stackbrook from the cited pages.*
+
+## Memories are a separate switch
+
+Memories are optional short summaries Firefox creates from your activity so answers can be more personal. The two sources, browsing history from both Classic and Smart Windows and chats in Smart Window, can be turned on separately, and Private Windows are never used. At first setup it can look at up to 60 days of browsing data or 3,000 items, whichever comes first.
+
+That history is sent to a Mozilla server for processing. Mozilla says it keeps none of it afterwards and that the resulting memories are stored locally. It describes filters meant to stop memories about health, finance and legal topics.
+
+To stop new memories, untick both learning options in the Memories settings. This does not erase old ones, which can still be used until you delete them under Manage memories. Deleting history or chats does not delete memories either. Some on-device features need about 4 GB or more of available RAM. You can still use Smart Window with less, but memories will not personalise replies and history search may be limited.
+
+## Using your own model
+
+You can point Smart Window at any server compatible with the OpenAI API. Mozilla gives OpenRouter as a remote example, and Ollama and Lemonade Server (version 10.2.0 or newer) as local ones. The setting is under Assistant model, then the custom option.
+
+Mozilla warns that the feature may not work as expected with a custom model and tells you to use a provider you trust. Its model page frames the privacy standards around the models Smart Window offers, so do not assume they cover a service you add yourself. Read that provider's own terms first.
+
+## Should you try it?
+
+It suits someone in a supported country who often compares information across several tabs and is comfortable with beta software. For a small business, a sensible first step is to try it on public pages, leave memories off, and check answers against the linked sources. Mozilla itself lists incorrect or invented answers among the known risks. If you would rather not have it at all, set it to Blocked in AI controls.

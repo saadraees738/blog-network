@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" font-family="Inter, DejaVu Sans, sans-serif">
+<rect width="1200" height="630" fill="#ffffff"/>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" orient="auto"><path d="M0 0L10 5L0 10z" fill="#4b5563"/></marker></defs>
+<text x="40" y="52" font-size="30" fill="#111827" text-anchor="start" font-weight="bold">Firefox Smart Window: where a request goes</text>
+<text x="40" y="86" font-size="18" fill="#4b5563" text-anchor="start">Chat with built-in models, as Mozilla describes it (pages read 29 November 2026)</text>
+<rect x="40" y="150" width="300" height="230" rx="14" fill="#eef2ff" stroke="#4338ca" stroke-width="2"/>
+<text x="190.0" y="188" font-size="22" fill="#111827" text-anchor="middle" font-weight="bold">Your Firefox</text>
+<text x="190.0" y="220" font-size="17" fill="#374151" text-anchor="middle">Your prompt plus page</text>
+<text x="190.0" y="247" font-size="17" fill="#374151" text-anchor="middle">or tab context</text>
+<text x="190.0" y="274" font-size="17" fill="#374151" text-anchor="middle">Chats saved on device</text>
+<text x="190.0" y="301" font-size="17" fill="#374151" text-anchor="middle">Memories stored locally</text>
+<rect x="450" y="150" width="300" height="230" rx="14" fill="#fef3c7" stroke="#b45309" stroke-width="2"/>
+<text x="600.0" y="188" font-size="22" fill="#111827" text-anchor="middle" font-weight="bold">Mozilla server (proxy)</text>
+<text x="600.0" y="220" font-size="17" fill="#374151" text-anchor="middle">Forwards the request</text>
+<text x="600.0" y="247" font-size="17" fill="#374151" text-anchor="middle">AI service does not see</text>
+<text x="600.0" y="274" font-size="17" fill="#374151" text-anchor="middle">your IP address or</text>
+<text x="600.0" y="301" font-size="17" fill="#374151" text-anchor="middle">browser identifier</text>
+<rect x="860" y="150" width="300" height="230" rx="14" fill="#ecfdf5" stroke="#047857" stroke-width="2"/>
+<text x="1010.0" y="188" font-size="22" fill="#111827" text-anchor="middle" font-weight="bold">Model host</text>
+<text x="1010.0" y="220" font-size="17" fill="#374151" text-anchor="middle">Google Cloud (Gemini)</text>
+<text x="1010.0" y="247" font-size="17" fill="#374151" text-anchor="middle">Together.ai (Qwen)</text>
+<text x="1010.0" y="274" font-size="17" fill="#374151" text-anchor="middle">Mistral AI (Mistral)</text>
+<text x="1010.0" y="301" font-size="17" fill="#374151" text-anchor="middle">Mozilla says chats are not stored</text>
+<line x1="344" y1="265" x2="444" y2="265" stroke="#4b5563" stroke-width="3" marker-end="url(#a)"/>
+<line x1="754" y1="265" x2="854" y2="265" stroke="#4b5563" stroke-width="3" marker-end="url(#a)"/>
+<rect x="450" y="450" width="300" height="120" rx="14" fill="#f3f4f6" stroke="#6b7280" stroke-width="2"/>
+<text x="600.0" y="488" font-size="22" fill="#111827" text-anchor="middle" font-weight="bold">Web search: Exa</text>
+<text x="600.0" y="520" font-size="17" fill="#374151" text-anchor="middle">Mozilla search partner,</text>
+<text x="600.0" y="547" font-size="17" fill="#374151" text-anchor="middle">used automatically</text>
+<text x="40" y="480" font-size="18" fill="#111827" text-anchor="start" font-weight="bold">Custom model option:</text>
+<text x="40" y="508" font-size="17" fill="#374151" text-anchor="start">you supply the endpoint;</text>
+<text x="40" y="534" font-size="17" fill="#374151" text-anchor="start">check that provider's terms.</text>
+<text x="1160" y="604" font-size="15" fill="#6b7280" text-anchor="end">Simplified chat path. Search query routing is not described.</text>
+</svg>

@@ -113,3 +113,4 @@ P78. published | AI Hardware | llama.cpp benchmark dashboard for AMD Ryzen and R
 P79. published | AI Safety | ARTEX AI agent attack framework, small-business checks (2026-11-28; Microsoft Security blogs 25 Nov, 6 Nov, 21 Oct + Entra security defaults docs; all read partly)
 P80. published | AI Business | Canada AI Compute Access Fund expansion and health call explained (2026-11-28; Canada.ca release 26 Nov + ISED program guide and program page)
 P81. published | AI Models | Mistral Large 4 open weights, licence, hardware and API price (2026-11-29; two Mistral posts + docs model and pricing pages + Hugging Face card, LICENSE, blog and Unsloth GGUF page)
+P82. published | AI Browsers | Firefox Smart Window explained, models, privacy, form filling and how to block it (2026-11-29; Mozilla blog posts of 18 Aug, 16 Sep and 27 Oct + Mistral post + five Mozilla Support pages; Mozilla Connect France thread unfetchable)
