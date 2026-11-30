@@ -122,3 +122,4 @@ P87. published | AI in Cars | Gemini Personal Intelligence in the car, eligibili
 
 P88. published | AI Meetings | Zoom AI features due December, deepfake detection and My Notes (2026-11-29; Zoomtopia posts of 20 Oct, May My Notes post, What's New, deepfake library page, My Notes product page and whitepaper)
 P89. published | AI Policy | Australia Digital Duty of Care law explained (2026-11-30; minister releases, department news and policy pages, press conference transcript, PM release of 8 Sep; APH bill page and Senate chapter unfetchable)
+P90. published | Search | Google December 2026 core update, what to check (2026-11-30; Search Status Dashboard entries + Search Central + Search Console Help + CMA decision and GOV.UK page)
