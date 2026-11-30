@@ -127,3 +127,4 @@ P90. published | Search | Google December 2026 core update, what to check (2026-
 P91. published | AI Email | Gemini in Gmail summaries and Help me write, eligibility and off switches (2026-11-30; Workspace Updates 10 Nov, Google blog 8 Jan, six Gmail Help pages, two Workspace admin help pages)
 P92. published | Online Safety | WP Rocket CVE-2026-125812 attacks, update, workaround and checks (2026-11-30; WP Rocket advisory + changelog + Patchstack article and database entry)
 P93. published | AI Productivity | AWS Quick Docs, Sheets and Slides previews, plan costs and page disagreements (2026-11-30; About Amazon announcement 30 Nov + AWS Quick pricing, FAQ, docs plans page, desktop article, investment release)
+P94. published | AI Assistants | Claude Plugins page for Team plans and the Skills setting (2026-11-30; five Claude Help Center pages)

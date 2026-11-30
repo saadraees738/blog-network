@@ -1,0 +1,118 @@
+---
+title: 'Claude Plugins page starts reaching Team plans: check Skills'
+description: 'Anthropic starts moving Team plans to one Claude Plugins page on 30 November. See what changes, which admin settings matter and what to check for safety.'
+status: published
+queueReason: ''
+publishDate: 2026-11-30
+lastVerified: 2026-11-30
+category: AI Assistants
+author: saad-r
+heroImage: /images/site1/claude-plugins-page-team-skills-setting-november-30-cover.jpg
+heroAlt: 'AI-generated illustration of glowing red puzzle pieces and two plug cables on a dark blue background, with the title Claude''s new Plugins page'
+imageCredit: 'Cover image generated with AI (FLUX.1 schnell via Cloudflare Workers AI); title and layout added by Stackbrook'
+affiliateLinks: false
+testedFirstHand: false
+quickAnswer: Anthropic's Help Center says Claude's combined Plugins page is already on Free, Pro, Max and Ultra, starts rolling out gradually to Team plans on 30 November 2026 and reaches Enterprise in the following weeks. Team and Enterprise owners should check now - from 30 November, if Skills are off, plugins are blocked in Claude Desktop and stop working in Cowork and the Code tab. Cloud code execution and file creation must also be on.
+sources:
+  - title: 'Manage plugins, skills, and connectors from one Plugins page (Claude Help Center)'
+    url: https://support.claude.com/en/articles/17740565-manage-plugins-skills-and-connectors-from-one-plugins-page
+    accessed: 2026-11-30
+  - title: 'Use plugins in Claude (Claude Help Center)'
+    url: https://support.claude.com/en/articles/13837440-use-plugins-in-claude
+    accessed: 2026-11-30
+  - title: 'Manage plugins for your organization (Claude Help Center)'
+    url: https://support.claude.com/en/articles/13837433-manage-plugins-for-your-organization
+    accessed: 2026-11-30
+  - title: 'Use skills in Claude (Claude Help Center)'
+    url: https://support.claude.com/en/articles/12512180-use-skills-in-claude
+    accessed: 2026-11-30
+  - title: 'Browse skills, connectors, and plugins in one directory (Claude Help Center)'
+    url: https://support.claude.com/en/articles/14328846-browse-skills-connectors-and-plugins-in-one-directory
+    accessed: 2026-11-30
+factCheck:
+  status: passed
+  reviewStatus: approved
+  notes: 'Drafted by Claude. One independent AI review round against the five cited Claude Help Center pages (REVISE with 11 findings - 1 high, 4 medium, 6 low - all applied; no second round). Pages were read through a fetch tool that returns extracts, so wording-overlap and absence checks are limited. Not verified - the new Plugins page and settings were not seen or tested, and the pages disagree on a menu path and on Free plan plugin access.'
+---
+
+If your team uses Claude, a settings change dated today deserves five minutes of an owner's time. Anthropic is merging its screens for plugins, skills and connectors into one Plugins page, and for Team plans the Help Center gives 30 November 2026 as the start. The same article ties plugins in the desktop app to whether Skills are switched on. This guide reflects Anthropic's pages as read on 30 November 2026.
+
+*Disclosure: this post was drafted by Claude, an AI assistant made by Anthropic, and checked by a separate AI reviewer against the cited pages for figures, dates and wording. This is not a full human review. The product covered here is Anthropic's own, so the drafter has an obvious interest in it. Stackbrook did not test the product and has no affiliate relationship with Anthropic at the time of writing. The header image is AI-generated. This is general information, not security or legal advice.*
+
+## Plugins, skills and connectors in plain words
+
+According to the Help Center, a plugin is a bundle that can contain skills, connectors and sub-agents. A skill is a packaged set of instructions and files that Claude can use for a kind of task, and Anthropic's built-in examples cover Excel, Word, PowerPoint and PDF files. A connector links Claude to another service.
+
+## What changes on the screen
+
+The sidebar entry called Customize is renamed Plugins, including in the chat menu and settings. One page replaces the separate Skills, Connectors and Plugins tabs. Anthropic says it lists your own plugins first, including ones from your organization or shared with you, with quick filters for skills or connectors and browsing by category. Public plugins carry a Verified or Community label.
+
+What you already installed stays installed. One detail is easy to miss: removing a plugin that includes a connector does not disconnect that connector. If the aim is to cut off access to a service, check the connector itself.
+
+## When each plan gets it
+
+| Plan | What the Plugins page article says |
+|---|---|
+| Free, Pro, Max, Ultra | Have it now |
+| Team | Rolling out gradually from 30 November 2026 |
+| Enterprise | Rolls out in the weeks after, on by default |
+
+![Horizontal timeline of the Claude Plugins page rollout: Free, Pro, Max and Ultra have it now, Team plans start gradually on 30 November 2026, and Enterprise follows in the following weeks](/images/site1/claude-plugins-page-team-skills-setting-november-30-chart.svg)
+*Chart created by Stackbrook from the cited pages.*
+
+Because Anthropic describes the Team rollout as gradual, your account may not change today. Also note a mismatch: the separate article on using plugins says plugins are available on paid plans (Pro, Max, Ultra, Team and Enterprise), while the new page's article lists Free among the plans that have the page. The pages we read do not settle what Free users can do with plugins.
+
+## What Team and Enterprise owners should check
+
+The rule about Skills is separate from the page rollout, and the Help Center applies it to both Team and Enterprise from 30 November. Enterprise owners should not wait for the new page to appear. With Skills disabled, plugins are blocked in the Claude Desktop app and stop working in Claude Cowork and the Code tab. Anthropic describes this as matching how Claude on the web and Claude Code already behave.
+
+Anthropic's advice was to turn Skills on before 30 November to keep desktop plugins. That window closes as this is published, so if Skills are off and you want those plugins, act now. The pages we read do not say how quickly plugins return if you switch it on late. The skills article says Team plans have Skills on by default at organization level, so the risk mainly concerns organizations where it was switched off, but verify yours.
+
+The article gives these steps, for owners:
+
+1. Open **Organization settings**, then **Library**, then **Policy**.
+2. Turn on **Cloud code execution and file creation**, which the article says plugins require.
+3. Turn on **Skills**. The article says this setting is renamed **Plugins** on 30 November, so you may see either name.
+
+Other help pages give a different path, so your menu may not match. The articles on skills and organization plugins point to **Organization settings**, then **Plugins & skills**, then the **Policy** tab. The new article also says "Plugins & skills" and "Connectors" are being grouped under a single Plugins heading, with separate pages for plugins, connectors, policy, marketplaces and requests. It says most controls stay the same.
+
+Turning Skills on is a decision, not a formality. If your organization switched it off on purpose, weigh the security points below before changing it, or accept that desktop plugins will stop.
+
+## Controls worth reviewing at the same time
+
+Owners can set how each organization plugin reaches members:
+
+| Setting | Effect for members |
+|---|---|
+| Required | Installed and cannot be removed |
+| Installed by default | Installed, can be turned off |
+| Available to install | Offered in the Discover tab |
+| Not available | Hidden |
+
+The organization guide says Required and Installed by default plugins also install in Claude Code for members who sign in with their Claude account, and Required ones cannot be disabled there. Because plugin hooks, sub-agents and MCP servers run on the user's computer, review a plugin (its hooks in particular) before making it Required. Enterprise plans can override these choices by group; where someone belongs to several groups, the most permissive setting wins.
+
+The same guide says Cowork and Skills must both be enabled before an organization can use plugin marketplaces. A marketplace synced from GitHub has to use a private or internal repository, so a public one will not work. A manually uploaded plugin ZIP must be under 200 MB.
+
+Claude Code users have an extra link to consider. Skills and plugins from your Claude account can sync into Claude Code (the plugins article names version 2.1.273 or later) when you sign in with that account, not with an API key or a cloud provider. The organization guide says switching Skills off stops that sync and removes items already synced.
+
+## Safety checks before anyone installs
+
+Anthropic's pages carry clear warnings:
+
+- A plugin may include a local MCP server (a small program that connects Claude to tools on your computer), which has the same access on your machine as other software you run. Install only from sources you trust.
+- For skills, the named risks are prompt injection, where hidden instructions steer the AI, and data leaking out. Review bundled files, code dependencies and anything telling Claude to contact outside network sources.
+- Check a plugin a colleague shared with you before turning it on.
+- Verified and Community are labels on public plugins; the pages we read do not explain what either label checks, so review plugins yourself.
+- Organizations on Anthropic's HIPAA configuration are told that the business associate agreement does not cover connectors, plugins or skills, even once an owner enables them. Protected health information should stay out of them.
+
+Enterprise skill scanning, when switched on, can block a malicious plugin or add a caution banner to a risky one. The pages we read describe this as an Enterprise feature, so Team owners should not assume they have it.
+
+## A short checklist for today
+
+1. Confirm whether your organization is on Team or Enterprise.
+2. Check the code execution and Skills settings, under whichever menu path you see, plus Cowork if you use plugin marketplaces.
+3. List the plugins your people rely on in Cowork, the Code tab and chat.
+4. Decide which should be required, optional or hidden.
+5. Tell staff that Customize is becoming Plugins, so they know where to look.
+
+Some help articles still describe the old Customize tabs, including the September article on the shared directory. Where they conflict on screen names, the Plugins page article is the one written for this change. Stackbrook has not seen the new screens, so confirm each setting in your own admin view.
