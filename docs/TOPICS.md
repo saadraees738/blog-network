@@ -121,3 +121,4 @@ P86. published | Online Safety | 1Password November 2026 security incident, what
 P87. published | AI in Cars | Gemini Personal Intelligence in the car, eligibility and controls (2026-11-29; Google blog 20 Oct + four Gemini Apps Help pages + Cars with Google built-in help)
 
 P88. published | AI Meetings | Zoom AI features due December, deepfake detection and My Notes (2026-11-29; Zoomtopia posts of 20 Oct, May My Notes post, What's New, deepfake library page, My Notes product page and whitepaper)
+P89. published | AI Policy | Australia Digital Duty of Care law explained (2026-11-30; minister releases, department news and policy pages, press conference transcript, PM release of 8 Sep; APH bill page and Senate chapter unfetchable)
