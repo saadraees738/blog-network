@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" font-family="Inter, DejaVu Sans, sans-serif">
+<rect width="1200" height="630" fill="#0f172a"/>
+<text x="40" y="52" font-size="30" fill="#fff" font-weight="700" text-anchor="start">Gemini in Gmail: what Google Help lists by account type</text>
+<text x="40" y="86" font-size="20" fill="#94a3b8" font-weight="400" text-anchor="start">Selected feature rows, checked 30 November 2026</text>
+<text x="52" y="134" font-size="20" fill="#94a3b8" font-weight="700" text-anchor="start">Feature</text>
+<text x="535" y="134" font-size="20" fill="#94a3b8" font-weight="700" text-anchor="middle">Personal account, no paid plan</text>
+<text x="955" y="134" font-size="20" fill="#94a3b8" font-weight="700" text-anchor="middle">Google AI or eligible Workspace plan</text>
+<rect x="40" y="150" width="1120" height="76" rx="10" fill="#1e293b"/>
+<text x="56" y="196" font-size="22" fill="#fff" font-weight="700" text-anchor="start">Thread summaries</text>
+<rect x="340" y="157" width="390" height="62" rx="8" fill="#115e59"/>
+<text x="535" y="183" font-size="20" fill="#fff" font-weight="700" text-anchor="middle">Listed: global</text>
+<text x="535" y="207" font-size="17" fill="#e2e8f0" font-weight="400" text-anchor="middle">8 languages</text>
+<rect x="750" y="157" width="402" height="62" rx="8" fill="#115e59"/>
+<text x="951" y="183" font-size="20" fill="#fff" font-weight="700" text-anchor="middle">Listed: global</text>
+<text x="951" y="207" font-size="17" fill="#e2e8f0" font-weight="400" text-anchor="middle">8 languages</text>
+<rect x="40" y="234" width="1120" height="76" rx="10" fill="#1e293b"/>
+<text x="56" y="280" font-size="22" fill="#fff" font-weight="700" text-anchor="start">Help me write</text>
+<rect x="340" y="241" width="390" height="62" rx="8" fill="#854d0e"/>
+<text x="535" y="267" font-size="20" fill="#fff" font-weight="700" text-anchor="middle">Listed: US only</text>
+<text x="535" y="291" font-size="17" fill="#e2e8f0" font-weight="400" text-anchor="middle">8 languages</text>
+<rect x="750" y="241" width="402" height="62" rx="8" fill="#115e59"/>
+<text x="951" y="267" font-size="20" fill="#fff" font-weight="700" text-anchor="middle">Listed: global</text>
+<text x="951" y="291" font-size="17" fill="#e2e8f0" font-weight="400" text-anchor="middle">8 languages</text>
+<rect x="40" y="318" width="1120" height="76" rx="10" fill="#1e293b"/>
+<text x="56" y="364" font-size="22" fill="#fff" font-weight="700" text-anchor="start">Suggested Replies</text>
+<rect x="340" y="325" width="390" height="62" rx="8" fill="#854d0e"/>
+<text x="535" y="351" font-size="20" fill="#fff" font-weight="700" text-anchor="middle">Listed: US only</text>
+<text x="535" y="375" font-size="17" fill="#e2e8f0" font-weight="400" text-anchor="middle">8 languages</text>
+<rect x="750" y="325" width="402" height="62" rx="8" fill="#115e59"/>
+<text x="951" y="351" font-size="20" fill="#fff" font-weight="700" text-anchor="middle">Listed: global</text>
+<text x="951" y="375" font-size="17" fill="#e2e8f0" font-weight="400" text-anchor="middle">8 languages</text>
+<rect x="40" y="402" width="1120" height="76" rx="10" fill="#1e293b"/>
+<text x="56" y="448" font-size="22" fill="#fff" font-weight="700" text-anchor="start">Proofread</text>
+<rect x="340" y="409" width="390" height="62" rx="8" fill="#334155"/>
+<text x="535" y="447" font-size="20" fill="#fff" font-weight="700" text-anchor="middle">Not listed</text>
+<rect x="750" y="409" width="402" height="62" rx="8" fill="#115e59"/>
+<text x="951" y="435" font-size="20" fill="#fff" font-weight="700" text-anchor="middle">Listed: English</text>
+<text x="951" y="459" font-size="17" fill="#e2e8f0" font-weight="400" text-anchor="middle">AI plans or Workspace</text>
+<rect x="40" y="486" width="1120" height="76" rx="10" fill="#1e293b"/>
+<text x="56" y="532" font-size="22" fill="#fff" font-weight="700" text-anchor="start">AI Overview in search</text>
+<rect x="340" y="493" width="390" height="62" rx="8" fill="#334155"/>
+<text x="535" y="519" font-size="20" fill="#fff" font-weight="700" text-anchor="middle">No free-plan listing</text>
+<text x="535" y="543" font-size="17" fill="#e2e8f0" font-weight="400" text-anchor="middle">Workspace Experiments is an exception</text>
+<rect x="750" y="493" width="402" height="62" rx="8" fill="#854d0e"/>
+<text x="951" y="519" font-size="20" fill="#fff" font-weight="700" text-anchor="middle">Listed: 8 languages</text>
+<text x="951" y="543" font-size="17" fill="#e2e8f0" font-weight="400" text-anchor="middle">Regional limit for personal accounts</text>
+<text x="40" y="598" font-size="17" fill="#94a3b8" font-weight="400" text-anchor="start">Source: Gmail Help, Learn about Gemini features in Gmail, and Get an AI Overview in Gmail search.</text>
+<text x="40" y="620" font-size="17" fill="#94a3b8" font-weight="400" text-anchor="start">Smart features must allow these tools. Availability can change.</text>
+</svg>
