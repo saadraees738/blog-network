@@ -125,3 +125,4 @@ P89. published | AI Policy | Australia Digital Duty of Care law explained (2026-
 P90. published | Search | Google December 2026 core update, what to check (2026-11-30; Search Status Dashboard entries + Search Central + Search Console Help + CMA decision and GOV.UK page)
 
 P91. published | AI Email | Gemini in Gmail summaries and Help me write, eligibility and off switches (2026-11-30; Workspace Updates 10 Nov, Google blog 8 Jan, six Gmail Help pages, two Workspace admin help pages)
+P92. published | Online Safety | WP Rocket CVE-2026-125812 attacks, update, workaround and checks (2026-11-30; WP Rocket advisory + changelog + Patchstack article and database entry)
