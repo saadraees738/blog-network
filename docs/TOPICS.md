@@ -129,3 +129,4 @@ P92. published | Online Safety | WP Rocket CVE-2026-125812 attacks, update, work
 P93. published | AI Productivity | AWS Quick Docs, Sheets and Slides previews, plan costs and page disagreements (2026-11-30; About Amazon announcement 30 Nov + AWS Quick pricing, FAQ, docs plans page, desktop article, investment release)
 P94. published | AI Assistants | Claude Plugins page for Team plans and the Skills setting (2026-11-30; five Claude Help Center pages)
 P95. published | Robots | Serve Robotics and Nvidia Serve Link announcement explained (2026-11-30; Serve investor releases 30 and 5 Nov + GlobeNewswire 11 Nov delivery portal and Q3 results; Nvidia docs not opened)
+P96. published | AI Privacy | Google Search Services History AI training opt-out how-to (2026-11-30; Google blog 30 Nov + three Search Help pages)
