@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" font-family="Inter, DejaVu Sans, sans-serif">
+<rect width="1200" height="630" fill="#0f172a"/>
+<text x="50" y="62" fill="#f8fafc" font-size="34" font-weight="700">Nvidia open models: stated timing</text>
+<text x="50" y="96" fill="#94a3b8" font-size="20">NVIDIA release of 1 December 2026</text>
+<g fill="#94a3b8" font-size="18" font-weight="700"><text x="70" y="140">MODEL</text><text x="430" y="140">USE</text><text x="820" y="140">STATED TIMING</text></g>
+<rect x="50" y="154" width="1100" height="54" rx="10" fill="#1e293b"/>
+<rect x="50" y="154" width="8" height="54" rx="4" fill="#34d399"/>
+<text x="70" y="189" fill="#f8fafc" font-size="22" font-weight="700">Alpamayo 2 Edge</text>
+<text x="430" y="189" fill="#cbd5e1" font-size="20">Driving (per model card)</text>
+<text x="820" y="189" fill="#34d399" font-size="21" font-weight="700">Available now*</text>
+<rect x="50" y="215" width="1100" height="54" rx="10" fill="#1e293b"/>
+<rect x="50" y="215" width="8" height="54" rx="4" fill="#34d399"/>
+<text x="70" y="250" fill="#f8fafc" font-size="22" font-weight="700">CodonFM 5B</text>
+<text x="430" y="250" fill="#cbd5e1" font-size="20">RNA research</text>
+<text x="820" y="250" fill="#34d399" font-size="21" font-weight="700">Available now</text>
+<rect x="50" y="276" width="1100" height="54" rx="10" fill="#1e293b"/>
+<rect x="50" y="276" width="8" height="54" rx="4" fill="#34d399"/>
+<text x="70" y="311" fill="#f8fafc" font-size="22" font-weight="700">Kumo Engine libraries</text>
+<text x="430" y="311" fill="#cbd5e1" font-size="20">Structured-data tools</text>
+<text x="820" y="311" fill="#34d399" font-size="21" font-weight="700">Available on GitHub</text>
+<rect x="50" y="337" width="1100" height="54" rx="10" fill="#1e293b"/>
+<rect x="50" y="337" width="8" height="54" rx="4" fill="#a3e635"/>
+<text x="70" y="372" fill="#f8fafc" font-size="22" font-weight="700">Kumo Transaction</text>
+<text x="430" y="372" fill="#cbd5e1" font-size="20">Structured-data predictions</text>
+<text x="820" y="372" fill="#a3e635" font-size="21" font-weight="700">This week</text>
+<rect x="50" y="398" width="1100" height="54" rx="10" fill="#1e293b"/>
+<rect x="50" y="398" width="8" height="54" rx="4" fill="#fbbf24"/>
+<text x="70" y="433" fill="#f8fafc" font-size="22" font-weight="700">Nemotron 3.5 Decision</text>
+<text x="430" y="433" fill="#cbd5e1" font-size="20">Choices inside AI agents</text>
+<text x="820" y="433" fill="#fbbf24" font-size="21" font-weight="700">Mid-December (planned)</text>
+<rect x="50" y="459" width="1100" height="54" rx="10" fill="#1e293b"/>
+<rect x="50" y="459" width="8" height="54" rx="4" fill="#fb923c"/>
+<text x="70" y="494" fill="#f8fafc" font-size="22" font-weight="700">GR00T 2</text>
+<text x="430" y="494" fill="#cbd5e1" font-size="20">Robot manipulation</text>
+<text x="820" y="494" fill="#fb923c" font-size="21" font-weight="700">Early access: soon</text>
+<rect x="50" y="520" width="1100" height="54" rx="10" fill="#1e293b"/>
+<rect x="50" y="520" width="8" height="54" rx="4" fill="#f87171"/>
+<text x="70" y="555" fill="#f8fafc" font-size="22" font-weight="700">Nemotron 4 Super</text>
+<text x="430" y="555" fill="#cbd5e1" font-size="20">Enterprise agents</text>
+<text x="820" y="555" fill="#f87171" font-size="21" font-weight="700">Early 2027 (expected)</text>
+<text x="50" y="608" fill="#94a3b8" font-size="18">* Robotics variant listed for this week. Later dates are plans and can change.</text>
+</svg>

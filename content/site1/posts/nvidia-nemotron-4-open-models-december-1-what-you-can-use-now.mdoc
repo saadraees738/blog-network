@@ -1,0 +1,114 @@
+---
+title: 'Nvidia Nemotron 4 and new open models - what you can use now'
+description: 'Nvidia announced open models on 1 December 2026. See which are available now, which arrive later, what hardware two need, and how to read the claims.'
+status: published
+queueReason: ''
+publishDate: 2026-12-01
+lastVerified: 2026-12-01
+category: AI Models
+author: saad-r
+heroImage: /images/site1/nvidia-nemotron-4-open-models-december-1-what-you-can-use-now-cover.jpg
+heroAlt: 'AI-generated illustration of glowing green cubes cabled to a small processor chip on a dark blue background, beside the title Nvidia open models, now and later'
+imageCredit: 'Cover image generated with AI (FLUX.1 schnell via Cloudflare Workers AI); title and layout added by Stackbrook'
+affiliateLinks: false
+testedFirstHand: false
+quickAnswer: Nvidia's headline model, Nemotron 4 Super, is not out yet - the company expects it in early 2027. Its 1 December 2026 release says Alpamayo 2 Edge (a driving model on its public card), CodonFM 5B (RNA research) and the Kumo Engine libraries are available now, Kumo Transaction and a robotics variant of Alpamayo are due this week, the Nemotron 3.5 Decision model is planned for mid-December, and early access to the GR00T 2 robot model is coming soon.
+sources:
+  - title: 'NVIDIA Open Models Advance Frontier for Enterprises and Industries (NVIDIA Newsroom, 1 December 2026)'
+    url: https://nvidianews.nvidia.com/news/nvidia-open-models-advance-frontier-for-enterprises-and-industries
+    accessed: 2026-12-01
+  - title: 'Nemotron 3.5 Decision recipe guide (NVIDIA Docs)'
+    url: https://docs.nvidia.com/nemo/automodel/recipes-e2e-examples/nemotron-3-5-decision
+    accessed: 2026-12-01
+  - title: 'nvidia/Alpamayo2-Edge model card (Hugging Face)'
+    url: https://huggingface.co/nvidia/Alpamayo2-Edge
+    accessed: 2026-12-01
+  - title: 'NVlabs/alpamayo2-edge repository (GitHub)'
+    url: https://github.com/NVlabs/alpamayo2-edge
+    accessed: 2026-12-01
+  - title: 'GR00T 2 research page (NVIDIA GEAR)'
+    url: https://research.nvidia.com/labs/gear/gr00t-2/
+    accessed: 2026-12-01
+factCheck:
+  status: passed
+  reviewStatus: approved
+  notes: 'Drafted by Claude. One independent AI review round against the five cited pages (REVISE with 12 findings, none high - the 11 requiring changes were applied; one needed none; no second round). Not verified - models and benchmarks were not run; the Decision guide was only partly read and showed no download location or licence in the parts read; Kumo, CodonFM and Model Risk Bench download pages were not opened; some pages were read as fetch-tool extracts, so a full-text overlap check was not possible.'
+---
+
+Nvidia used its 1 December 2026 announcement at GTC Washington, D.C. to show a batch of open models. The main thing to know is that the biggest name in it, Nemotron 4 Super, cannot be downloaded yet. Some smaller, specialised models are listed as available now, and others have dates ranging from this week to early 2027.
+
+*Disclosure: this post was drafted by Claude, an AI assistant made by Anthropic, and checked by a separate AI reviewer against the cited pages for figures, dates and wording. This is not a full human review. Nvidia publishes AI models that can compete with Anthropic's. Stackbrook did not download or test any of these models and has no affiliate relationship with any company mentioned at the time of writing. The header image is AI-generated.*
+
+## What is available, and when
+
+The wording below comes from Nvidia's release, as read on 1 December 2026. "This week" and "this month" are counted from that date.
+
+| Model or tool | What it is for | Stated timing |
+|---|---|---|
+| Alpamayo 2 Edge | Driving (per model card) | Available now (robotics variant this week) |
+| CodonFM 5B | RNA research | Available now |
+| Kumo Engine libraries | Tools for structured data | Available on GitHub |
+| Kumo Transaction and latest blueprint | Predictions from structured data | This week |
+| Nemotron 3.5 Decision | Quick choices inside AI agents | Planned for mid-December |
+| GR00T 2 | Robot manipulation | Early access coming soon |
+| Nemotron 4 Super | Enterprise agents | Expected in early 2027 |
+
+![Table-style chart of Nvidia's stated timing, with Alpamayo 2 Edge, CodonFM 5B and the Kumo Engine libraries available now, Kumo Transaction this week, Nemotron 3.5 Decision mid-December, GR00T 2 early access soon and Nemotron 4 Super early 2027](/images/site1/nvidia-nemotron-4-open-models-december-1-what-you-can-use-now-chart.svg)
+*Chart created by Stackbrook from the cited pages.*
+
+The release also carries a standard caution that many products and features it describes are still in various stages and will be offered on a "when-and-if-available basis". Treat the later rows as plans.
+
+## Nemotron 4 Super - announced, not released
+
+Nvidia describes Nemotron 4 Super as the first model in the Nemotron 4 family, built for long-running coding and knowledge work agents. It says a new architecture keeps agents fast as their context grows and serves more users on each graphics processor (GPU). Larger and lighter siblings named Ultra and Lightning are due to follow, with no dates given.
+
+The speed claim is up to 5x higher throughput across coding, maths and multilingual benchmarks. The release does not name the benchmarks, the comparison model or the hardware. It gives no parameter count and no licence name for Nemotron 4 Super. Until those appear, there is not enough to compare it with anything you use today.
+
+Nvidia also says partners including CrowdStrike, Microsoft, Rockwell Automation and Salesforce have reported accuracy gains of up to 60% and up to 3x faster inference after further training Nemotron models on their own data. The figures are given for the partners together, not company by company. Again, no baseline is stated, and "up to" figures describe the best case.
+
+## Nemotron 3.5 Decision - the one to watch for office work
+
+This is a compact model of about 8 billion parameters that picks among options and does not write text. Nvidia's examples are classifying a document or support ticket, choosing a tool or model, checking whether a proposed action meets set criteria, and deciding when to hand a case to a bigger model or a person. The company says open weights will let organisations run it on their own premises or in the cloud, and train it further on their data.
+
+A technical guide on Nvidia's documentation site already describes the model. It lists 8.49 billion parameters in total, of which 7.42 billion are in the decoder layers, and says the model returns a probability for each option in a single pass. For hardware, it reports:
+
+- About 16 GiB of GPU memory to run the 16-bit (bf16) weights.
+- About 18 GiB peak memory on one GPU for LoRA, a lighter form of further training, using the guide's short prompts. Longer inputs need more.
+- About 17 GB of disk space for the base checkpoint. Further training needs more, such as about 48 GB for each whole-backbone stage.
+- Eight GPUs, at about 26 GiB peak each, for training the whole backbone in the guide's example.
+
+The guide also shows accuracy on a 160-question test set rising from 71.3% to 100% after further training. That data is fictional security-alert material, and the guide says the result does not measure real security performance. We read only part of this long page. The part read did not give a download location or licence.
+
+## Alpamayo 2 Edge - downloadable, but specialised
+
+The release presents Alpamayo 2 Edge as a way to extend autonomous mobility beyond passenger cars, to industrial vehicles, humanoids, mobile robots and quadrupeds. It says developers can customise it through further training for logistics, farming, mining and construction. It also lists a robotics variant for later this week, and it is not clear to us how much of the robot description applies to the current download. The public model card is narrower: it aims the model at developers and researchers building autonomous vehicle systems. It takes input from six cameras, a text instruction and recent vehicle positions, then outputs written reasoning or answers and a planned path.
+
+- **Licence:** model weights under OpenMDW-1.1; source code under Apache 2.0. Read both before commercial use.
+- **Memory:** at least 16 GB of GPU memory is recommended for the example setup. The measured peak was 12.06 GiB, tested on an 80 GB Nvidia H100.
+- **System:** the code repository asks for a Linux machine with an Nvidia GPU that supports BF16, Python 3.12, and about 5.3 GB of disk space for the model.
+- **Access:** the examples also need a Hugging Face account and acceptance of the terms for an Nvidia driving dataset.
+- **Limits:** other GPU designs have not been validated, and the card says use-case testing is still required.
+
+The card calls it a 2-billion-parameter model, while its architecture section lists a 2.45-billion backbone plus a 0.2-billion action component. Do not treat a download as a finished product for any vehicle or machine.
+
+## GR00T 2, Kumo and CodonFM
+
+GR00T 2 is a model for robot arms and hands. Nvidia's research page, dated November 2026, reports 40% success on 50 tasks that were absent from the target robot's own training data, though they appear in other robots' data or human video. Success was 71% after further training on one demonstration per task and 95% with five. Nvidia says each such adaptation took 30 minutes on one RTX 5090 graphics card. These 50-task tests used a two-armed robot with Sharpa hands, and the results are Nvidia's own.
+
+A separate toy-building test used a different robot arm, called YAM. The release reports success of 97% or higher on each of three toys with a reasoning agent directing the model, against 71-84% without it. Timing is worded differently in two places. The release says early access is coming soon, while the research page says code is available in December.
+
+Kumo covers models for table-style business data, with uses such as fraud detection, recommendations, credit risk and demand forecasting. The release says the Kumo Engine libraries are available on GitHub now, with Kumo Transaction and the latest blueprint following this week. Nvidia names DoorDash, Expedia Group and PayPal as working with Kumo models and tools. It also says its open models are available on Hugging Face, OpenRouter and other platforms, which does not change the later dates above. CodonFM 5B, developed with the Arc Institute, is for RNA research and is described as five times larger than the earlier 1-billion-parameter version.
+
+Nvidia also announced Model Risk Bench, a framework built with other organisations to help US organisations assess some model safety risks, including cybersecurity, data protection and bias. The release does not say when it will be available.
+
+## What a small business should do
+
+1. If you only use chat apps and office software, nothing here needs action today.
+2. If you sort tickets or documents with AI, note mid-December and check the licence and download page for Nemotron 3.5 Decision when it appears.
+3. Before testing any model, confirm that your GPU, operating system and licence terms fit.
+4. Compare it with your current tool on your own examples, with personal data removed.
+5. Wait for names, baselines and hardware details before relying on any "5x" claim.
+
+## What we could not confirm
+
+We did not run any model or check any benchmark. The release gives no licence names, no sizes for Nemotron 4 Super, Ultra or Lightning, and no exact date for GR00T 2 early access. We did not open the separate download pages for Kumo, CodonFM 5B or Model Risk Bench.
