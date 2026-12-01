@@ -1,0 +1,110 @@
+---
+title: 'Cursor is now Grok Build: what to check before December 7'
+description: 'Cursor has been renamed Grok Build. What the announcement says stays the same, the 7 December @Build switch, and the plan and usage details to check.'
+status: published
+queueReason: ''
+publishDate: 2026-12-01
+lastVerified: 2026-12-01
+category: AI Coding
+author: saad-r
+heroImage: /images/site1/cursor-is-now-grok-build-what-changes-december-7-cover.jpg
+heroAlt: 'AI-generated illustration of a glowing code editor window surrounded by floating panels, beside the title Cursor is now Grok Build'
+imageCredit: 'Cover image generated with AI (FLUX.1 schnell via Cloudflare Workers AI); title and layout added by Stackbrook'
+affiliateLinks: false
+testedFirstHand: false
+quickAnswer: Cursor is now called Grok Build, according to an announcement dated 30 November 2026. The vendor says the app works as before, including the editor, existing agent sessions and outside models. The action with a date is that from 7 December you should tag @Build instead of @Cursor in connected apps such as Slack, GitHub, Linear and Jira. Scripts and API jobs that run the agent command need no change.
+sources:
+  - title: 'Cursor is now Grok Build (Grok news, 30 November 2026)'
+    url: https://grok.com/news/cursor-is-now-grok-build
+    accessed: 2026-12-01
+  - title: 'Cursor is now Grok Build (Cursor Community Forum announcement)'
+    url: https://forum.cursor.com/t/cursor-is-now-grok-build/179623
+    accessed: 2026-12-01
+  - title: 'Grok Build product page'
+    url: https://grok.com/product/build
+    accessed: 2026-12-01
+  - title: 'Grok pricing page'
+    url: https://grok.com/pricing
+    accessed: 2026-12-01
+  - title: 'Introducing The X Subscription (Cursor Community Forum, 12 October 2026)'
+    url: https://forum.cursor.com/t/introducing-the-x-subscription/174450
+    accessed: 2026-12-01
+  - title: 'Cursor is now a part of SpaceX (Cursor blog, 14 August 2026)'
+    url: https://cursor.com/blog/joining-spacex
+    accessed: 2026-12-01
+factCheck:
+  status: passed
+  reviewStatus: approved
+  notes: 'Drafted by Claude. One independent AI review round (REVISE with 8 findings - 2 high, 2 medium, 4 low - all applied, no second round). The old Cursor pricing address redirected to the Grok pricing page when checked. Pages were read through fetch extractions, so wording and absence checks are not exhaustive. The Teams tab, collapsed FAQ and comparison rows, Plus access to third-party models and regional prices could not be verified. The product was not tested.'
+---
+
+On 30 November 2026, the Cursor code editor got a new name. An announcement says the AI coding products from SpaceXSI and Cursor now sit under one brand, **Grok Build**. Cursor had already said in August that SpaceX had acquired it. If your business writes or maintains code with Cursor, even through one freelance developer, there is one dated change to handle and a few plan details worth reading.
+
+*Disclosure: this post was drafted by Claude, an AI assistant made by Anthropic, and checked by a separate AI reviewer against the cited pages for figures, dates and wording. This is not a full human review. Grok Build competes with Anthropic's Claude Code. Stackbrook did not test it and has no affiliate relationship with the vendor at the time of writing. The header image is an AI-generated illustration.*
+
+## What changed, and what the vendor says did not
+
+Two products take the shared name:
+
+- **The Cursor app** becomes the Grok Build desktop app, which the vendor says has better performance and new team features.
+- **The Grok Build terminal interface** becomes its companion product, now built on Cursor's agent harness (the software that runs the AI agent's steps) and offering third-party models.
+
+The announcement says the app works as before, naming the editor, existing agent sessions and outside models. The vendor's product page lists the software for macOS, Linux and Windows.
+
+We saw nothing in the announcement about changes to accounts, settings, billing or privacy. That is not the same as a promise that none will follow. The forum post also warns that forum labels and URLs may change as the rebrand continues, while posts and history stay.
+
+## The December 7 task: swap @Cursor for @Build
+
+Starting 7 December, the announcement says to use **@Build** in place of **@Cursor** if you currently tag it in Slack, GitHub, Linear, Jira or other apps. It also says scripts and API jobs that run the `agent` command need no change.
+
+A short checklist for that, which is our suggestion rather than the vendor's:
+
+1. Search team chat shortcuts, saved snippets and workflow rules for the old @Cursor mention.
+2. Check pull request templates and issue templates that tell people to tag it.
+3. Update your internal how-to notes, so new staff learn the new name.
+4. After 7 December, try one low-risk request in each connected app and confirm it is picked up.
+
+The pages we read do not say whether the old mention keeps working for a while after that date, so do not plan on it.
+
+## What is new
+
+The announcement lists these additions to the desktop app:
+
+- A rewritten Agents Window that the vendor calls 3x more responsive. It is in open beta from 30 November, with wider rollout over the coming weeks.
+- Projects rebuilt so several people can work in them, and Apps that can be hosted and shared by link.
+- An Agents SDK, computer use on your own machine or cloud virtual machines, and agents over SSH that keep working with your laptop closed.
+- Grok Build on the web now shares its underlying base with the new Agents Window.
+
+For the terminal product, it lists third-party models from Anthropic, Google and open-model makers, code mode and workflows, dynamic memory, messaging between agents, and remote control from a phone app. With remote control, the vendor says the work itself still executes on your own machine. People moving from other tools can use `/import-claude` to bring over Claude Code settings, and `/resume-claude` or `/resume-codex` for earlier sessions.
+
+These are vendor descriptions. We have not measured speed or tried any of the features.
+
+## Plans and usage as listed on 1 December
+
+The old Cursor pricing address now redirects to Grok's pricing page. Its personal tab showed these monthly US dollar prices, before taxes, on 1 December 2026:
+
+| Plan | Price per month | AI usage as described |
+| --- | --- | --- |
+| Free | $0 | Limited chat and Grok Build agent requests |
+| Plus | $8 | Shared usage pool, includes Grok Build |
+| Premium | $30 | 4x the usage of Plus |
+| Super | $100 | 15x the usage of Plus |
+| Ultra | $200 | 50x the usage of Plus |
+
+![Column chart of listed usage relative to the Plus plan: Plus at 8 dollars is 1x, Premium at 30 dollars is 4x, Super at 100 dollars is 15x and Ultra at 200 dollars is 50x](/images/site1/cursor-is-now-grok-build-what-changes-december-7-chart.svg)
+*Chart created by Stackbrook from the cited pages.*
+
+On Premium, Super and Ultra, the page notes that using **outside models in Grok Build costs extra** on top of the plan. If your developers mostly pick Anthropic or Google models, the plan price may therefore not be the whole bill. The page text we read does not say whether Plus includes those models at all, so check before choosing Plus.
+
+The shared plan itself is older than the rename. A 12 October forum post introducing the X Subscription said its weekly allowance covers Grok models, whether used in the Grok apps, the Grok tab on X or Cursor. It said third-party models were available in Cursor on Premium and above, billed separately at API list prices through top-ups, and that you can set spending caps. It did not describe such access for Plus. People on a then-current Cursor plan keep their included third-party usage until they switch.
+
+The same post said each team seat on Premium, Super or Ultra costs the same as the individual plan. The pricing page has a Teams tab, but we could not read its contents, so confirm team terms in your own billing settings before changing anything. The option for existing subscribers to switch was due to roll out over a few days. In that thread, the author of the post also replied that the old Cursor Ultra plan was closed to new sign-ups and that the new Ultra is not the same plan.
+
+## Questions to settle before you rely on it
+
+- **Which plan are we on now?** Check billing settings. Do not assume an old plan has moved, or that switching keeps the same allowance.
+- **Which models do we use?** Extra billing matters most for teams that rely on non-Grok models. Set a spending cap where offered.
+- **What happens to our data?** The product page lists zero data retention and no training on your data under its Enterprise section. Do not assume that applies to personal or team plans. Read the terms and privacy settings for your own plan. This is general information, not legal advice.
+- **Who owns the connected apps?** Name one person to review what the tool can reach in your repositories, chat and ticket system.
+
+Names, limits and prices can change quickly after a rebrand, so recheck the linked pages before you renew.
