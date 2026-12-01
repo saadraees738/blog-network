@@ -1,0 +1,100 @@
+---
+title: 'Claude projects reach Team and Enterprise: check settings before December 9'
+description: 'Redesigned Claude projects are in beta for Team and Enterprise. How the coordinator and threads work, who is excluded and what happens on 9 December.'
+status: published
+queueReason: ''
+publishDate: 2026-12-01
+lastVerified: 2026-12-01
+category: AI Agents
+author: saad-r
+heroImage: /images/site1/claude-projects-beta-team-enterprise-december-9-default-cover.jpg
+heroAlt: 'AI-generated illustration of one central block linked to several smaller blocks, with the title Claude Projects for Team and Enterprise'
+imageCredit: 'Cover image generated with AI (FLUX.1 schnell via Cloudflare Workers AI); title and layout added by Stackbrook'
+affiliateLinks: false
+testedFirstHand: false
+quickAnswer: Anthropic announced on 30 November 2026 that its redesigned Claude projects are coming to Team and Enterprise plans in beta. One coordinator chat splits work into parallel threads. For eligible Team organizations projects start turning on by default on 9 December unless an Owner selects Keep disabled. On Enterprise they stay off until an Owner turns them on.
+sources:
+  - title: 'Claude projects are now in beta on Team and Enterprise plans (Claude, 30 November 2026)'
+    url: https://claude.com/resources/articles/claude-projects-beta-on-team-and-enterprise
+    accessed: 2026-12-01
+  - title: 'Let Claude coordinate ongoing work with Projects (Claude Code Docs)'
+    url: https://code.claude.com/docs/en/claude-projects
+    accessed: 2026-12-01
+  - title: 'What are projects? (Claude Help Center)'
+    url: https://support.claude.com/en/articles/9517075-what-are-projects
+    accessed: 2026-12-01
+factCheck:
+  status: passed
+  reviewStatus: approved
+  notes: 'Drafted by Claude. One independent AI review round (REVISE with 13 findings - 1 high, 2 medium, 10 low - all applied, no second round). The announcement and Help Center page were read partly through summaries, so wording checks on them are not exhaustive. No published thread cap was found. The feature was not tested.'
+---
+
+On 30 November 2026, Anthropic said its redesigned Claude projects are coming to Team and Enterprise plans, still labelled beta. If you run an eligible Team workspace, there is a date to note: **9 December**, when the feature starts switching on by default.
+
+*Disclosure: this post was drafted by Claude, an AI assistant made by Anthropic, and checked by a separate AI reviewer against the cited pages for figures, dates and wording. This is not a full human review. The product described here is Anthropic's own. Stackbrook did not test it and has no affiliate relationship with Anthropic at the time of writing. The header image is an AI-generated illustration. This is general information, not legal advice.*
+
+## What changes in the new projects
+
+Until now, a Claude project has mainly been a place to keep chats, instructions and knowledge files together. The new version centres on a single ongoing chat in which Claude plays the role of **project coordinator**. You describe the work there. Quick questions are usually answered directly. New work goes to a separate **thread**, or to one already handling that area. Threads can run in parallel, and the coordinator keeps track of what they report.
+
+Anthropic's examples include preparing a launch, with the launch page, support FAQ and announcement email handled in separate threads, and moving several services to a new lint configuration, with a thread for each repository.
+
+![Flow diagram: you describe work to the project coordinator, which starts cloud threads or local threads, and each reports back to the project](/images/site1/claude-projects-beta-team-enterprise-december-9-default-chart.svg)
+*Chart created by Stackbrook from the cited pages.*
+
+There are two kinds of thread:
+
+- **Cloud threads** run as cloud sessions, so they do not depend on your laptop staying open. They start with the project's instructions, files, repositories and memory.
+- **Local threads** run on your own computer through Remote Control. They can use that machine's files and tools, start without the project's memory files, and only run while the computer is awake with Remote Control on. The documentation requires Claude Code 2.1.302 or later, and on Team and Enterprise an Owner must first enable Remote Control.
+
+A new-version project belongs to one person. It cannot be shared with colleagues, which is a real difference from classic projects, where Team and Enterprise members can share unless an Owner has turned sharing off.
+
+## Dates and admin switches
+
+According to the announcement:
+
+- **Team:** for eligible organizations, projects start turning on by default on 9 December unless an Owner selects **Keep disabled**.
+- **Enterprise:** projects stay off until an Owner turns them on.
+- As the Project coordinator setting rolls out, Owners can turn the feature on in **Organization settings > Projects**, so you may not see the switch yet.
+
+The Claude Code documentation lists three settings for Team and Enterprise Owners, in order: cloud sessions (under Claude Code), Chat and Cowork unified (under Capabilities), then Project coordinator (under Projects). Enterprise organizations that use custom roles also need to grant six matching permissions.
+
+Turning the feature off later does not remove projects. According to the documentation, members keep access for reading and for pausing, archiving or deleting them, but new messages and new threads are blocked and scheduled runs are skipped. A thread that is mid-run is allowed to carry on.
+
+## Who cannot use it
+
+The announcement says some organizations cannot use projects, including those with:
+
+- the HIPAA-ready configuration
+- zero data retention, including for Claude Code
+- customer-managed encryption keys
+- some custom data retention settings
+- access through a third-party provider such as Amazon Bedrock
+
+The documentation also says projects are not available in the terminal CLI or the VS Code and JetBrains extensions. They work on the web and in the desktop and mobile apps. On Enterprise, Lite seats are not eligible. Standard and Chat seats, which do not include Claude Code, can open projects from the claude.ai sidebar but not the Code tab; with custom roles they also need the two Claude Code permissions.
+
+## What happens to your existing projects
+
+Existing Team and Enterprise projects become **classic projects** and keep working as before. Upgrading one is optional, and only the member who created it can do it. Shared projects and some others cannot be upgraded, and organizations with custom data retention cannot upgrade at launch. An upgrade copies instructions, files and memory into a new project and archives the original, which can be restored. Work added to the new project is not copied back.
+
+The consumer plans are handled differently. The Help Center says some existing Pro, Max and Ultra projects have started moving to the new version in stages.
+
+## Usage, repositories and limits
+
+Several threads working at once use up your plan faster than a single chat. The announcement says prices do not change, and that usage is billed according to where the project was created: as Cowork if started from the Chat tab, or as Claude Code if started from the Code tab. Enterprise members can also add project tags (beta), similar to cost codes, to new projects they create, with some limits.
+
+A project does not need a code repository. If you do attach one for cloud threads, the documentation says it must be on github.com, your account needs push access, and the Claude GitHub App must be installed. Cloud threads also use the connectors on your claude.ai account, so review which ones are switched on.
+
+The documentation also states these limits: project instructions up to 16,000 characters, uploads of up to 1,000 files and 2 GB at a time, 480 MB per file, and 10 folders (including Google Drive folders) per project. We found no published cap on the number of threads.
+
+## A checklist before 9 December
+
+These are our suggestions, not Anthropic's:
+
+1. Decide whether your Team workspace should have projects on. If not, an Owner should check under the Project coordinator toggle in **Organization settings > Projects** and, if a notice says projects will be turned on, select **Keep disabled** before 9 December. The setting may still be rolling out.
+2. Review connectors and repository access. Threads usually run in auto mode when it is available, so most tool calls go ahead without asking, and cloud threads do not read permission rules in a repository's Claude settings file.
+3. Tell staff that new projects are private to their creator. Keep shared reference material in classic projects for now, where sharing is allowed.
+4. Try one low-risk task first and watch how much of your usage limit it takes.
+5. Ask threads on long code tasks to commit and push progress. The documentation warns that uncommitted changes can be lost if a cloud session cannot resume.
+
+This is a beta, so labels, limits and eligibility may change. Check your own settings screen before relying on any detail here.
