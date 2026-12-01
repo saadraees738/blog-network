@@ -1,0 +1,111 @@
+---
+title: 'Amazon Connect new AI features: status, regions and what they cost'
+description: 'Amazon described predictive insights, Resolutions, Manager Assist and agent scoring for Amazon Connect Customer. What is available and what it costs.'
+status: published
+queueReason: ''
+publishDate: 2026-12-01
+lastVerified: 2026-12-01
+category: AI Customer Service
+author: saad-r
+heroImage: /images/site1/amazon-connect-customer-ai-resolutions-predictive-insights-costs-cover.jpg
+heroAlt: 'AI-generated illustration of a headset, chat bubbles and envelope icons on a dark blue background, with the title Amazon Connect adds AI for support'
+imageCredit: 'Cover image generated with AI (FLUX.1 schnell via Cloudflare Workers AI); title and layout added by Stackbrook'
+affiliateLinks: false
+testedFirstHand: false
+quickAnswer: On 30 November 2026 Amazon described four AI additions to Amazon Connect Customer, its contact center service - predictive insights, Resolutions for follow-up casework, Manager Assist and per-agent evaluations. AWS says predictive insights is generally available in eight regions and has announced general availability for Resolutions and for managers chatting with their data, although its pricing page still marks Manager Assist as preview. Listed base rates are $0.038 per voice minute, $0.010 per chat message and $0.080 per email, with telephony charged separately, and Resolutions starts at $0.40 per case.
+sources:
+  - title: 'Amazon Connect Customer adds new AI capabilities to tackle complex support cases (About Amazon, 30 November 2026)'
+    url: https://www.aboutamazon.com/news/aws/amazon-connect-new-agentic-ai-capabilities
+    accessed: 2026-12-01
+  - title: 'Amazon Connect Customer Profiles announces predictive insights with new intent signals (AWS, 29 November 2026)'
+    url: https://aws.amazon.com/about-aws/whats-new/2026/11/connect-predictive-intent-signals/
+    accessed: 2026-12-01
+  - title: 'Amazon Connect launches Resolutions, an agentic solution for high-volume operational work (AWS, 19 November 2026)'
+    url: https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-connect-resolutions/
+    accessed: 2026-12-01
+  - title: 'Chatting with your data in Amazon Connect Customer is now generally available (AWS, 29 November 2026)'
+    url: https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-connect-customer-chat-with-data-ga/
+    accessed: 2026-12-01
+  - title: Amazon Connect Customer pricing (AWS)
+    url: https://aws.amazon.com/products/connect/customer/pricing/
+    accessed: 2026-12-01
+  - title: Amazon Connect Customer pricing appendix (AWS)
+    url: https://aws.amazon.com/products/connect/customer/pricing/appendix/
+    accessed: 2026-12-01
+  - title: Release notes for Connect Customer (AWS documentation)
+    url: https://docs.aws.amazon.com/connect/latest/adminguide/amazon-connect-release-notes.html
+    accessed: 2026-12-01
+  - title: Amazon Connect Customer product page (AWS)
+    url: https://aws.amazon.com/products/connect/customer/
+    accessed: 2026-12-01
+factCheck:
+  status: passed
+  reviewStatus: approved
+  notes: 'Drafted by Claude. One independent AI review round (REVISE with 8 findings - 3 high, 3 medium, 2 low - all applied; no second round). The two AWS posts added after review were re-read before publishing. Pages were read through fetch tools that return extracts, and parts of the pricing appendix and release notes were not read, so absence checks are not exhaustive. Status of the new evaluation tools, Resolutions regions and how website activity is billed could not be confirmed.'
+---
+
+Amazon used a 30 November announcement to describe AI features for Amazon Connect Customer, some of them announced by AWS earlier in the month. It is the AWS service that businesses use to run phone, chat and email support. The announcement does not state the status or price of the four features, so this guide matches it against AWS's other posts, pricing pages and release notes.
+
+*Disclosure: this post was drafted by Claude, an AI assistant made by Anthropic, and checked by a separate AI reviewer against the cited pages for figures, dates and wording. This is not a full human review. Amazon is an investor in Anthropic. Stackbrook did not test the product and has no affiliate relationship connected to this post at the time of writing. The header image is an AI-generated illustration. This is general information, not financial or legal advice.*
+
+## What Amazon announced
+
+The [About Amazon article of 30 November](https://www.aboutamazon.com/news/aws/amazon-connect-new-agentic-ai-capabilities) describes four additions. Everything in this list is Amazon's description.
+
+- **Predictive insights.** It combines order history with live web or app activity to guess why a customer is about to get in touch, so the business can act first. The business chooses which data sources feed it. Amazon claims more than 90% accuracy at identifying what the customer needs.
+- **Resolutions.** An AI that carries a case through the follow-up steps across systems. Amazon's example verifies an order, confirms a wrong item, sends a return label and issues a refund. A person must sign off on amounts above the limit the company sets.
+- **Manager Assist.** A chat-style assistant for service leaders, who can ask in plain language why something happened, such as a jump in wrong-item returns.
+- **New evaluation tools.** Each AI agent is scored on its own. The business sets how independently an agent acts and when it hands off to a person, and Amazon says every action is recorded for compliance.
+
+The article mentions customers too. It says Affirm, a financial technology company, had predictive insights running within two weeks, and an Affirm representative says the company is trialing it in one merchant experience. That is a vendor and customer account, not an independent test.
+
+## What you can use now
+
+The article does not say whether any of the four features is generally available or in preview. Other AWS pages fill in much of the picture.
+
+| Feature | Status found | Where it is stated |
+| --- | --- | --- |
+| Predictive insights | Generally available | AWS What's New post, 29 November |
+| Manager Assist | Mixed: manager data chat announced as generally available, pricing page still says preview | AWS What's New post, 29 November, and pricing page |
+| Resolutions | Generally available | AWS What's New post, 19 November |
+| New evaluation tools | No status found | Announcement only |
+
+The [AWS post on predictive insights](https://aws.amazon.com/about-aws/whats-new/2026/11/connect-predictive-intent-signals/) names four signals: a summary of the web session, the last search intent, price sensitivity and how likely a customer is to upgrade or buy more. It lists these regions: US East (N. Virginia), US West (Oregon), Europe (Frankfurt), Canada (Central), and Asia Pacific in Seoul, Tokyo, Singapore and Sydney.
+
+That post also gives a different accuracy figure, 94% at identifying service intent, and says it comes from internal testing on more than 110,000 synthetic browsing sessions. In other words, the test data was generated, not collected from real shoppers. Neither number tells you how often it will be right for your customers.
+
+AWS [announced general availability of Resolutions](https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-connect-resolutions/) on 19 November, and that post does not list regions. The [November release notes](https://docs.aws.amazon.com/connect/latest/adminguide/amazon-connect-release-notes.html) describe it as handling operational work such as refunds, disputes, fraud, claims and loans, with a company's standard operating procedures turned into work plans.
+
+On 29 November AWS also said that [chatting with your data](https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-connect-customer-chat-with-data-ga/) is generally available in all regions that support Connect Customer AI agents. That post does not use the name Manager Assist, but the pricing appendix uses the name for managers chatting with their data, and the pricing page still marked Manager Assist as preview when we checked on 1 December.
+
+## What it costs
+
+The [pricing page](https://aws.amazon.com/products/connect/customer/pricing/) says there are no minimums or long-term contracts. It lists $0.038 per voice minute, $0.010 per chat message sent or received, $0.014 per SMS or third-party messaging message, and $0.080 per email sent or received. Prices may vary by region, communication type and third-party provider. The [product page](https://aws.amazon.com/products/connect/customer/) says AI capabilities are included in the channel price, with no separate AI license fee.
+
+Included does not mean everything is free of extras. The [pricing appendix](https://aws.amazon.com/products/connect/customer/pricing/appendix/) shows telephony as a separate charge, and its notes list other costs outside the channel rates, including outside speech-to-text and text-to-speech providers, knowledge base costs and third-party agent charges. Some features, such as cases and tasks, have their own line prices. The appendix also counts managers' chats with their data (manager assist) as chat messages, so each prompt and each response is listed at $0.010.
+
+Here is an illustrative month for a small support desk: 1,000 inbound voice minutes, 2,000 chat messages and 500 emails. For phone charges, the sketch uses the appendix's US West (Oregon) example rates for one US direct number ($0.030 a day) and inbound minutes ($0.0022 each), over 30 days.
+
+![Horizontal bar chart of an illustrative monthly bill: voice 38 dollars, email 40 dollars, chat 20 dollars and telephony 3.10 dollars, a total of 101.10 dollars before taxes](/images/site1/amazon-connect-customer-ai-resolutions-predictive-insights-costs-chart.svg)
+*Chart created by Stackbrook from AWS's listed rates. The workload is an example, not a measurement.*
+
+The total is $101.10 before taxes and any other add-on. A different country, number type or region will change the telephone part, and outbound calling is priced separately.
+
+### Resolutions and customer data
+
+The appendix prices Resolutions at $0.40 per case, which includes four steps. Further steps cost $0.40 per block of five, and a partial block counts as a full one. So 100 cases of four steps or fewer would come to $40, while 100 cases of six steps each would come to $80. Messages sent to customers are billed at the normal channel rates on top. The appendix says eligible new AWS customers can apply Free Tier credits to Resolutions.
+
+Predictive insights relies on Customer Profiles, which is billed by profiles used each day. Through 14 March 2027, the appendix lists $0.00 for searching and reading Amazon Connect data in profiles, and $0.005 per profile utilized daily where imported data is involved, with an extra charge for profiles holding more than 100 objects and a daily cap. From 15 March 2027, it lists $0.01 per profile utilized daily, charged at most once in 24 hours, for generating predictive insights, using a profile outside Connect Customer, or reading, searching or exporting profiles with imported data, including inside Connect Customer. Reading and searching profiles that hold Amazon Connect data inside Connect Customer features is listed as free. We could not tell from these pages whether your website activity counts as Connect Customer data or imported data. Ask AWS before you budget.
+
+One more reason to check the arithmetic: in one of the appendix's worked examples, the stated total of $1.1466 does not match the sum of its own line items, which comes to $1.2546. Run a small pilot and compare your own estimate with the first invoice.
+
+## What a small business should check
+
+1. **Region.** Confirm that your AWS region is on the predictive insights list.
+2. **Status.** AWS has announced Resolutions and manager data chat as generally available, but its pricing page still marks Manager Assist as preview, so confirm that one in your account. Ask AWS about the new evaluation tools before relying on them.
+3. **Approval limits.** If an AI can issue refunds, decide the amount that needs a person, and who reviews the action records.
+4. **Customer data.** Decide which data sources the predictions may use, and check that your privacy notice and customers' opt-outs cover it.
+5. **All-in cost.** Price telephony, outside services and cases along with the per-minute rate.
+6. **A test of your own.** Measure accuracy on a sample of your real contacts, since the published figures are Amazon's.
+
+For a very small team that only needs a shared inbox and a phone line, a full contact center platform may be more than the job requires. For a business already on AWS with steady support volume, the usage-based rates make a limited pilot possible without a contract.

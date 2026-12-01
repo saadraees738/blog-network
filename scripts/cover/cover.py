@@ -9,8 +9,9 @@ def f(w,s):
 W,H=1200,630
 ACC={'Search':(56,189,248),'CRM':(76,201,240),'Automation':(255,138,61),'AI Coding':(167,139,250),'AI Video':(244,114,182),'AI Images':(250,204,21),
      'AI Writing':(52,211,153),'AI Assistants':(251,146,120),'AI Productivity':(45,212,191),'AI Meetings':(129,140,248),
-     'AI Explainers':(96,165,250),'AI Hardware':(251,191,36),'Robots':(248,113,113),'AI Safety':(74,222,128),'AI Presentations':(232,121,249),'Gaming':(45,212,191),'AI Models':(129,140,248),'AI Agents':(52,211,153),'AI Privacy':(94,234,212),'AI Developer Tools':(45,212,191),'AI Infrastructure':(56,189,248),'AI Shopping':(250,204,21),'AI Music':(244,114,182),'AI Phones':(96,165,250),'AI Social Media':(129,140,248),'AI Search':(96,165,250),'AI Business':(45,212,191),'Online Safety':(74,222,128),'Messaging Apps':(74,222,128),'AI 3D':(45,212,191),'AI Browsers':(251,146,60),'AI Voice':(192,132,252),'AI in Cars':(56,189,248),'AI Email':(45,212,191)}
+     'AI Explainers':(96,165,250),'AI Hardware':(251,191,36),'Robots':(248,113,113),'AI Safety':(74,222,128),'AI Presentations':(232,121,249),'Gaming':(45,212,191),'AI Models':(129,140,248),'AI Agents':(52,211,153),'AI Privacy':(94,234,212),'AI Developer Tools':(45,212,191),'AI Infrastructure':(56,189,248),'AI Shopping':(250,204,21),'AI Music':(244,114,182),'AI Phones':(96,165,250),'AI Social Media':(129,140,248),'AI Search':(96,165,250),'AI Business':(45,212,191),'Online Safety':(74,222,128),'Messaging Apps':(74,222,128),'AI 3D':(45,212,191),'AI Browsers':(251,146,60),'AI Voice':(192,132,252),'AI in Cars':(56,189,248),'AI Email':(45,212,191),'AI Customer Service':(251,191,36)}
 POSTS={
+'amazon-connect-customer-ai-resolutions-predictive-insights-costs':('AI Customer Service','Amazon Connect adds AI for support'),
 'eu-ai-act-december-2-2026-nudifier-ban-marking-deadline':('AI Policy','EU AI Act: what changes 2 December'),
 'cursor-is-now-grok-build-what-changes-december-7':('AI Coding','Cursor is now Grok Build'),
 'siri-ai-news-answers-publisher-partners-who-can-use-it':('AI Search','Siri AI adds news partners'),
