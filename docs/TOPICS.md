@@ -133,3 +133,4 @@ P96. published | AI Privacy | Google Search Services History AI training opt-out
 P97. published | AI Agents | Claude projects beta for Team and Enterprise, December 9 default-on (2026-12-01; Claude announcement 30 Nov + Claude Code projects docs + Help Center projects article)
 P98. published | AI Search | Siri AI news publisher partnerships and who can use the beta (2026-12-01; Apple Newsroom 30 Nov and 26 Oct + two Apple Support pages)
 P99. published | AI Coding | Cursor renamed Grok Build, December 7 @Build switch and plan checks (2026-12-01; Grok news 30 Nov + forum posts 30 Nov and 12 Oct + Grok product and pricing pages + Cursor blog 14 Aug; Teams tab unreadable)
+P100. published | AI Policy | EU AI Act 2 December 2026 nudifier bans and marking deadline (2026-12-01; Regulation 2026/1744 + Commission AI Act page, Service Desk timeline and Articles 2, 3, 5, 50, 99 + Article 50 FAQ)
