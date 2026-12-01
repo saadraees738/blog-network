@@ -131,3 +131,4 @@ P94. published | AI Assistants | Claude Plugins page for Team plans and the Skil
 P95. published | Robots | Serve Robotics and Nvidia Serve Link announcement explained (2026-11-30; Serve investor releases 30 and 5 Nov + GlobeNewswire 11 Nov delivery portal and Q3 results; Nvidia docs not opened)
 P96. published | AI Privacy | Google Search Services History AI training opt-out how-to (2026-11-30; Google blog 30 Nov + three Search Help pages)
 P97. published | AI Agents | Claude projects beta for Team and Enterprise, December 9 default-on (2026-12-01; Claude announcement 30 Nov + Claude Code projects docs + Help Center projects article)
+P98. published | AI Search | Siri AI news publisher partnerships and who can use the beta (2026-12-01; Apple Newsroom 30 Nov and 26 Oct + two Apple Support pages)
