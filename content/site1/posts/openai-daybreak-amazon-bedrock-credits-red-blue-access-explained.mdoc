@@ -1,0 +1,84 @@
+---
+title: 'OpenAI Daybreak on Amazon Bedrock explained: Red, Blue, credits and who can apply'
+description: 'OpenAI and AWS put Daybreak cyber models on Amazon Bedrock for eligible customers. What Red and Blue mean, the credit offer, how to apply and what the pages leave out.'
+status: published
+queueReason: ''
+publishDate: 2026-12-02
+lastVerified: 2026-12-02
+category: AI Infrastructure
+author: saad-r
+heroImage: /images/site1/openai-daybreak-amazon-bedrock-credits-red-blue-access-explained-cover.jpg
+heroAlt: 'AI-generated illustration of a glowing blue cloud with a red shield and a blue shield hanging beneath it on a dark background'
+imageCredit: 'Cover image generated with AI (FLUX.1 schnell via Cloudflare Workers AI); title and layout added by Stackbrook'
+affiliateLinks: false
+testedFirstHand: false
+quickAnswer: OpenAI and AWS say eligible AWS customers can now use Daybreak Red (GPT-6 Cyber) and Daybreak Blue (GPT-6 Sol and GPT-6 Luna) on Amazon Bedrock. Access needs OpenAI approval, and OpenAI describes up to 25 million dollars in AWS credits, 50,000 dollars per customer, expiring 31 March 2027. No page gives model prices or rate limits.
+sources:
+  - title: 'OpenAI and AWS expand partnership at re:Invent (OpenAI, 1 December 2026)'
+    url: https://openai.com/index/openai-aws-reinvent-2026/
+    accessed: 2026-12-02
+  - title: 'Daybreak Red: GPT-6 Cyber and Daybreak Blue: GPT-6 Sol and GPT-6 Luna now available on Amazon Bedrock (AWS What''s New, 1 December 2026)'
+    url: https://aws.amazon.com/about-aws/whats-new/2026/12/openai-daybreak-red-6-cyber-blue-6-sol-luna-on-amazon-bedrock/
+    accessed: 2026-12-02
+  - title: 'OpenAI and AWS partnership (OpenAI, Daybreak credit program page)'
+    url: https://openai.com/business/partners/aws/
+    accessed: 2026-12-02
+  - title: 'OpenAI Daybreak - Trusted Access (OpenAI Help Center)'
+    url: https://help.openai.com/en/articles/20001258-openai-daybreak-trusted-access
+    accessed: 2026-12-02
+  - title: 'Accelerate cyber defense with OpenAI and AWS: Daybreak Red and Daybreak Blue (AWS Machine Learning Blog, 11 August 2026)'
+    url: https://aws.amazon.com/blogs/machine-learning/accelerate-cyber-defense-with-openai-and-aws-daybreak-red-daybreak-blue-now-available-to-eligible-customers-on-amazon-bedrock/
+    accessed: 2026-12-02
+factCheck:
+  status: passed
+  reviewStatus: approved
+  notes: 'Drafted by Claude. One independent AI review round (REVISE with 11 findings - 1 high, 4 medium, 6 low - all applied, no second round). Not verified: IAM, CloudTrail and VPC claims (removed), model names and benchmark figures beyond what the vendor pages state, the Bedrock region list, credit amounts on the partner page (none shown), and the live Help Center table date. The product was not tested.'
+---
+
+If your business already runs on AWS and you do security work, a December 1 announcement may matter: OpenAI and AWS say a set of OpenAI security models called Daybreak is now on Amazon Bedrock for eligible customers. This post sums up what five official pages say, where they disagree, and what you would actually have to do to get access.
+
+*Disclosure: this post was drafted by Claude, an AI assistant made by Anthropic, and checked by a separate AI reviewer against the cited pages for figures, dates and wording. This is not a full human review. OpenAI is a competitor of Anthropic, and Amazon has a commercial relationship with Anthropic (this comes from outside the cited pages), so read the framing with that in mind. Stackbrook did not test any of the products and has no affiliate relationship with OpenAI or AWS at the time of writing. The header image is an AI-generated illustration. This is general information, not legal or financial advice.*
+
+## What was announced
+
+An AWS "What's New" post dated 1 December 2026 says Daybreak Red, built on GPT-6 Cyber, and Daybreak Blue, built on GPT-6 Sol and GPT-6 Luna, are available on Amazon Bedrock. OpenAI's own post of the same date adds that GPT-6.2 Cyber is "coming soon" to Bedrock, that Codex is available on Bedrock, and that Amazon Bedrock Managed Agents for OpenAI is in public preview.
+
+OpenAI's Help Center describes Daybreak as a trusted-access programme for approved security use of its models. The AWS page says inference runs with zero-operator access enforced at the chip. Treat that as a vendor claim; we did not check it.
+
+## Red versus Blue
+
+OpenAI's Help Center describes Blue as the recommended starting tier for most security teams. Its listed uses are vulnerability triage, secure code review, malware analysis, detection engineering, incident response and patch validation. Red is described as for "advanced, authorized security assessments and controlled vulnerability research", and it is open only to approved business or enterprise organisations, not individuals.
+
+The practical difference is how often the model refuses security requests. The Help Center table, which says only "Updated: 17 hours ago" with no absolute date, lists reduced refusals for Blue on the oldest models, standard safeguards for Blue on newer ones, and reduced refusals for Red throughout.
+
+![Table-style diagram of which Daybreak tier gets reduced refusals or standard safeguards for each OpenAI model group](/images/site1/openai-daybreak-amazon-bedrock-credits-red-blue-access-explained-chart.svg) *Chart created by Stackbrook from the cited pages.*
+
+Two details are easy to miss. Turning on Red in a workspace does not grant GPT-6 Cyber: the Help Center says that needs a separate approval. And approval alone does not switch the reduced refusals on, because admins must enable Daybreak per user group or API project, and the defaults are off.
+
+AWS also reports a vendor benchmark: GPT-6 Cyber scores 48.5% on ExploitGym against 32.1% for GPT-5.6 Cyber, which the page calls a 51% relative improvement. We have not seen the benchmark's method, so treat the figure as unverified.
+
+## The credit offer
+
+OpenAI's post says it is funding up to $25 million in AWS credits for eligible customers in essential-services industries, with each eligible customer able to receive $50,000 toward qualifying Daybreak models on Bedrock. It says the credits expire on 31 March 2027. By our arithmetic, not the page's, that is at most 500 customers if every grant were $50,000.
+
+The OpenAI partner page is vaguer. It states no dollar amounts, but confirms the expiry and says the programme is for AWS customers in essential-services sectors it lists as healthcare, financial services, transportation, food systems, water, communications and energy, and says eligibility also depends on other programme requirements. It also says OpenAI reviews model access and credit eligibility separately, and that you must complete a joint workshop with AWS and OpenAI security experts before credits are issued. So the $25 million and $50,000 figures come only from the OpenAI announcement; the partner page shows no amounts, so the figures rest on the announcement alone.
+
+## How to get access
+
+1. Register interest through the form on OpenAI's AWS partner page, which asks whether you want model access, credits or both and requires consent to share contact details with AWS. The page says registering does not guarantee approval. The AWS page also points customers to their account team.
+2. Separately, apply for Daybreak Trusted Access. Individuals must be 18 or older; enterprises apply through their admin settings, and governments use a separate form. The Help Center says review is not automatic.
+3. If approved, AWS says to work with your account team to request access on AWS.
+
+OpenAI's Help Center restricts use to authorised defensive work on systems you own or are allowed to test, not customer-facing products or access for third parties. The same article also says Trusted Access and Zero Data Retention are separate, and that a purchase alone does not guarantee access.
+
+## What the pages do not say
+
+- **Price and limits.** None of the pages gives per-token prices, quotas or rate limits for the Daybreak models on Bedrock.
+- **Regions.** The December page says only "supported AWS Regions". An earlier AWS blog from 11 August named US East (Ohio) for the older GPT-5.6 versions, so current availability is unconfirmed.
+- **Model names.** The August blog used GPT-5.6 names, while December uses GPT-6 names, and we found no explanation on either page (the December page calls GPT-6 Cyber a specialised variant of GPT-6 Astra).
+- **Data handling.** The August blog says flagged traffic can be retained by AWS for up to 30 days, and that customers can ask about zero data retention. The December page describes a Private Safety Processing preview for Red that keeps retained safety-review data in the customer's own S3 bucket under its own KMS key. It does not say how this relates to the 30-day retention in the August post.
+- **Who counts as eligible.** The AWS pages say "eligible customers" without defining it.
+
+## Who this is for
+
+The pages do not state whether small businesses qualify. The credit programme names essential-services sectors, and the use rules describe authorised defensive security work. OpenAI describes Blue as the recommended starting tier, and AWS says approved customers should work with their account team to request access, which is also where regions and costs would have to be confirmed.

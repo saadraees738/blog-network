@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" font-family="Helvetica,Arial,sans-serif">
+<rect width="1200" height="630" fill="#0f1b2d"/>
+<text x="50" y="62" font-size="32" font-weight="700" fill="#ffffff">Daybreak Blue vs Red: safeguards by model</text>
+<text x="50" y="96" font-size="19" fill="#9fb3c8">As listed in OpenAI's Daybreak Trusted Access help article (checked 2 Dec 2026)</text>
+<rect x="50" y="130" width="1100" height="52" rx="8" fill="#1d3150"/>
+<text x="70" y="164" font-size="22" font-weight="700" fill="#ffffff">Model group</text>
+<text x="640" y="164" font-size="22" font-weight="700" fill="#4fd1c5">Daybreak Blue</text>
+<text x="900" y="164" font-size="22" font-weight="700" fill="#f5a524">Daybreak Red</text>
+<text x="70" y="226" font-size="21" fill="#ffffff">GPT-5.5, GPT-5.6 Sol, GPT-6 Luna, GPT-6 Sol</text>
+<text x="640" y="226" font-size="21" fill="#ffffff">Reduced refusals</text>
+<text x="900" y="226" font-size="21" fill="#ffffff">Reduced refusals</text>
+<line x1="50" y1="248" x2="1150" y2="248" stroke="#2c4467"/>
+<text x="70" y="292" font-size="21" fill="#ffffff">GPT-6.1 Sol, GPT-6.1 Terra, GPT-6 Astra</text>
+<text x="640" y="292" font-size="21" fill="#ffffff">Standard safeguards*</text>
+<text x="900" y="292" font-size="21" fill="#ffffff">Reduced refusals</text>
+<line x1="50" y1="314" x2="1150" y2="314" stroke="#2c4467"/>
+<text x="70" y="358" font-size="21" fill="#ffffff">GPT-6.2 Astra, GPT-6.2 Sol</text>
+<text x="640" y="358" font-size="21" fill="#ffffff">Standard safeguards</text>
+<text x="900" y="358" font-size="21" fill="#ffffff">Reduced refusals**</text>
+<line x1="50" y1="380" x2="1150" y2="380" stroke="#2c4467"/>
+<text x="70" y="424" font-size="21" fill="#ffffff">GPT-5.6 Cyber; GPT-5.5 Cyber (existing access)</text>
+<text x="640" y="424" font-size="21" fill="#9fb3c8">Not available</text>
+<text x="900" y="424" font-size="21" fill="#ffffff">Reduced refusals</text>
+<line x1="50" y1="446" x2="1150" y2="446" stroke="#2c4467"/>
+<text x="70" y="490" font-size="21" fill="#ffffff">GPT-6 Cyber</text>
+<text x="640" y="490" font-size="21" fill="#9fb3c8">Not available</text>
+<text x="900" y="490" font-size="21" fill="#ffffff">Red + separate approval</text>
+<text x="50" y="548" font-size="16" fill="#9fb3c8">* A Blue user in a Red-approved workspace can get reduced refusals. ** GPT-6.2 models need Red approved and enabled.</text>
+<text x="50" y="580" font-size="17" fill="#9fb3c8">Chart by Stackbrook from OpenAI Help Center. Approval is not automatic; the table may change.</text></svg>
