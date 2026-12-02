@@ -136,6 +136,7 @@ POSTS={
 'us-hyperscale-data-centers-electricity-study-explained':('AI Infrastructure','Data center power use'),
 'embodied-ai-air-factory-robot-explained':('Robots','Swiss factory robot AIR'),
 'genie-4-project-genie-explained-who-can-use-it':('AI Video','Genie 4 explained'),
+'apple-intelligence-siri-ai-daily-limits-icloud-plus-explained':('AI Phones','Siri AI daily limits and iCloud+'),
 }
 def wrap(d,t,font,maxw):
     lines=[];cur=''

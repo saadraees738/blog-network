@@ -137,3 +137,4 @@ P100. published | AI Policy | EU AI Act 2 December 2026 nudifier bans and markin
 P101. published | AI Customer Service | Amazon Connect Customer AI features, status, regions and rates (2026-12-01; About Amazon 30 Nov + three AWS What's New posts + pricing, appendix, product page and release notes)
 P102. published | AI Models | Nvidia 1 December open models, Nemotron 4 timing and what is available (2026-12-01; Nvidia newsroom release + Decision docs guide + Alpamayo2-Edge card and repo + GR00T 2 research page)
 P103. published | AI Assistants | Claude for Apple Watch explained, requirements, plans and permissions (2026-12-02; three Claude Help Center pages; TechCrunch report and recording-sharing article not read)
+P104. published | AI Phones | Siri AI and Apple Intelligence daily limits and iCloud+ multiples explained (2026-12-02; Apple Support pages 127901 and 127893 + Apple Newsroom Sept 2026; Usage Terms not read, 27.3 reduction claim unconfirmed and omitted)

@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" font-family="Helvetica,Arial,sans-serif">
+<rect width="1200" height="630" fill="#0f1b2d"/>
+<text x="50" y="62" font-size="32" font-weight="700" fill="#ffffff">Apple Intelligence and Siri AI daily limits by plan</text>
+<text x="50" y="96" font-size="19" fill="#9fb3c8">Multiple of the standard device limit, per Apple Support (published 16 Nov 2026)</text>
+<text x="50" y="180" font-size="22" fill="#ffffff">Free</text>
+<rect x="260" y="150" width="34" height="44" rx="6" fill="#4fd1c5"/>
+<text x="308" y="180" font-size="21" font-weight="700" fill="#ffffff">Standard device limit</text>
+<text x="50" y="248" font-size="22" fill="#ffffff">iCloud+ 50 GB</text>
+<rect x="260" y="218" width="34" height="44" rx="6" fill="#4fd1c5"/>
+<text x="308" y="248" font-size="21" font-weight="700" fill="#ffffff">Standard device limit</text>
+<text x="50" y="316" font-size="22" fill="#ffffff">iCloud+ 200 GB</text>
+<rect x="260" y="286" width="68" height="44" rx="6" fill="#f5a524"/>
+<text x="342" y="316" font-size="21" font-weight="700" fill="#ffffff">Up to 2X</text>
+<text x="50" y="384" font-size="22" fill="#ffffff">iCloud+ 2 TB</text>
+<rect x="260" y="354" width="170" height="44" rx="6" fill="#f5a524"/>
+<text x="444" y="384" font-size="21" font-weight="700" fill="#ffffff">Up to 5X</text>
+<text x="50" y="452" font-size="22" fill="#ffffff">iCloud+ 6 TB</text>
+<rect x="260" y="422" width="340" height="44" rx="6" fill="#f5a524"/>
+<text x="614" y="452" font-size="21" font-weight="700" fill="#ffffff">Up to 10X</text>
+<text x="50" y="520" font-size="22" fill="#ffffff">iCloud+ 12 TB</text>
+<rect x="260" y="490" width="680" height="44" rx="6" fill="#f5a524"/>
+<text x="954" y="520" font-size="21" font-weight="700" fill="#ffffff">Up to 20X</text>
+<text x="50" y="580" font-size="17" fill="#9fb3c8">Limits are per feature category and per device, reset daily, and can vary by request and demand. Increased Siri AI access: not in EU, UK, Brazil, South Korea.</text>
+<text x="50" y="606" font-size="17" fill="#9fb3c8">Chart by Stackbrook from Apple Support page 127901. Apple says amounts may change.</text></svg>
