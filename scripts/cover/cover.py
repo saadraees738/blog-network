@@ -24,6 +24,7 @@ POSTS={
 'claude-projects-beta-team-enterprise-december-9-default':('AI Agents','Claude Projects for Team and Enterprise'),
 'google-search-history-ai-training-opt-out-how-to':('AI Privacy','Google Search and AI training'),
 'serve-robotics-nvidia-delivery-robots-physical-ai-explained':('Robots','Serve Robotics and Nvidia: what is new'),
+'microsoft-copilot-november-2026-cowork-auto-workspaces-interpreter-explained':('AI Productivity','Copilot November 2026 update'),
 'claude-plugins-page-team-skills-setting-november-30':('AI Assistants',"Claude's new Plugins page"),
 'aws-quick-docs-sheets-slides-preview-dates-plan-costs':('AI Productivity','AWS Quick: docs, sheets, slides'),
 'wp-rocket-cve-2026-125812-update-check-wordpress-site':('Online Safety','WP Rocket flaw: update and check'),
