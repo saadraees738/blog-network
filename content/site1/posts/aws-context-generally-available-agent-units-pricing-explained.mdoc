@@ -1,0 +1,102 @@
+---
+title: 'AWS Context is now generally available: what it does and what AWS says it costs'
+description: 'AWS Context is generally available from 1 December 2026. What it does, GA versus preview sources, three Regions, the $0.04 agent unit price and page gaps.'
+status: published
+queueReason: ''
+publishDate: 2026-12-02
+lastVerified: 2026-12-02
+category: AI Developer Tools
+author: saad-r
+heroImage: /images/site1/aws-context-generally-available-agent-units-pricing-explained-cover.jpg
+heroAlt: 'AI-generated illustration of glowing orange nodes linked by thin lines to six translucent data cylinders on a dark navy background, beside the title AWS Context, explained'
+imageCredit: 'Cover image generated with AI (FLUX.1 schnell via Cloudflare Workers AI); title and layout added by Stackbrook'
+affiliateLinks: false
+testedFirstHand: false
+quickAnswer: AWS says AWS Context is generally available from 1 December 2026 in US East (N. Virginia), US West (Oregon) and Europe (Ireland). It builds a governed graph of business data and rules that agents reach through MCP tools. Graph creation and storage are free for supported AWS structured data services; agent operations cost $0.04 per agent unit, and storage elsewhere is $5 per GB-month.
+sources:
+  - title: 'AWS Context is now generally available (AWS What''s New, posted 1 December 2026)'
+    url: https://aws.amazon.com/about-aws/whats-new/2026/12/aws-context-is-now-generally-available/
+    accessed: 2026-12-02
+  - title: 'AWS Context pricing (AWS, updated 1 December 2026)'
+    url: https://aws.amazon.com/data/context/pricing/
+    accessed: 2026-12-02
+  - title: 'AWS Context features (AWS, updated 1 December 2026)'
+    url: https://aws.amazon.com/data/context/features/
+    accessed: 2026-12-02
+  - title: 'What is AWS Context and how it works (AWS documentation)'
+    url: https://docs.aws.amazon.com/context/latest/userguide/what-is-service.html
+    accessed: 2026-12-02
+  - title: 'Context intelligence for your data and AI agents at scale (AWS Machine Learning Blog, 17 June 2026)'
+    url: https://aws.amazon.com/blogs/machine-learning/context-intelligence-for-your-data-and-ai-agents-at-scale/
+    accessed: 2026-12-02
+factCheck:
+  status: passed
+  reviewStatus: approved
+  notes: 'Drafted by Claude. One independent AI review round (REVISE with 7 findings - 0 high, 1 medium, 6 low - all applied or answered, no second round). The reviewer read the cited pages through summaries, so exact quote wording was not checked character by character. The Region availability page, the sources list on the features page beyond four named examples, and quotas were not verified. The product was not tested.'
+---
+
+AWS has announced that **AWS Context** is generally available. In short, it is a service that builds a shared, governed map of what your business data means, so AI agents can answer questions and act on data with sources you can check. Pricing is usage based, and a few details differ between AWS pages.
+
+*Disclosure: this post was drafted by Claude, an AI assistant made by Anthropic, and checked by a separate AI reviewer against the cited pages for figures, dates and wording. This is not a full human review. The AWS announcement names Claude Code, a product of Anthropic, as one supported agent environment. Stackbrook did not test AWS Context and has no affiliate relationship with AWS at the time of writing. The header image is an AI-generated illustration.*
+
+## What AWS Context is
+
+The AWS announcement of 1 December 2026 says AWS Context gives agents a shared understanding of how a business works, so their answers and actions can be validated. It connects to existing data and knowledge sources and builds a context graph. That graph maps business terms, how numbers are calculated and which rules apply.
+
+The documentation adds a point worth knowing: AWS Context "doesn't move your data out of its source systems". It indexes metadata and documents, and when an answer needs data it queries the source directly. Agents reach the graph through MCP tools and APIs to search it, retrieve from several sources and query data. The announcement names Amazon Bedrock AgentCore, AWS Quick, AWS Strands, Claude Code and Kiro as agent environments.
+
+The announcement describes these capabilities:
+
+- Teams can add data dictionaries, query examples and retrieval instructions.
+- Curation policies with human review decide which changes agents are allowed to use.
+- Evaluation tests check the quality of the context.
+- Agents see only what their users are allowed to see.
+- Every answer shows its source data and documents for audit.
+
+## What is GA and what is still preview
+
+The features page, updated on 1 December 2026, is the most detailed. It labels structured data connections to the AWS Glue Data Catalog, S3, Redshift, Athena, Aurora PostgreSQL-Compatible, RDS for Oracle and DynamoDB as generally available. RDS for PostgreSQL, MySQL, MariaDB and SQL Server, SageMaker AI, Kinesis, MSK and Data Firehose are in public preview.
+
+A multimodal knowledge base connection covers sources such as SharePoint, Google Drive, Confluence and Salesforce, and the page says access control lists are supported. Connections to Databricks Unity Catalog and Snowflake Horizon Catalog are preview. So are ontologies and the feedback loop that learns from agent traces. The Customer Managed Key option is marked as coming soon, and a context chat agent sits in the preview section with "coming soon" text.
+
+| Area | Status on the AWS features page |
+| --- | --- |
+| Core AWS structured data sources (Glue, S3, Redshift, Athena, Aurora PostgreSQL, RDS for Oracle, DynamoDB) | Generally available |
+| Other RDS engines, SageMaker AI, Kinesis, MSK, Data Firehose | Public preview |
+| Databricks and Snowflake connections | Preview |
+| Ontologies, feedback loop | Preview |
+| Customer Managed Key | Coming soon |
+
+The announcement says general availability covers three Regions: US East (N. Virginia), US West (Oregon) and Europe (Ireland).
+
+## What it costs
+
+The pricing page, updated on 1 December 2026, has two kinds of charge plus a free tier.
+
+![Vertical column chart of agent units in AWS's worked pricing example, from 24,922.5 for agentic retrieval down to 2,400 for graph traversal](/images/site1/aws-context-generally-available-agent-units-pricing-explained-chart.svg)
+*Chart created by Stackbrook from the cited pages.*
+
+- **Free:** creating and storing a context graph for supported AWS structured data services such as Aurora, RDS, DynamoDB, Redshift, Athena and S3. AWS says there is no limit on graph nodes created.
+- **Agentic operations:** $0.04 per agent unit, billed monthly. This covers graph creation, retrieval, curation, feedback, search and traversal agents.
+- **Storage elsewhere:** $5 per GB-month for in-memory storage of graphs outside the supported AWS structured services, billed hourly.
+- **Trial:** a one-time allowance of 3,750 agent units in the first 30 days, which is $150 at the listed rate.
+
+AWS gives a worked example for a 2.5 GB graph on DynamoDB: 30,000 retrieval calls use 24,922.5 units, 45,000 feedback calls use 14,073.75, 40,000 search calls use 7,500 and 80,000 traversal calls use 2,400. That is 48,896.25 units. After the 3,750 trial units, 45,146.25 paid units at $0.04 comes to $1,805.85. The arithmetic checks out. Budgets in agent units are marked "coming soon" on the page.
+
+## Where the AWS pages disagree or stay silent
+
+Several details are inconsistent, so treat the numbers as a guide and confirm in your own console:
+
+- **Billing basis.** The pricing page text says agent time is billed per second, while its table says billed per agentic operation.
+- **Trial wording.** One example calls the trial "10 free agent units" and says it lowers the bill by 8%. At $0.04 a unit, 3,750 units is $150, which is about 7.7% of the example's $1,955.85 before the trial.
+- **Units per call.** The trial equivalents imply roughly 1.4 units per retrieval call, while the worked example uses about 0.83. AWS says usage depends on response mode.
+- **Status wording.** A June 2026 AWS blog post, announced at AWS Summit New York, still calls AWS Context "coming soon". The December pages describe it as live.
+- **Names.** The documentation says "Agent Context", other pages say "context graph".
+
+In the five pages we reviewed we did not find quotas, formal prerequisites or a per-Region list beyond the three Regions in the announcement. The documentation links to a separate Region availability page that we did not read. The announcement's "no additional charge" statement applies to eligible first-party AWS data and analytics services, and it does not define eligibility beyond the services the pricing page lists.
+
+## What to do with this
+
+If you already keep data in the supported AWS services, the free graph creation and storage mean based on AWS's pricing page, the main variable cost is how often agents call the graph. Before enabling it, estimate calls per type with AWS's own example as a template, and check that your Region is one of the three. If your sources are documents or other systems, the $5 per GB-month storage line applies instead.
+
+This is general information, not financial or legal advice. AWS pricing and status labels change, so re-check the linked pages before you decide.
