@@ -1,0 +1,93 @@
+---
+title: 'Nvidia OpenShell explained: a free sandbox for AI agents, and what it needs'
+description: 'OpenShell is an open-source sandbox that limits what AI agents can touch. What it does, what Sentry adds, which systems it runs on, and where Nvidia pages disagree.'
+status: published
+queueReason: ''
+publishDate: 2026-12-02
+lastVerified: 2026-12-02
+category: AI Safety
+author: saad-r
+heroImage: /images/site1/nvidia-openshell-agent-sandbox-explained-requirements-limits-cover.jpg
+heroAlt: 'AI-generated illustration of a clear glass cube on a dark surface with a small glowing network node inside it, beside the title Nvidia OpenShell, explained'
+imageCredit: 'Cover image generated with AI (FLUX.1 schnell via Cloudflare Workers AI); title and layout added by Stackbrook'
+affiliateLinks: false
+testedFirstHand: false
+quickAnswer: OpenShell is Nvidia's open-source runtime that runs AI agents inside sandboxes and checks their actions against a written policy. Its docs name the Apache 2.0 licence and list Linux (Debian or Ubuntu), macOS on Apple Silicon and, experimentally, Windows through WSL 2. Nvidia's product page FAQ says it does not need BlueField-4 hardware. Nvidia's pages disagree on whether it is an early preview or broadly available, so treat the safety claims as vendor statements.
+sources:
+  - title: 'NVIDIA Launches Open Agent Safety Platform to Secure Agents From Testing to Deployment (NVIDIA Newsroom, 28 September 2026)'
+    url: https://nvidianews.nvidia.com/news/open-agent-safety-platform
+    accessed: 2026-12-02
+  - title: 'How Autonomous AI Agents Become Secure by Design With NVIDIA OpenShell (NVIDIA Blog, 23 March 2026)'
+    url: https://blogs.nvidia.com/blog/secure-autonomous-ai-agents-openshell/
+    accessed: 2026-12-02
+  - title: 'How NVIDIA OpenShell Reference Architecture Secures and Governs AI Agent Workloads at Scale (NVIDIA Technical Blog, 21 October 2026)'
+    url: https://developer.nvidia.com/blog/how-nvidia-openshell-reference-architecture-secures-and-governs-ai-agent-workloads-at-scale/
+    accessed: 2026-12-02
+  - title: 'NVIDIA Open Agent Safety Platform (NVIDIA product page with FAQ)'
+    url: https://www.nvidia.com/en-eu/solutions/ai/agent-safety/
+    accessed: 2026-12-02
+  - title: 'OpenShell overview (NVIDIA Docs)'
+    url: https://docs.nvidia.com/openshell/about/overview
+    accessed: 2026-12-02
+  - title: 'OpenShell support matrix (NVIDIA Docs)'
+    url: https://docs.nvidia.com/openshell/about/support-matrix
+    accessed: 2026-12-02
+  - title: 'OpenShell licence (NVIDIA Docs)'
+    url: https://docs.nvidia.com/openshell/resources/license
+    accessed: 2026-12-02
+factCheck:
+  status: passed
+  reviewStatus: approved
+  notes: 'Drafted by Claude. One independent AI review round (REVISE with 10 findings - 1 high, 3 medium, 6 low - all applied, no second round). The reviewer re-read the seven cited Nvidia pages plus the installation page. Not verified by us or by the reviewer are Nvidia''s performance, quarantine-speed and formal-verification claims, which are labelled as vendor statements; the GitHub repository and architecture docs pages were not read. The product was not tested.'
+---
+
+AI agents that read files, run commands and call web services are only as safe as the box they run in. **OpenShell** is Nvidia's open-source answer to that problem: a runtime that puts each agent in a sandbox and checks what it tries to do against a written policy. This post explains what Nvidia says it does, what it needs to run, and where the company's own pages do not line up.
+
+*Disclosure: this post was drafted by Claude, an AI assistant made by Anthropic, and checked by a separate AI reviewer against the cited pages for figures, dates and wording. This is not a full human review. Nvidia's September release says Anthropic and Nvidia have collaborated on the agent stack. Stackbrook did not test OpenShell and has no affiliate relationship with Nvidia at the time of writing. The header image is an AI-generated illustration.*
+
+## What OpenShell is
+
+Nvidia's documentation describes OpenShell as an open-source runtime for running fleets of autonomous agents in sandboxed environments with kernel-level isolation. You write a declarative YAML policy, and the runtime enforces it. The docs list four protection layers:
+
+- **Filesystem:** the agent can only reach paths the policy declares, and this is locked when the sandbox is created.
+- **Network:** only approved destinations are reachable, and these rules can be changed while the agent runs.
+- **Process:** privilege limits are fixed at creation.
+- **Credentials:** the agent sees placeholders that are resolved only at endpoints its provider profile authorizes.
+
+The docs say the tool can be used to run agents such as Claude Code, Codex, OpenCode and GitHub Copilot CLI with constrained access, and that the policy file can be kept under version control as audit material. Nvidia's product FAQ adds that prompts and model safeguards shape what an agent attempts, while runtime controls enforce what it is allowed to do. That distinction is the point of the product.
+
+## How a request is checked
+
+![Flow diagram of OpenShell: an agent runs inside a sandbox, a supervisor checks its outbound requests against policy from a gateway, and requests go to allowed destinations or are denied and logged](/images/site1/nvidia-openshell-agent-sandbox-explained-requirements-limits-chart.svg)
+*Chart created by Stackbrook from the cited pages.*
+
+Nvidia's October technical blog describes four parts. A gateway is the control plane for sandbox lifecycles and policies. A supervisor runs separately from the sandbox, checks outbound requests against policy and mediates access to credentials. The sandbox isolates the workload. A policy prover formally checks whether a policy stays within a ceiling an organisation sets. The earlier March blog described three components and did not mention the supervisor or the prover, so the design has evolved. Nvidia's March blog mentions an audit trail of allow and deny decisions. The product FAQ adds that agents can request policy changes, which can optionally be approved automatically within approved limits.
+
+## Where Sentry and BlueField-4 fit
+
+In September, Nvidia announced an "Open Agent Safety Platform" made of two pieces: OpenShell, and **Sentry**, a reference design for an out-of-band watchdog that runs on its BlueField-4 data processing units. Nvidia says Sentry watches agent requests, verifies identity and can quarantine an agent that leaves its boundaries "in milliseconds". No figure is given for that speed.
+
+The important practical point is that Sentry is optional. The product page FAQ answers the question of whether OpenShell requires BlueField-4 with a plain no, and says it runs on supported local, on-premises, cloud and Kubernetes infrastructure. The technical blog describes the hardware as an optional safeguard. Nvidia's product page also says the platform is optimized to run on systems based on its Vera CPU and BlueField DPUs, and is compatible with other hardware.
+
+## What it runs on
+
+The support matrix, which is the most concrete page, says the following (read 2 December 2026):
+
+| Platform | Status in the docs |
+| --- | --- |
+| Linux (Debian or Ubuntu), x86_64 and arm64 | Supported |
+| macOS on Apple Silicon (Docker Desktop) | Supported |
+| Windows through WSL 2 and Docker Desktop | Experimental |
+| Native Windows | Development branch only |
+
+Runtimes include Docker, rootless Podman and Kubernetes through a Helm chart, plus a MicroVM option. On Linux the sandbox needs several kernel features, not just a version number. The matrix lists Landlock ABI 3 or newer (from Linux 6.2), seccomp user-notification support, task-memory access and socket device binding, and says a kernel version alone does not establish support. The docs say the sandbox checks for these at launch and refuses to start if they are missing. The licence page names Apache License 2.0.
+
+## Where Nvidia's pages disagree
+
+- **Maturity:** the March blog says OpenShell is in early preview. The September press release calls it broadly available. The docs show a 0.1.x version number, and their overview and installation pages named different latest versions (0.1.11 and 0.1.10) when we read them. The support matrix advises using a stable release for production, and marks native Windows as not production-qualified.
+- **Speed claims for Vera:** the product page says up to 80 percent faster sandbox performance than traditional CPUs, while the technical blog cites a partner, CoreWeave, reporting sandbox startup more than 3x faster than on x86. These are different measures and neither was verified by us.
+- **Strong wording:** claims that agents cannot override policy "even if compromised", that policies are formally verified, and that quarantine takes milliseconds are Nvidia's statements. We found no independent test in the pages we read.
+
+## What this means for a small team
+
+If you run coding agents on your own machines, OpenShell is an open-source option to experiment with limiting file and network access, and the policy-as-a-file approach is easy to review. It is a technical tool that expects comfort with Docker or Kubernetes, not a switch in an app. It does not make a model more accurate or less likely to attempt something odd; it limits what an attempt can reach. A sandbox is one layer, so keep credentials narrow and review what agents are allowed to do. This is general information, not security or legal advice, and it is based only on Nvidia's own pages.

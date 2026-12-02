@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" font-family="Inter, DejaVu Sans, Arial, sans-serif">
+<rect width="1200" height="630" fill="#0f172a"/>
+<text x="60" y="70" font-size="32" font-weight="700" fill="#f8fafc">How OpenShell checks an agent's actions</text>
+<text x="60" y="105" font-size="18" fill="#94a3b8">Simplified from NVIDIA's developer blog (21 Oct 2026) and OpenShell docs; not a product diagram</text>
+<g font-size="20" fill="#f8fafc" text-anchor="middle">
+<rect x="60" y="220" width="200" height="110" rx="14" fill="#1e293b" stroke="#38bdf8" stroke-width="3"/>
+<text x="160" y="268" font-weight="700">Agent</text><text x="160" y="298" font-size="16" fill="#94a3b8">your coding or</text><text x="160" y="318" font-size="16" fill="#94a3b8">task agent</text>
+<rect x="340" y="190" width="240" height="170" rx="14" fill="#1e293b" stroke="#4ade80" stroke-width="3"/>
+<text x="460" y="236" font-weight="700">Sandbox</text><text x="460" y="268" font-size="16" fill="#94a3b8">files and processes</text><text x="460" y="290" font-size="16" fill="#94a3b8">locked at creation</text><text x="460" y="320" font-size="16" fill="#94a3b8">(Landlock, seccomp)</text>
+<rect x="660" y="220" width="220" height="110" rx="14" fill="#1e293b" stroke="#fbbf24" stroke-width="3"/>
+<text x="770" y="268" font-weight="700">Supervisor</text><text x="770" y="298" font-size="16" fill="#94a3b8">checks outbound</text><text x="770" y="318" font-size="16" fill="#94a3b8">requests vs policy</text>
+<rect x="960" y="170" width="190" height="90" rx="14" fill="#14532d" stroke="#4ade80" stroke-width="3"/>
+<text x="1055" y="208" font-weight="700">Allowed</text><text x="1055" y="236" font-size="16" fill="#bbf7d0">approved destinations</text>
+<rect x="960" y="300" width="190" height="90" rx="14" fill="#7f1d1d" stroke="#f87171" stroke-width="3"/>
+<text x="1055" y="338" font-weight="700">Denied</text><text x="1055" y="366" font-size="16" fill="#fecaca">everything else, logged</text>
+<rect x="580" y="450" width="400" height="90" rx="14" fill="#1e293b" stroke="#a78bfa" stroke-width="3"/>
+<text x="780" y="488" font-weight="700">Gateway and YAML policy</text><text x="780" y="516" font-size="16" fill="#94a3b8">network rules can change while running</text>
+</g>
+<g stroke="#cbd5e1" stroke-width="3" fill="none"><path d="M260 275 H340"/><path d="M580 275 H660"/><path d="M880 275 L960 215"/><path d="M880 275 L960 345"/><path d="M770 450 V330" stroke-dasharray="8 6"/></g>
+<g fill="#cbd5e1"><path d="M340 275 l-12 -7 v14z"/><path d="M660 275 l-12 -7 v14z"/><path d="M960 215 l-13 -2 6 12z"/><path d="M960 345 l-6 -10 -7 11z"/><path d="M770 330 l-7 12 h14z"/></g>
+<text x="60" y="590" font-size="16" fill="#94a3b8">Chart created by Stackbrook from the cited pages. NVIDIA's own claims about the design are vendor statements.</text>
+</svg>
