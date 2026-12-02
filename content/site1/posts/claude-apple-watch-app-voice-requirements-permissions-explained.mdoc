@@ -1,0 +1,79 @@
+---
+title: 'Claude for Apple Watch explained: requirements, plans and permissions'
+description: 'Claude now has an Apple Watch app for talking by voice. Who can use it, what it needs, what it can read on your wrist and how to sign out, from the Help Center.'
+status: published
+queueReason: ''
+publishDate: 2026-12-02
+lastVerified: 2026-12-02
+category: AI Assistants
+author: saad-r
+heroImage: /images/site1/claude-apple-watch-app-voice-requirements-permissions-explained-cover.jpg
+heroAlt: 'AI-generated illustration of a generic rounded smartwatch with glowing concentric sound rings on its screen, with the title Claude on Apple Watch explained'
+imageCredit: 'Cover image generated with AI (FLUX.1 schnell via Cloudflare Workers AI); title and layout added by Stackbrook'
+affiliateLinks: false
+testedFirstHand: false
+quickAnswer: Claude has an Apple Watch app for voice conversations. Per the Claude Help Center it needs watchOS 26 or later, a paired iPhone and the latest Claude for iOS, and it is on every plan, though Enterprise starts switched off. It can read location, calendar and reminders but cannot create or change them. Voice use counts toward your normal plan limits.
+sources:
+  - title: 'Use Claude for Apple Watch (Claude Help Center, read 2 December 2026)'
+    url: https://support.claude.com/en/articles/18637277-use-claude-for-apple-watch
+    accessed: 2026-12-02
+  - title: 'Use voice mode (Claude Help Center, read 2 December 2026)'
+    url: https://support.claude.com/en/articles/11101966-use-voice-mode
+    accessed: 2026-12-02
+  - title: 'Use Claude with iOS apps (Claude Help Center, read 2 December 2026)'
+    url: https://support.claude.com/en/articles/11869619-use-claude-with-ios-apps
+    accessed: 2026-12-02
+factCheck:
+  status: passed
+  reviewStatus: approved
+  notes: 'Drafted by Claude. One independent AI review round (APPROVE with 7 findings - 0 high, 0 medium, 4 low needing changes, 3 confirmations - all applied, no second round). The pages show only a relative updated marker, so no launch date was verified. The recording-sharing article and a news report on the launch were not read. The feature was not tested.'
+---
+
+Anthropic's Claude Help Center now has a page titled "Use Claude for Apple Watch", describing a watch app for talking to Claude by voice. The page carries no publication date, only an "updated" marker, so we cannot say exactly when the app launched. This post sticks to what the three Help Center pages say.
+
+*Disclosure: this post was drafted by Claude, an AI assistant made by Anthropic, and checked by a separate AI reviewer against the cited pages for figures, dates and wording. This is not a full human review. The product described here is Anthropic's own. Stackbrook did not test it and has no affiliate relationship with Anthropic at the time of writing. The header image is an AI-generated illustration of a generic smartwatch. This is general information, not legal or privacy advice.*
+
+## What you need before it works
+
+According to the Help Center, you need an Apple Watch running watchOS 26 or later, plus a paired iPhone with the latest version of Claude for iOS. The setup steps are short:
+
+1. Update Claude on the iPhone and sign in.
+2. If Claude does not appear on the watch, install it from the Watch app on the iPhone.
+3. Open Claude on the watch with the iPhone nearby.
+
+The watch signs in automatically and you receive an email saying a new Apple Watch was added. About every 14 days the watch needs the iPhone nearby to sign in again. Once it is set up, the page says the watch works without the iPhone nearby when it is on Wi-Fi or cellular.
+
+![Table-style chart of Claude for Apple Watch availability by plan, requirements and limits](/images/site1/claude-apple-watch-app-voice-requirements-permissions-explained-chart.svg)
+*Chart created by Stackbrook from the cited pages.*
+
+## Which plans and organizations can use it
+
+The page lists Free, Pro, Max, Ultra, Team and Enterprise. On Enterprise it is off by default at launch, and an owner can turn it on. It is not available in Claude for Intune, or for organizations that use HIPAA, customer-managed encryption keys or a FERPA setup, that have turned off Chat, or that block Claude Mobile. If you manage a workspace, check those conditions before telling staff to try it.
+
+## Talking to Claude on your wrist
+
+You tap New session, or open a recent chat, and start speaking. The screen shows whether Claude is listening, thinking or talking. During a conversation you can mute, change the volume, end it, or open settings to change the voice, language, speed or model. If music or a phone call interrupts and the conversation does not continue by itself, the page says to tap Resume.
+
+The voice mode page adds context that applies to the watch as well. Voice conversations count toward your regular usage limits for your plan, and there is no separate voice quota described. Voice can use the same Claude models as text chat, and the models available follow your plan, though the page says Claude Fable is not currently available in voice mode. Languages other than English are in beta.
+
+## What Claude can read, and what it cannot change
+
+Location, calendar and reminders are controlled from Settings > Connectors on the iPhone, with three options: Always, Ask and Never. The separate iOS apps page describes a similar set of permission prompts under Settings > Claude on the iPhone, with options such as While Using App, Ask next time and Never. Several details matter:
+
+- On the watch, Claude can read your location, calendar and reminders but cannot create or change them, according to both the watch page and the iOS page.
+- Calendars are only readable if all calendars are selected in the connector settings. If just some are selected, the watch cannot read any.
+- The location tool is not available on Team and Enterprise plans.
+- When Claude wants to use a connected tool, such as sending a message, the watch shows a card with Allow once, Always allow or Decline. For location, calendar and reminders, only Allow once and Decline appear.
+- Choosing Always allow for a connected tool applies everywhere you use Claude, not only on the watch. In chats set to Auto, some actions can run without approval.
+
+## Privacy and recordings
+
+By default, the voice page says, Anthropic does not keep the audio from voice conversations. Your speech is converted to text, the recording is deleted and the transcript is saved in your chat history. Sharing recordings to help improve voice features is a choice you make, and the page lists it for Free, Pro, Max and Ultra plans. For the watch specifically, the page says your iPhone sharing choice applies, and that with Ask each time the watch does not ask, so nothing is shared and any recording is typically deleted within two days. We did not read the separate article on sharing recordings, so check it if this matters to you.
+
+## Signing out and lost watches
+
+To sign out fully, sign out of Claude on the iPhone, which also signs out the watch. To stop using Claude on the watch only, remove it in the Watch app on the iPhone. If a watch is lost, the page says to terminate the Apple Watch session under Active sessions in claude.ai account settings and mark the watch as lost in Find My. It also recommends a watch passcode and keeping Wrist Detection on. The "new Apple Watch" email can show an unknown location, which the page says is expected, but if it was not you, log out of all devices.
+
+## What we could not confirm
+
+The pages do not state a launch date, per-minute limits or how much of your allowance a watch conversation uses beyond "regular usage limits". A news report on the launch was not readable for this post, so nothing here relies on it. Features and eligibility may change, so check your own watch and settings before relying on any detail.

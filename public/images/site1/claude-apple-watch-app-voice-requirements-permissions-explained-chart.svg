@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" font-family="Inter, Arial, sans-serif">
+<rect width="1200" height="630" fill="#ffffff"/>
+<text x="40" y="56" font-size="32" font-weight="700" fill="#0f172a">Claude for Apple Watch: who gets what</text>
+<text x="40" y="90" font-size="19" fill="#475569">From Claude Help Center pages read on 2 December 2026</text>
+<rect x="40" y="120" width="1120" height="52" fill="#0f172a"/>
+<g font-size="21" font-weight="700" fill="#ffffff"><text x="60" y="154">Item</text><text x="360" y="154">Status on the watch</text></g>
+<g font-size="20" fill="#0f172a">
+<rect x="40" y="172" width="1120" height="62" fill="#eff6ff"/><text x="60" y="210" font-weight="700">Free, Pro, Max, Ultra</text><text x="360" y="210">Available</text>
+<rect x="40" y="234" width="1120" height="62" fill="#ffffff"/><text x="60" y="272" font-weight="700">Team</text><text x="360" y="272">Available; location tool not available</text>
+<rect x="40" y="296" width="1120" height="62" fill="#fffbeb"/><text x="60" y="334" font-weight="700">Enterprise</text><text x="360" y="334">Off by default at launch; an owner can turn it on</text>
+<rect x="40" y="358" width="1120" height="62" fill="#ffffff"/><text x="60" y="396" font-weight="700">HIPAA, CMEK, FERPA setups</text><text x="360" y="396">Not available (also Intune, Chat off, mobile blocked)</text>
+<rect x="40" y="420" width="1120" height="62" fill="#eff6ff"/><text x="60" y="458" font-weight="700">Needs</text><text x="360" y="458">watchOS 26 or later, paired iPhone, latest Claude for iOS</text>
+<rect x="40" y="482" width="1120" height="62" fill="#ffffff"/><text x="60" y="520" font-weight="700">Calendar and reminders</text><text x="360" y="520">Read only; Claude cannot create or change them</text>
+</g>
+<text x="40" y="590" font-size="17" fill="#475569">Chart created by Stackbrook from the cited pages. Details may change.</text>
+</svg>
