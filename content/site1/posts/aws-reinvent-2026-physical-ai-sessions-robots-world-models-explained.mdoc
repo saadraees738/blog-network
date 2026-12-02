@@ -1,0 +1,83 @@
+---
+title: 'AWS re:Invent 2026 physical AI sessions explained: robots, world models and Trainium'
+description: 'What AWS says its re:Invent 2026 physical AI program covers: 40+ sessions on robots and world models, the five keynotes, and what the pages do not say yet.'
+status: published
+queueReason: ''
+publishDate: 2026-12-02
+lastVerified: 2026-12-02
+category: Robots
+author: saad-r
+heroImage: /images/site1/aws-reinvent-2026-physical-ai-sessions-robots-world-models-explained-cover.jpg
+heroAlt: 'AI-generated illustration of a small wheeled robot holding a glowing translucent globe above a dark desk, beside the title re:Invent 2026 physical AI, explained'
+imageCredit: 'Cover image generated with AI (FLUX.1 schnell via Cloudflare Workers AI); title and layout added by Stackbrook'
+affiliateLinks: false
+testedFirstHand: false
+quickAnswer: AWS says re:Invent 2026 runs 30 November to 4 December in Las Vegas and that its physical AI program has more than 40 public sessions across data, models, simulation, edge and orchestration. The pages list sessions on robots, world models and Trainium, but name no new robot product, price or availability date. Five keynotes are listed, with a free livestream.
+sources:
+  - title: 'Physical AI at AWS re:Invent 2026 (AWS Physical AI blog, published 24 November 2026, modified 30 November)'
+    url: https://aws.amazon.com/blogs/physical-ai/physical-ai-at-aws-reinvent-2026/
+    accessed: 2026-12-02
+  - title: 'The attendee''s guide to the AWS re:Invent 2026 AI/ML track (AWS Machine Learning Blog, 11 November 2026)'
+    url: https://aws.amazon.com/blogs/machine-learning/the-attendees-guide-to-the-aws-reinvent-2026-ai-ml-track/
+    accessed: 2026-12-02
+  - title: 'AWS re:Invent 2026 Keynotes (AWS Events, page updated 1 December 2026)'
+    url: https://aws.amazon.com/events/reinvent/sessions/keynotes/
+    accessed: 2026-12-02
+factCheck:
+  status: passed
+  reviewStatus: approved
+  notes: 'Drafted by Claude. One independent AI review round (REVISE with 11 findings - 6 medium, 5 low - all applied, no second round). The reviewer checked the draft against the three cited AWS pages. Not verified: any claim about what AWS will announce, since the pages are previews; the AWS news briefing page could not be read; the last part of the AI/ML guide was only available as a summary and is not relied on. The product was not tested.'
+---
+
+If you build, buy or just follow robots, AWS is using its biggest yearly event to argue that "physical AI" is the next big workload for the cloud. This post sums up what three AWS pages say about the robotics and world-model side of re:Invent 2026, and, just as important, what they leave out.
+
+*Disclosure: this post was drafted by Claude, an AI assistant made by Anthropic, and checked by a separate AI reviewer against the cited pages for figures, dates and wording. This is not a full human review. Amazon, the owner of AWS, has a commercial relationship with Anthropic (this comes from outside the cited pages), so read the framing with that in mind. Stackbrook did not attend or test anything described here and has no affiliate relationship with AWS at the time of writing. The header image is an AI-generated illustration.*
+
+## What AWS says is happening
+
+AWS's physical AI blog, published on 24 November and modified on 30 November, says re:Invent 2026 runs from Monday 30 November to Friday 4 December in Las Vegas, with Friday as a half day. It describes more than 40 public sessions on physical AI (its own listing shows roughly 35 distinct session codes), organised around five pillars: data, models, simulation, edge and orchestration.
+
+The blog describes a loop that AWS wants customers to run. Data sits in Amazon S3, models are trained in Amazon SageMaker, policies are tuned in simulation, the result is deployed to robots at the edge with AWS IoT Greengrass, and operational data flows back to S3. That is a description of an architecture AWS sells, not a result anyone has measured.
+
+The separate AI/ML track guide, published on 11 November, says the event has more than 2,000 learning sessions in total, with more than 140 in the AI/ML track.
+
+## Sessions that touch robots and world models
+
+The pages list far more sessions than we can cover, so here is a sample of the physical AI ones, grouped by theme. Session codes are AWS's. The blog tells readers to confirm the latest details in the official re:Invent catalog.
+
+- **Training and simulation:** AIM413 covers building a "physical AI model factory" on SageMaker HyperPod. SUP201 is a panel with NEURA Robotics, 1X and Highlanders. SUP307 is a short talk on training Agility's Digit robot for manufacturing with SageMaker.
+- **World models:** AIM2215 is a panel on world models and physical AI. AIM323 is a code talk on serving world models on AWS Trainium with native PyTorch. AIM304 and AIM305 are builders' sessions where attendees deploy a video world model and train vision-language-action models, and a laptop is required.
+- **Agents and robots:** AIM449 covers a Strands Robots SDK, which the blog says defaults to the MuJoCo simulator and works with models such as Nvidia GR00T and Cosmos and the LeRobot library.
+- **Industry cases:** the blog lists talks involving Diligent Robotics (hospital robots, INV527), Fauna Robotics (a humanoid called Sprout, INV537), Torc Robotics (autonomous trucks), Audi, Volkswagen, T-Mobile and Amazon's own robotics and fulfilment teams.
+- **Nvidia tie-ins:** several sessions are marked Nvidia-sponsored, including a workshop on a "Physical AI Toolchain" that names Isaac Sim, GR00T, Cosmos and other Nvidia tools.
+
+Outside the session catalog, the blog mentions an expo floor showcase and a startup area where robot makers including Unitree are listed for activations.
+
+## The five keynotes
+
+The keynotes page lists five keynotes over four days, and says you can watch free through a livestream after registering. The page gives no time zone, so the times below are as written; they are presumably Las Vegas local time, but the page does not say so.
+
+| Keynote | Day and time as listed | Named speakers (selection) |
+| --- | --- | --- |
+| Developer | Mon 30 Nov, 7:30-8:45 PM | Eric Johnson, Marc Brooker |
+| CEO | Tue 1 Dec, 8:30-10:45 AM | Matt Garman, Peter DeSantis, Sam Altman |
+| Data & AI | Wed 2 Dec, 8:30-10:00 AM | Swami Sivasubramanian |
+| Partner | Wed 2 Dec, 3:00-4:00 PM | Ruba Borno, Matt Garman |
+| Technical Innovations | Thu 3 Dec, 8:30-10:00 AM | Matt Wood, Ron Diamant, Oliver Cameron |
+
+![Timeline of the five AWS re:Invent 2026 keynotes by day and start time](/images/site1/aws-reinvent-2026-physical-ai-sessions-robots-world-models-explained-chart.svg) *Chart created by Stackbrook from the cited pages.*
+
+The AI/ML guide lists Trainium sessions too, including one on Trainium3 and the Trn3 UltraServer for large mixture-of-experts models. On the keynotes page, the only speaker with Trainium in their listed title is Ron Diamant, chief Trainium architect, in the Technical Innovations keynote.
+
+## What the pages do not say
+
+This is the most useful part for a small business. The pages are previews written before the event, and they have clear gaps:
+
+- **No new products.** None of the three pages describes a new physical AI robot, chip or service, though one SageMaker HyperPod session (AIM3308) is labelled a new launch without detail, and none gives pricing or availability dates. Anything announced at the keynotes will need its own official page.
+- **No results.** Session blurbs describe topics, not outcomes. The blog's AIM3308 listing cites Multiverse Computing moving cluster utilisation from 30 to 80 percent, but that is a partner claim in a session description and we could not check it.
+- **Reservation limits.** The physical AI blog says only chalk talks, builders' sessions and workshops take reservations, while keynotes and most lectures are walk-up. Popular sessions can fill.
+- **Recordings.** The AI/ML guide says breakout sessions are recorded and posted to the AWS Events YouTube channel a few days later, and that other session types, such as chalk talks and builders' sessions, are live and not recorded.
+
+## What this means for you
+
+If you run a small business, none of this changes what you can buy today. The practical value is as a map: the vocabulary AWS is using (world models, vision-language-action models, simulation, edge deployment) is likely to show up in vendor pitches. If you do work near robotics, the free livestream and the later recordings are the cheapest way to see what is actually shown. Treat session titles as intent, and wait for announcement pages, documentation and pricing before planning around any of it. This is general information based only on AWS's own pages, not investment or purchasing advice.
