@@ -13,7 +13,8 @@ export async function GET(_: Request, { params }: { params: Promise<{ site: stri
   const base = `https://${site.domains.find((d) => d !== 'localhost') ?? 'localhost'}`;
   const posts = await getPublishedPosts(site.id);
   const urls = [
-    { loc: `${base}/`, lastmod: undefined as string | undefined },
+    { loc: `${base}/`, lastmod: posts.map((p: any) => p.publishDate).filter(Boolean).sort().pop() as string | undefined },
+    ...Array.from(new Set(posts.map((p: any) => p.category).filter(Boolean))).filter((c: any) => posts.filter((p: any) => p.category === c).length >= 3).map((c: any) => ({ loc: `${base}/topics/${String(c).toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '')}`, lastmod: undefined as string | undefined })),
     ...posts.map((p: any) => ({ loc: `${base}/posts/${p.slug}`, lastmod: p.lastVerified })),
     ...legalSlugs.map((s) => ({ loc: `${base}/legal/${s}`, lastmod: undefined })),
   ];

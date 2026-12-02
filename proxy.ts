@@ -16,7 +16,7 @@ export function proxy(req: NextRequest) {
   }
   const site = siteByHost(req.headers.get('host'));
   const url = req.nextUrl.clone();
-  const special: Record<string, string> = { '/sitemap.xml': '/sitemapxml', '/robots.txt': '/robotstxt' };
+  const special: Record<string, string> = { '/sitemap.xml': '/sitemapxml', '/robots.txt': '/robotstxt', '/feed.xml': '/feedxml', '/ea239d58e610ddd6595fa0649c3e86f2.txt': '/indexnowkey' };
   const path = special[pathname] ?? pathname;
   url.pathname = `/s/${site.id}${path === '/' ? '' : path}`;
   return NextResponse.rewrite(url);

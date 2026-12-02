@@ -72,11 +72,22 @@ export default async function PostPage({ params }: P) {
     citation: post.sources.map((s: any) => s.url),
   };
 
+  const catCount = (await getPublishedPosts(id)).filter((x: any) => x.category === post.category).length;
+  const catSlug = (post.category || '').toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
+  const breadcrumb = {
+    '@context': 'https://schema.org',
+    '@type': 'BreadcrumbList',
+    itemListElement: [
+      { '@type': 'ListItem', position: 1, name: site.name, item: `${base}/` },
+      { '@type': 'ListItem', position: 2, name: post.title, item: pageUrl },
+    ],
+  };
   return (
     <article className="narrow">
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumb) }} />
       <p className="meta">
-        {post.category ? <span className="badge">{post.category}</span> : null}{' '}
+        {post.category ? (related.length >= 0 && catCount >= 3 ? <a href={`/topics/${catSlug}`}><span className="badge">{post.category}</span></a> : <span className="badge">{post.category}</span>) : null}{' '}
         <span className="badge">Facts verified {post.lastVerified}</span>
       </p>
       <h1>{post.title}</h1>
