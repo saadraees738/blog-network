@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" font-family="Inter, Arial, sans-serif">
+<rect width="1200" height="630" fill="#ffffff"/>
+<text x="40" y="56" font-size="32" font-weight="700" fill="#0f172a">ElevenLabs text-to-speech list price per 1,000 characters</text>
+<text x="40" y="90" font-size="19" fill="#475569">ElevenAPI pricing page, read 2 December 2026. US dollars. Model versions compared.</text>
+<g stroke="#e2e8f0" stroke-width="2"><path d="M340 135V555"/><path d="M640 135V555"/><path d="M940 135V555"/></g>
+<g font-size="18" fill="#64748b" text-anchor="middle"><text x="340" y="124">$0</text><text x="640" y="124">$0.04</text><text x="940" y="124">$0.08</text></g>
+<g font-size="22" font-weight="700" fill="#0f172a" text-anchor="end">
+<text x="320" y="178">Eleven v4</text><text x="320" y="268">Eleven v4 Turbo</text><text x="320" y="358">Eleven v3</text><text x="320" y="448">v3 Conversational</text><text x="320" y="538">v2 Multilingual</text></g>
+<rect x="340" y="145" width="600" height="46" rx="6" fill="#2563eb"/>
+<rect x="340" y="235" width="300" height="46" rx="6" fill="#0d9488"/>
+<rect x="340" y="325" width="600" height="46" rx="6" fill="#94a3b8"/>
+<rect x="340" y="415" width="300" height="46" rx="6" fill="#94a3b8"/>
+<rect x="340" y="505" width="600" height="46" rx="6" fill="#94a3b8"/>
+<g font-size="20" font-weight="700" fill="#0f172a">
+<text x="955" y="177">$0.08</text><text x="655" y="267">$0.04</text><text x="955" y="357">$0.08</text><text x="655" y="447">$0.04</text><text x="955" y="537">$0.08</text></g>
+<g font-size="16" fill="#475569"><text x="955" y="200">90+ languages</text><text x="655" y="290">~100 ms median, 90+ languages</text><text x="955" y="380">5,000 character limit</text><text x="655" y="470">~280 ms</text><text x="955" y="560">29 languages, 10,000 limit</text></g>
+</svg>

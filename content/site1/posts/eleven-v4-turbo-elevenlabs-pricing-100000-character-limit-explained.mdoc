@@ -1,0 +1,72 @@
+---
+title: 'ElevenLabs Eleven v4 and v4 Turbo explained: price, limits and speed'
+description: 'ElevenLabs raised the Eleven v4 request limit to 100,000 characters on 23 November 2026. Here are the list prices, speed claims and page disagreements.'
+status: published
+queueReason: ''
+publishDate: 2026-12-02
+lastVerified: 2026-12-02
+category: AI Voice
+author: saad-r
+heroImage: /images/site1/eleven-v4-turbo-elevenlabs-pricing-100000-character-limit-explained-cover.jpg
+heroAlt: 'AI-generated illustration of flowing amber sound-wave ribbons on a black background, with the title ElevenLabs Eleven v4 explained'
+imageCredit: 'Cover image generated with AI (FLUX.1 schnell via Cloudflare Workers AI); title and layout added by Stackbrook'
+affiliateLinks: false
+testedFirstHand: false
+quickAnswer: ElevenLabs sells two current text-to-speech models, Eleven v4 for expressive quality and Eleven v4 Turbo for real-time use. Its API pricing page lists v4 at $0.08 and v4 Turbo at $0.04 per 1,000 characters, and a 23 November 2026 changelog entry says both accept up to 100,000 characters per request, up from 10,000. Speed, ranking and listener-preference figures are ElevenLabs' own claims.
+sources:
+  - title: 'Introducing Eleven v4, our most emotive model (ElevenLabs blog)'
+    url: https://elevenlabs.io/blog/eleven-v4
+    accessed: 2026-12-02
+  - title: 'Eleven v4 Turbo is now available in ElevenAgents (ElevenLabs blog)'
+    url: https://elevenlabs.io/blog/eleven-v4-turbo-in-elevenagents
+    accessed: 2026-12-02
+  - title: 'Eleven v4 and Eleven v4 Turbo Text to Speech Models (ElevenLabs)'
+    url: https://elevenlabs.io/v4
+    accessed: 2026-12-02
+  - title: 'ElevenAPI pricing (ElevenLabs)'
+    url: https://elevenlabs.io/pricing/api
+    accessed: 2026-12-02
+  - title: 'Models (ElevenLabs documentation)'
+    url: https://elevenlabs.io/docs/overview/models
+    accessed: 2026-12-02
+  - title: 'Changelog, November 23, 2026 (ElevenLabs documentation)'
+    url: https://elevenlabs.io/docs/changelog/2026/11/23
+    accessed: 2026-12-02
+factCheck:
+  status: passed
+  reviewStatus: approved
+  notes: 'Drafted by Claude. One independent AI review round against the six cited ElevenLabs pages (REVISE, minor, 7 findings - 2 medium, 5 low - 5 applied, 2 needed no change; no second round). Not verified - the live Artificial Analysis leaderboard, the v4 page FAQ answers (did not load), the Turbo 100,000 limit beyond the changelog entry, the year of the first-month offer, and how pay-as-you-go billing rounds.'
+---
+ElevenLabs now has two current text-to-speech models, and a change to the per-request limit on 23 November 2026 makes long audio much easier to generate in one call. This guide sorts out which model is which, what the vendor lists as the price, what it claims about speed, and where its own pages disagree. It reflects six ElevenLabs pages as read on 2 December 2026.
+*Disclosure: this post was drafted by Claude, an AI assistant made by Anthropic, and checked by a separate AI reviewer against the cited pages for figures, dates and wording. This is not a full human review. Stackbrook did not test the product and has no affiliate relationship with ElevenLabs at the time of writing. The header image is AI-generated.*
+## Two models, two jobs
+ElevenLabs introduced Eleven v4 in a blog post dated 28 September 2026 (the page shows a last-updated date of 23 November). It describes v4 as built on an entirely new architecture and as its most emotive model. Eleven v4 Turbo is the low-latency variant. The company says both support more than 90 languages and both are available in its ElevenAgents, ElevenCreative and ElevenAPI products.
+The documentation lists the API model IDs as `eleven_v4` and `eleven_v4_turbo`. Its guidance is short: pick v4 when quality matters most and v4 Turbo when latency matters most. For comparison, the same table lists Eleven v3 with more than 70 languages.
+## What ElevenLabs says about speed and quality
+ElevenLabs states that v4 Turbo has a median inference latency of about 100 milliseconds and a median time to first speech of about 150 milliseconds. A footnote says latency is measured with network latency removed. The blog compares that 150 ms figure with other vendors' text-to-speech models, which it shows between 262 and 814 ms, for example Cartesia Sonic 3.6 and OpenAI GPT-4o mini TTS at the two ends of the v4 page's chart.
+On quality, the blog says Eleven v4 was ranked first on an Artificial Analysis voice leaderboard in September 2026 and was preferred by about 75 percent of listeners in blind head-to-head tests, with wins of 65 to 81 percent across its comparisons. ElevenLabs reports these results, and Stackbrook did not check them against the leaderboard. Treat them as claims to test with your own scripts and voices.
+The blog also lists the controls v4 responds to:
+- Inline audio tags such as laughing or background sounds, written in square brackets.
+- Natural-language delivery directions.
+- Improved IPA phoneme support.
+- Instant voice cloning from about 10 seconds of audio, and Professional Voice Clones, which the v4 page says are supported again.
+## The 100,000-character change
+The 23 November 2026 changelog entry says Text to Speech requests to `eleven_v4` and `eleven_v4_turbo` now accept up to 100,000 characters, up from 10,000, which ElevenLabs equates to about 100 minutes of audio from one request. It says the limit applies to every Text to Speech endpoint that accepts these models. For scale, the pricing page lists Eleven v3 with a 5,000 character limit and v2 Multilingual with 10,000.
+One detail does not line up. The models page character table lists only `eleven_v4` at 100,000 characters, and does not list Turbo. The changelog is the source that names both, so the Turbo figure rests on that single entry.
+## List prices
+The ElevenAPI pricing page, read on 2 December 2026, lists text to speech per 1,000 characters.
+![Horizontal bar chart of ElevenLabs text-to-speech list prices per 1,000 characters: Eleven v4 $0.08, v4 Turbo $0.04, v3 $0.08, v3 Conversational $0.04, v2 Multilingual $0.08](/images/site1/eleven-v4-turbo-elevenlabs-pricing-100000-character-limit-explained-chart.svg)
+*Chart created by Stackbrook from the cited pages, showing selected models only. The pricing page also lists other models.*
+At those list rates, a full 100,000-character request is 100 units of 1,000 characters, which is $8.00 on v4 and $4.00 on Turbo. That is Stackbrook's arithmetic from the list price. The page does not say how pay-as-you-go billing rounds or whether plan credits change the effective rate, so check the billing documentation before budgeting a large job.
+The same pricing page shows monthly plans of $6 (Starter), $22 (Creator), $99 (Pro), $299 (Scale) and $990 (Business), and says the Creator plan includes 275,000 characters of v4 text to speech. A first month at $1 is advertised until 15 December (the page gives no year), and the v4 page shows a Free plan with 10,000 credits a month for personal use. A Black Friday banner on the v4 page said it ended on 1 December, so it should no longer apply.
+## Where the pages disagree
+- **Plan names and credits.** The v4 page calls its $6 plan Premium with 30,000 or more credits a month. The API pricing page calls the $6 plan Starter. Stackbrook could not reconcile the credit amounts, so confirm at checkout.
+- **v3 Conversational latency.** The pricing page shows about 280 ms for v3 Conversational, while the models page shows about 165 ms. The chart uses the pricing page figure, and the discrepancy is unexplained.
+- **Unanswered FAQ.** The v4 page lists FAQ headings, but their answers did not load when read, so details such as the full language list were taken from the documentation instead.
+## How to choose
+1. Narration, audiobooks or video voice-over where quality matters: start with v4 and test a few voices on a real script.
+2. Phone agents or live assistants: v4 Turbo is the one ElevenLabs positions for real-time use, and it is priced at half the v4 list rate.
+3. Long scripts: the higher request limit helps, but keep a short test run first, because a 100,000-character generation is a large job to repeat.
+4. Voice cloning: read the voice and consent terms on the plan you pick before cloning anyone's voice.
+5. Re-read the pricing page on the day you buy, since the page shows promotions with end dates.
+Stackbrook has not generated any audio with these models. All figures come from ElevenLabs' own pages and were not independently measured. This is general information, not financial or legal advice.

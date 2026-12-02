@@ -25,6 +25,7 @@ POSTS={
 'google-search-history-ai-training-opt-out-how-to':('AI Privacy','Google Search and AI training'),
 'serve-robotics-nvidia-delivery-robots-physical-ai-explained':('Robots','Serve Robotics and Nvidia: what is new'),
 'microsoft-copilot-november-2026-cowork-auto-workspaces-interpreter-explained':('AI Productivity','Copilot November 2026 update'),
+'eleven-v4-turbo-elevenlabs-pricing-100000-character-limit-explained':('AI Voice','ElevenLabs Eleven v4 explained'),
 'claude-plugins-page-team-skills-setting-november-30':('AI Assistants',"Claude's new Plugins page"),
 'aws-quick-docs-sheets-slides-preview-dates-plan-costs':('AI Productivity','AWS Quick: docs, sheets, slides'),
 'wp-rocket-cve-2026-125812-update-check-wordpress-site':('Online Safety','WP Rocket flaw: update and check'),
