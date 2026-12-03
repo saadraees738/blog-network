@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" font-family="DejaVu Sans, Arial, sans-serif">
+<rect width="1200" height="630" fill="#fbfaf7"/>
+<text x="60" y="80" font-size="34" font-weight="bold" fill="#1d2433">Before you delete: a suggested order</text>
+<g stroke="#1f5f8b" stroke-width="3" fill="#ffffff">
+<rect x="250" y="130" width="700" height="80" rx="12"/><rect x="250" y="250" width="700" height="80" rx="12"/><rect x="250" y="370" width="700" height="80" rx="12"/><rect x="250" y="490" width="700" height="80" rx="12" fill="#fdeee4" stroke="#b4501e"/>
+</g>
+<g stroke="#5a6372" stroke-width="4"><path d="M600 210v40M600 330v40M600 450v40"/></g>
+<g font-size="26" text-anchor="middle" fill="#1d2433">
+<text x="600" y="179">1. Export your data (arrives by email)</text>
+<text x="600" y="299">2. Cancel with whoever bills you</text>
+<text x="600" y="419">3. Pause or end ad campaigns, if you run any</text>
+<text x="600" y="539">4. Delete the account (permanent)</text>
+</g>
+<text x="60" y="610" font-size="18" fill="#5a6372">Order suggested by Stackbrook. Details: OpenAI Help Center and Apple Support, read 3 December 2026.</text>
+</svg>
