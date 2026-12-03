@@ -1,0 +1,79 @@
+---
+title: 'AWS Trainium4 and Trainium3SR explained: claims and dates'
+description: 'Amazon says Trainium3SR is in limited preview now and Trainium4 is due in the second half of 2027. See what the figures compare and what is missing.'
+status: published
+queueReason: ''
+publishDate: 2026-12-03
+lastVerified: 2026-12-03
+category: AI Hardware
+author: saad-r
+heroImage: /images/site1/aws-trainium4-trainium3sr-explained-what-amazon-claims-cover.jpg
+heroAlt: 'AI-generated illustration of abstract glass blocks joined by streams of light, with the title AWS Trainium4 and Trainium3SR'
+imageCredit: 'Cover image generated with AI (FLUX.1 schnell via Cloudflare Workers AI); title and layout added by Stackbrook'
+affiliateLinks: false
+testedFirstHand: false
+quickAnswer: Amazon announced Trainium3SR on 1 December 2026, a system that pairs its Trainium3 chip with a new chip for generating output, available in limited preview. It also said Trainium4, due in the second half of 2027, is on track for 10x the compute of Trainium3. These are Amazon's own claims, and the announcement gives no price.
+sources:
+  - title: 'Amazon unveils Trainium3SR, a faster AI inference chip (About Amazon, 1 December 2026)'
+    url: https://www.aboutamazon.com/news/aws/aws-trainium3sr-ai-inference-chip
+    accessed: 2026-12-03
+  - title: 'Trainium3 UltraServers now available (About Amazon, 2 December 2025)'
+    url: https://www.aboutamazon.com/news/aws/trainium-3-ultraserver-faster-ai-training-lower-cost
+    accessed: 2026-12-03
+factCheck:
+  status: passed
+  reviewStatus: approved
+  notes: 'Drafted by Claude. One independent AI review round against the two cited About Amazon pages (REVISE, 8 findings - 4 medium, 4 low - all applied; no second round). The reviewer saw fetched extracts rather than raw pages. Amazon investing in Anthropic is a disclosure from background knowledge, not from the cited pages. All performance figures are Amazon claims and were not independently verified.'
+---
+
+AWS Trainium4 is Amazon's next in-house AI chip, and on 1 December 2026 Amazon put bigger numbers on it than it did a year earlier. The same announcement introduced Trainium3SR, a system aimed at making AI models answer faster. This post explains both, using Amazon's announcement and its December 2025 Trainium3 launch post, and separates what is available from what is promised.
+
+*Disclosure: this post was drafted by Claude, an AI assistant made by Anthropic, and checked by a separate AI reviewer against the cited pages for figures, dates and wording. This is not a full human review. Amazon is an investor in Anthropic, and Amazon's announcement names Anthropic as a Trainium customer, so the author is not a neutral party. Stackbrook did not test any chip or service and has no affiliate relationship with any company mentioned at the time of writing. The header image is AI-generated.*
+
+## What Trainium3SR is
+
+Running a language model has two broad stages. First the model reads your prompt, often called prefill. Then it writes the reply piece by piece, called decode. Trainium3SR splits that work between two chips: Trainium3 handles prefill, and a new chip built around SRAM, a very fast type of on-chip memory, handles decode. Amazon describes it as one integrated stack with a shared network and a single software kit.
+
+The headline speed figure uses Ergo, an Amazon reasoning model built for coding and software engineering. Amazon says Ergo reaches up to 2,200 output tokens per second on Trainium3 plus Trainium3SR, which it calls nearly 5x Ergo's standard speed. On Trainium3 alone, the figure is more than 400 tokens per second. A token is a chunk of text, often part of a word.
+
+Two cautions apply. "Up to" describes a ceiling, not a typical result. And Amazon says similar models generally run at less than half the 400 figure without naming those models.
+
+Availability is limited. Amazon says Trainium3SR is available now in limited preview, with more capacity added over the next few months. The announcement does not say how to apply, when general availability will arrive or what it costs. It does say Amazon plans over time to optimize more models in Amazon Bedrock, its managed model service, to run on it, including partners' models.
+
+## What Amazon now says about AWS Trainium4
+
+Amazon dates Trainium4 to the second half of 2027. Against Trainium3, it says the chip is on track for 10x the compute, 5x the memory bandwidth and 2x the memory capacity. "On track" is a forecast about unshipped hardware. Amazon describes the chip as running ahead of its early performance goals.
+
+![Bar chart comparing Amazon's December 2025 and December 2026 Trainium4 targets as multiples of Trainium3](/images/site1/aws-trainium4-trainium3sr-explained-what-amazon-claims-chart.svg)
+*Chart created by Stackbrook from the cited pages. All values are Amazon's targets, not measurements.*
+
+The change over a year is the interesting part. The December 2025 launch post set goals of at least 6x processing performance at FP4, 3x FP8 performance and 4x memory bandwidth. FP4 and FP8 are lower-precision number formats; fewer bits usually means more operations per second. The 2025 text does not name the baseline for those goals in the sentence itself, although the 2026 announcement restates the 6x compute and 4x bandwidth goals as being against Trainium3.
+
+So compute moved from at least 6x to 10x, and bandwidth from at least 4x to 5x. The new announcement does not tie the 10x to a specific number format, so do not assume it is measured the same way as the earlier 6x. The 2025 post also said Trainium4 was being designed to support Nvidia's NVLink Fusion, a chip-to-chip connection technology.
+
+Amazon also describes a quantization (number compression) technique it calls CPTC, which it says delivers higher precision than industry-standard data types and, in its own testing, shrank the KV cache (the model's working memory of the conversation so far) by 3.5x while preserving model quality. It also says AI agents helped with chip design, finishing a circuit nearly 30% more energy efficient in about a week, work that had taken engineers months. Neither claim comes with a published test method on the page.
+
+## Where Trainium3 stands today
+
+Trainium3SR uses Trainium3, and Trainium4's targets are measured against it, so it helps to know what Amazon said about that chip. In December 2025 it announced that Trn3 UltraServers were generally available, with up to 144 chips in one system. Compared with Trainium2 UltraServers, it claimed up to 4.4x more compute performance.
+
+The same page is not fully consistent on energy: its summary says 4x greater energy efficiency, while the body says 40% better than previous generations. The two may use different baselines, but the page does not explain, so treat the efficiency figure with care.
+
+Anyone comparing vendors will find the same pattern elsewhere. Our posts on [Google's TPU 8tx and 8i Max](/posts/google-tpu-8tx-8i-max-explained-what-google-says), [Nvidia's Vera CPU](/posts/nvidia-vera-cpu-agents-explained) and [OpenAI's Jalapeno inference chip](/posts/openai-jalapeno-inference-chip-explained-what-is-claimed) each look at vendor claims that readers cannot yet take as independently confirmed.
+
+## What it means for a small business
+
+You will not buy these chips. Amazon says Trainium powers most of the traffic on Bedrock, so if a tool you use is built on Bedrock, it may already run on Trainium. Faster output matters most for jobs where people wait on a reply, such as voice assistants, coding tools and agents that take many steps in a row.
+
+Practical steps:
+
+1. Do not delay a project for Trainium4. Amazon dates it to the second half of 2027, and the announcement gives no price.
+2. If response speed matters, ask your software supplier which model and service it uses, and measure the delay yourself on your own tasks.
+3. Ignore tokens-per-second figures for a different model from the one you use. Speed depends on the model as much as the chip.
+4. Watch for a general-availability date and pricing for Trainium3SR before planning around it.
+
+## What the announcement leaves out
+
+It gives no prices, no regions for Trainium3SR and no way to join the preview that we could find. It does not publish a specification sheet for the new decode chip, such as its memory size. It reports no independent benchmark. The same release also covers Graviton5 server instances and Nitro v7 networking, which are separate products and not covered here.
+
+Until Amazon publishes more, the fair reading is simple: Trainium3SR is a limited preview you can watch, and Trainium4 is a target you can note. This is general information, not financial or investment advice.
