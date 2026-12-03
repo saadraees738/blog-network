@@ -22,12 +22,13 @@ Each run adds exactly ONE new post to the site in `docs/ACTIVE_SITE.md` by commi
 8. **Independent review.** After drafting, a separate agent (Agent tool, no edit rights) checks the draft against the cited pages and returns numbered findings with severity and APPROVE or REVISE. Apply all findings. Only then set `status: published`, `factCheck.status: passed`, `factCheck.reviewStatus: approved`, and put a factCheck note stating one review round, the number of findings applied, and what could not be verified. If the reviewer finds a high-severity problem you cannot fix from sources, queue the post.
 9. **Validation.** Run `node scripts/validate-content.mjs` (not piped, check the exit code) and `npm run build` before pushing. Failure = fix, or set `status: queue` with `queueReason`.
 
-## Choosing the topic (trending, mixed, not repetitive)
-1. List existing posts (`content/site1/posts/*.mdoc`: title, category, publishDate). Never the same category as the newest post; at most 2 of any 5 consecutive posts in one category; no more than about 1 in 4 posts may be a pricing comparison.
-2. Mix the formats over the day and week: news with analysis, new tool or model launches, hardware and robots, how-tos, explainers, safety/policy, occasional pricing. Prefer AI categories. Topics should feel random and varied, not a cluster of launches.
-3. Find what is new and genuinely useful today: WebSearch for AI news from the last 48 hours (use the actual current date), then confirm on official pages (vendor blogs, docs, newsrooms, regulator pages). Skip rumours that only appear on aggregators. Skip near-duplicates of existing posts (search the repo first). Use `docs/TOPICS.md` as a backlog of evergreen ideas when the news is thin; mark the topic done there.
-4. Audience: small businesses and everyday users of AI tools and software; neutral, no identity targeting.
-
+## Choosing the topic (SEARCH DEMAND FIRST, updated 2026-12-03)
+The owner wants posts on what people are actively searching right now, not only what was announced. Order of preference:
+1. **Trending queries first.** Load the Keyword Tool tool via ToolSearch (`mcp__Keyword_Tool_Free_SEO_Keyword_Research__keywordtool-suggestions-guest`) and call it with `platform: "google-trends"`, `type: "rising"`, `country: "United States"`, `limit: 25` for 2 seeds per run, rotating through: ai, chatgpt, claude, gemini, copilot, openai, anthropic, google ai, ai tools, ai agents, ai pricing. Guest limit is 120 calls a day across all runs, so use at most 3 calls per run. Pick a rising query that (a) is about AI tools, models, plans, prices, limits or how-tos for ordinary users and small businesses, (b) has official pages you can fetch in this run, and (c) is not already covered (grep the repo). If Keyword Tool is unavailable, use Ubersuggest `keyword_suggestions` or WebSearch for what is trending today.
+2. Make the searched phrase the title lead and answer it in the first paragraph and quick answer (e.g. "Claude Cowork: what it is, who gets it and what it costs"). Question-style searches ("how to cancel ChatGPT subscription", "ChatGPT Go vs Plus") are welcome as how-tos and comparisons, built only from official help and pricing pages.
+3. At least 5 of the 8 posts each day must target a rising or high-volume query found this way. The rest can be news explainers from the last 48 hours or items from `docs/TOPICS.md`.
+4. Variety rules still apply: never the same category as the newest post; at most 2 of any 5 consecutive posts in one category; no more than about 1 in 4 a pricing comparison. Skip rumour-only topics and anything where the facts cannot be confirmed from official pages (queue instead).
+5. Audience: small businesses and everyday users of AI tools and software; neutral, no identity targeting.
 
 ## SEO (added 2026-12-03, part of every run, no extra posts)
 The owner wants SEO handled without his involvement. Each run does these on top of the post:

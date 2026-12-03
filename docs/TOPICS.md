@@ -144,3 +144,14 @@ P107. published | AI Productivity | Microsoft Copilot November 2026 update, what
 P108. published | AI Voice | ElevenLabs Eleven v4 and v4 Turbo price, 100,000-character limit and page disagreements (2026-12-02; ElevenLabs v4 blog, Turbo blog, v4 page, API pricing, models docs, 23 Nov changelog)
 P109. published | AI Voice | Gemini 4 Live Translate availability, Meet limits and eyewear requirements (2026-12-03; Google blog 2 Dec + model card, Meet and Translate help, eyewear and June posts, Gemini pricing and live-translate docs)
 P110. published | AI Models | Amazon Ergo open-weights model price, licence and download size (2026-12-03; AWS product page, Hugging Face card, What's New, Bedrock model and licence pages, AI Service Card; About Amazon article unfetchable)
+
+
+## Trending now (Google Trends rising and volume, US, 2026-12-03; verify every fact from official pages before writing)
+- claude cowork (about 165k searches/month, rising): what it is, who gets it, price
+- claude mythos (about 49k) and claude fable (about 22k): which model, access, cost
+- claude opus 5.5 (rising): what it is, price, who gets it
+- claude duet, claude skills, claude docs: what each is and how to use it
+- chatgpt go vs plus, chatgpt pricing, chatgpt ads, how to cancel chatgpt subscription, how to delete chatgpt account
+- chatgpt codex / codex: what it is, limits, price
+- how to use chatgpt effectively (how-to), chatgpt desktop app
+- ai slop (explainer), higgsfield ai, antigravity, opencode (what they are, price)
