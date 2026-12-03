@@ -1,0 +1,105 @@
+---
+title: 'Amazon Ergo explained: price, licence and download size'
+description: 'Amazon Ergo is a 1.1 trillion parameter open-weights coding model. Bedrock global price is $1 input and $3 output per million tokens. Licence and limits.'
+status: published
+queueReason: ''
+publishDate: 2026-12-03
+lastVerified: 2026-12-03
+category: AI Models
+author: saad-r
+heroImage: /images/site1/amazon-ergo-open-weights-model-price-licence-download-size-cover.jpg
+heroAlt: 'AI-generated illustration of an abstract lattice of glowing cubes opening outward, with the title Amazon Ergo, explained'
+imageCredit: 'Cover image generated with AI (FLUX.1 schnell via Cloudflare Workers AI); title and layout added by Stackbrook'
+affiliateLinks: false
+testedFirstHand: false
+quickAnswer: Amazon Ergo is a text-only, open-weights model for coding and agent work, released on 1 December 2026. You can download it free under Amazon's own licence, or pay per use on Amazon Bedrock at $1 per million input tokens and $3 per million output tokens on the global route - the US route lists 10 percent more. The smallest download is 626 GB.
+sources:
+  - title: 'Amazon Ergo product page (AWS)'
+    url: https://aws.amazon.com/products/ergo/
+    accessed: 2026-12-03
+  - title: 'Amazon-FMR/Ergo model card (Hugging Face)'
+    url: https://huggingface.co/Amazon-FMR/Ergo
+    accessed: 2026-12-03
+  - title: 'Amazon Ergo is now available on Amazon Bedrock (AWS What''s New, 1 December 2026)'
+    url: https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-ergo-open-weight-foundation-model-amazon-bedrock/
+    accessed: 2026-12-03
+  - title: 'Amazon Ergo-1.0 model card (Amazon Bedrock User Guide)'
+    url: https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-amazon-ergo-1-0.html
+    accessed: 2026-12-03
+  - title: 'Amazon Ergo Open-Weights License (AWS documentation)'
+    url: https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-amazon-ergo-1-0-license.html
+    accessed: 2026-12-03
+  - title: 'Amazon Ergo AI Service Card (AWS)'
+    url: https://docs.aws.amazon.com/ai/responsible-ai/amazon-ergo/overview.html
+    accessed: 2026-12-03
+factCheck:
+  status: passed
+  reviewStatus: approved
+  notes: 'Drafted by Claude. One independent AI review round against the six cited pages (REVISE, 8 findings - 1 high, 5 medium, 2 low - all applied; no second round). Not read: the About Amazon launch article, the AWS pricing page and the Hugging Face licence file (the licence summary uses the AWS documentation copy). Amazon investing in Anthropic is a disclosure from background knowledge. Benchmark and speed figures are Amazon claims and were not independently verified.'
+---
+
+Amazon Ergo is a new open-weights model from Amazon, released on 1 December 2026 and aimed at software engineering and agent workflows, meaning tasks where the model takes many steps on its own. Open weights means you can download the model files. This post covers what it costs, what the licence asks, how large it is and what Amazon's own scores show, using Amazon's pages and its Hugging Face model card.
+
+*Disclosure: this post was drafted by Claude, an AI assistant made by Anthropic, and checked by a separate AI reviewer against the cited pages for figures, dates and wording. This is not a full human review. Ergo competes with Anthropic's models, and Amazon is an investor in Anthropic, so the author is not a neutral party. Stackbrook did not test the model and has no affiliate relationship with any company mentioned at the time of writing. The header image is AI-generated.*
+
+## What Amazon Ergo is
+
+The model card describes a mixture-of-experts design, where only part of the network works on each token (a chunk of text). Ergo has 1.1 trillion parameters in total and 55 billion active per token. It reads up to 1 million tokens of context and writes up to 128K tokens.
+
+It is text in and text out. It cannot read images, screenshots or diagrams, which matters if your coding work involves screenshots of bugs or design mock-ups. It also always reasons before answering. The model card says this uses more output tokens on simple tasks, and output tokens are the expensive ones.
+
+## Amazon Ergo price on Bedrock
+
+Amazon Bedrock is AWS's service for using models without running your own servers. The Bedrock model card lists two routes, priced per million tokens:
+
+| Route | Input | Output | Cache read | Cache write |
+| --- | --- | --- | --- | --- |
+| Global | $1.00 | $3.00 | $0.03 | $1.25 |
+| US only | $1.10 | $3.30 | $0.033 | $1.375 |
+
+Prices were checked on 3 December 2026. The product page, Hugging Face model card and AI Service Card quote the $1 and $3 figures without mentioning the higher US rate, so check which route your account uses. The Bedrock card lists Flex and Batch tiers at the same rate as Standard.
+
+As an illustration only, a job using 2 million input tokens and 400,000 output tokens, with no caching, would come to $3.20 on the global route and $3.52 on the US route.
+
+Amazon says Ergo runs at more than 400 output tokens per second on Bedrock. A Turbo mode at 2,200 is in limited preview, and Hugging Face says its price will be announced later. Our [AWS Trainium4 and Trainium3SR post](/posts/aws-trainium4-trainium3sr-explained-what-amazon-claims) covers what Amazon says about the chips behind these speeds.
+
+The global route can send requests to any enabled Region, including ones outside your country. The US route stays in US Regions. The Bedrock card says there is no single-Region option, and the AWS announcement says the model is not available in China. If data location matters to your business, settle this before sending real data.
+
+## What the licence allows
+
+The Amazon Ergo Open-Weights License is free of charge and lets you use, modify, fine-tune, distribute and sell copies. It is Amazon's own licence with conditions:
+
+- Copies must include the licence.
+- You must follow the law and an acceptable use policy.
+- You may not use the model to reverse-engineer its training data.
+- If you or an affiliate run a business giving others API or hosted access to models, where those customers control the inputs, and your combined gross revenue from all activities tops $20 million in any 12 consecutive months, you need a separate agreement with Amazon before offering Ergo, or a customised version, that way.
+- The model comes as is, without warranty.
+
+The licence says this condition does not cover internal use, research or other commercial activity that is not part of such a hosting business, including using Ergo as a component of your own product or service. The Hugging Face summary and product page FAQ do not mention this threshold, so read the licence itself. The acceptable use policy also asks for human oversight and testing where outputs feed consequential decisions such as hiring or lending, and says the model is not intended for people under 18. It also says Ergo is not intended for uses classed as high-risk under Article 6 of the EU AI Act, or for practices that law prohibits. This is general information, not legal advice.
+
+## Can you run it yourself?
+
+The download is large. Hugging Face lists three versions: MXFP4 at 626 GB, MXFP8 at 1.17 TB and BF16 at 2.22 TB. These names refer to number formats; fewer bits means smaller files. The card names the SGLang and vLLM serving tools as supported from day one. The pages we read give no graphics card or memory requirement, but a 626 GB file is far beyond an ordinary laptop or office PC. For smaller local options, see [what computer Inkling 2 Mini needs](/posts/inkling-2-mini-local-ai-model-what-computer-you-need). For another very large release, compare our [Mistral Large 4 licence and hardware guide](/posts/mistral-large-4-open-weights-explained-licence-hardware-price).
+
+If you self-host, the card says safeguards are your responsibility.
+
+## What the benchmark scores show
+
+Amazon says Ergo ranks first among all the open-weight models it compared on four of seven coding benchmarks. Three of those seven are Amazon's internal tests, and Ergo leads on all three. The chart sets Ergo beside Kimi K3.1 Pro, a competitor in the model card's table, on five of the seven coding tests and one science test.
+
+![Dot plot comparing Amazon's published scores for Ergo and Kimi K3.1 Pro on five coding benchmarks and one science benchmark](/images/site1/amazon-ergo-open-weights-model-price-licence-download-size-chart.svg)
+*Chart created by Stackbrook from the cited pages. Scores are as published on Amazon's model card and were not independently checked.*
+
+On the internal AI SWE test, Ergo scores 65.4 against 58.6. On public tests the picture is mixed. Ergo leads FrontierSWE v2 (31.5 against 29.3), but trails on DeepSWE (74.2 against 77.9), ProgramBench (23.5 against 24.1) and Terminal-Bench 4.0 (46.2 against 63.3). It also trails on Terminal-Bench Science, a science test (21.3 against 35.7). The AI Service Card gives FrontierSWE v2 as 32.0%, not 31.5%.
+
+The model card also says first-attempt accuracy trails the strongest closed models, so it advises letting the agent check its own changes. Like other models, it can give confident but wrong answers, including code that fails.
+
+## What a small team should check
+
+1. Decide whether you need open weights at all. If you only want an API, compare total cost per finished task, not price per token.
+2. Try it on a few of your own past tasks and review every change before merging.
+3. Check coding tool setup. The Bedrock card says Claude Code needs a LiteLLM proxy (a translation layer), while other Amazon pages list it without that note. Codex, Kiro and OpenCode are also listed.
+4. Choose the global or US route on purpose.
+5. Read the licence before building a product on the weights.
+
+Amazon says Bedrock runs Ergo with zero data retention and does not train on your prompts or outputs; the announcement adds that this is subject to automated abuse detection. A full safety report is listed as forthcoming. Buyers who need that report should wait for it.

@@ -34,7 +34,7 @@ AWS Trainium4 is Amazon's next in-house AI chip, and on 1 December 2026 Amazon p
 
 Running a language model has two broad stages. First the model reads your prompt, often called prefill. Then it writes the reply piece by piece, called decode. Trainium3SR splits that work between two chips: Trainium3 handles prefill, and a new chip built around SRAM, a very fast type of on-chip memory, handles decode. Amazon describes it as one integrated stack with a shared network and a single software kit.
 
-The headline speed figure uses Ergo, an Amazon reasoning model built for coding and software engineering. Amazon says Ergo reaches up to 2,200 output tokens per second on Trainium3 plus Trainium3SR, which it calls nearly 5x Ergo's standard speed. On Trainium3 alone, the figure is more than 400 tokens per second. A token is a chunk of text, often part of a word.
+The headline speed figure uses Ergo, an Amazon reasoning model built for coding and software engineering (see [Amazon Ergo price and licence](/posts/amazon-ergo-open-weights-model-price-licence-download-size)). Amazon says Ergo reaches up to 2,200 output tokens per second on Trainium3 plus Trainium3SR, which it calls nearly 5x Ergo's standard speed. On Trainium3 alone, the figure is more than 400 tokens per second. A token is a chunk of text, often part of a word.
 
 Two cautions apply. "Up to" describes a ceiling, not a typical result. And Amazon says similar models generally run at less than half the 400 figure without naming those models.
 
