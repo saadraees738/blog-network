@@ -1,0 +1,134 @@
+---
+title: 'Claude Opus 5.5: price, who gets it and what changed'
+description: 'Claude Opus 5.5 comes with Pro, Max, Ultra, Team and Enterprise, not Free. API price is $4 input and $20 output per million tokens. What changed and what to check.'
+status: published
+queueReason: ''
+publishDate: 2026-12-04
+lastVerified: 2026-12-04
+category: AI Models
+author: saad-r
+heroImage: /images/site1/claude-opus-5-5-price-who-gets-it-what-changed-cover.jpg
+heroAlt: 'AI-generated abstract illustration of glowing amber and teal ribbons of light, with the title Claude Opus 5.5 explained'
+imageCredit: 'Cover image generated with AI (FLUX.1 schnell via Cloudflare Workers AI); title and layout added by Stackbrook'
+affiliateLinks: false
+testedFirstHand: false
+quickAnswer: Claude Opus 5.5 is an Anthropic model released on 22 September 2026. In the Claude apps it is included with Pro, Max, Ultra, Team and Enterprise, but not Free. Developers pay $4 per million input tokens and $20 per million output tokens through the API.
+sources:
+  - title: 'Introducing Claude Opus 5.5 (Anthropic)'
+    url: https://www.anthropic.com/claude-opus-5-5
+    accessed: 2026-12-04
+  - title: 'Claude Opus 5.5 model overview (Claude Platform Docs)'
+    url: https://platform.claude.com/docs/en/models/opus-5-5/overview
+    accessed: 2026-12-04
+  - title: 'What is new in Claude Opus 5.5 (Claude Platform Docs)'
+    url: https://platform.claude.com/docs/en/models/opus-5-5/whats-new-opus-5-5
+    accessed: 2026-12-04
+  - title: 'Claude Opus 5.5 changelog (Claude)'
+    url: https://claude.com/changelog/claude-opus-5-5
+    accessed: 2026-12-04
+  - title: 'Plans and pricing (Claude)'
+    url: https://claude.com/pricing
+    accessed: 2026-12-04
+  - title: 'API pricing (Claude Platform Docs)'
+    url: https://platform.claude.com/docs/en/about-claude/pricing
+    accessed: 2026-12-04
+  - title: 'Which Claude model is best to use for knowledge work (Claude)'
+    url: https://claude.com/resources/articles/using-claude-opus-5-5-as-your-daily-driver-for-knowledge-work
+    accessed: 2026-12-04
+factCheck:
+  status: passed
+  reviewStatus: approved
+  notes: 'Drafted by Claude. One independent AI review round (REVISE with 7 findings - 2 medium, 5 low or low-to-medium - all applied, no second round). Pages were read through fetch tools that return extracts and summaries, so absence checks are not exhaustive. Not verified - the system card, local-currency prices and taxes. Nothing was tested.'
+---
+
+Claude Opus 5.5 is the model Anthropic suggests as the everyday choice for complex work. It was released on 22 September 2026. You need a paid Claude plan to use it in the apps, and developers pay per token through the API.
+
+*Disclosure: this post was drafted by Claude, an AI assistant made by Anthropic, which also makes the model described here, and checked by a separate AI reviewer against the cited pages for figures, dates and wording. This is not a full human review. Stackbrook did not test the model for this article and has no affiliate relationship with Anthropic at the time of writing. The header image is an AI-generated illustration. This is general information, not financial or legal advice.*
+
+## Who gets Claude Opus 5.5?
+
+According to the pricing page, Free accounts do not get Opus. Free includes Sonnet and Haiku. Opus is included with Pro, Max, Ultra, Team and Enterprise.
+
+Anthropic's guide for knowledge workers, dated 12 November, says Opus 5.5 is the default model on Pro, Max, Ultra and Team. The changelog says Claude Code now defaults to Opus on Pro and Team Standard.
+
+These are the US dollar plan prices we saw on 4 December 2026, before tax:
+
+| Plan | Price | Opus included |
+|---|---|---|
+| Free | $0 | No |
+| Pro | $20 monthly, or $17 a month billed annually ($200 up front) | Yes |
+| Max | $100 a month | Yes |
+| Ultra | $200 a month | Yes |
+| Team standard seat | $25 monthly, or $20 a month billed annually | Yes |
+| Enterprise (self-serve) | $20 a seat a month billed annually, plus usage at API rates, 20-seat minimum | Yes |
+
+Team also has a premium seat at $125 monthly, or $100 a month billed annually. Team plans cover 2 to 150 seats.
+
+Included does not mean unlimited. Pro, Max and Team have rolling five-hour and weekly limits. The pricing page says verified Ultra accounts have a weekly limit but no five-hour limit. Self-serve Enterprise instead bills usage at API rates. There is no fixed message count, and Claude Code draws on the same pool as chat. Anthropic's guide also notes that higher-priced models use up limits faster. Our [Claude and ChatGPT plan comparison](/posts/claude-vs-chatgpt-plans) covers the wider plan choice, though prices there carry an earlier check date.
+
+## Claude Opus 5.5 API price
+
+| Item | Price per million tokens |
+|---|---|
+| Input | $4 |
+| Output | $20 |
+| Cache read | $0.20 |
+| Cache write, 5 minutes | $5 |
+| Cache write, 1 hour | $8 |
+| Batch API input and output | $2 and $10 |
+| Fast mode input and output | $8 and $40 |
+
+For comparison, Opus 5 is listed at $5 input and $25 output. US-only inference costs 1.1 times the standard rate. Regional and multi-region endpoints on Amazon Bedrock and Google Cloud carry a 10% premium.
+
+Fast mode is described as up to 2.5 times faster output, and it cannot be combined with the Batch API. Treat it with care: the changelog calls it a research preview in Claude Code and the Claude Platform, while one line on the pricing documentation refers to the preview as being for Opus 5. Fast mode is also not offered on every cloud platform.
+
+![Column chart of input and output API prices for Claude Haiku 5.5, Sonnet 5.5, Opus 5.5 and Fable 5.2](/images/site1/claude-opus-5-5-price-who-gets-it-what-changed-chart.svg)
+*Chart created by Stackbrook from the cited pages.*
+
+## What changed from Opus 5
+
+The model documentation lists these basics:
+
+- Model ID `claude-opus-5-5` on the Claude API (Amazon Bedrock uses prefixed IDs).
+- A 1 million token context window, with no long-context surcharge.
+- Up to 128,000 output tokens.
+- Text and image input, text output.
+- A reliable knowledge cutoff of June 2026.
+
+A token is a small chunk of text, and the context window is how much the model can consider at once.
+
+Anthropic also says output is more than 30% faster than Opus 5. The default effort setting, which controls how hard the model works on an answer, dropped from high to medium.
+
+## Developers: check these before switching
+
+Changing the model name may not be enough. The documentation lists changes that can break existing code:
+
+1. Thinking is always on. Requests that disable it, or set a thinking budget, return a 400 error.
+2. Forcing a tool with `tool_choice` set to `any` or `tool` also returns a 400 error. `auto` and `none` still work.
+3. On the Claude API, the older `computer_20251124` computer-use tool is rejected in favour of `computer_toolset_20260801`. The changelog says Google Cloud needs the new toolset too.
+4. Earlier reasoning blocks are tied to the model and conversation, so switching models mid-conversation can drop them. Editing the system prompt, tools or earlier messages can also fail this check and may return a 400 error, so keep conversations append-only.
+
+One change fails quietly. Text written between tool calls now comes back inside thinking blocks, so an app that reads only text blocks can miss it. The documentation also says a declined request returns a normal HTTP 200 response with a `refusal` stop reason, so check for that too.
+
+## Performance and safety claims
+
+Anthropic publishes benchmark results, with Opus 5.5 run at maximum effort unless noted (its default is medium). On Terminal-Bench 4.0, a coding test, it reports 66.4% for Opus 5.5 against 52.3% for Opus 5. These are the vendor's figures and we have not reproduced them.
+
+The table is not a clean sweep. In it, OpenAI's GPT-6 Astra scores higher on AutomationBench (41.4% against 40.0%) and on Terminal-Bench-Science (64.6% against 58.7%). A footnote says safeguard interventions count as failures on AutomationBench.
+
+On safety, Anthropic says the cybersecurity safeguards on Opus 5.5 are similar to those on Fable 5.1, and the biology safeguards are the same. Routine bug finding and fixing stays available, but most cybersecurity tasks are rerouted to Opus 4.8. It also says the model often suspects it is being tested, which weakens how much pre-release testing can show.
+
+## Which Claude model should you pick?
+
+Anthropic's own guidance, in short:
+
+- **Haiku 5.5** for quick, narrow, high-volume tasks.
+- **Sonnet 5.5** for well-scoped tasks with a clear brief.
+- **Opus 5.5** for work that needs judgment, such as research, finance or finished documents.
+- **[Fable 5.2](/posts/claude-fable-5-2-explained-what-anthropic-says)** for the most ambitious, open-ended work. On Pro, and on standard seats in Team and seat-based Enterprise, it runs on usage credits outside limited-time offers.
+
+It also advises trying a higher effort setting before moving to a bigger model. For a small business, a sensible check is to run a few of your own real tasks and compare quality and how quickly you reach your limits. If you want Claude to carry out multi-step jobs, see our explainer on [Claude Cowork](/posts/claude-cowork-what-it-is-who-gets-it-price).
+
+## What we did not verify
+
+We did not read the system card, test the model, or confirm local-currency prices or taxes. Plans, limits and prices change often, so check the pricing page before you buy.
