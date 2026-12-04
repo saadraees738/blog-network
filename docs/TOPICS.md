@@ -157,3 +157,4 @@ P110. published | AI Models | Amazon Ergo open-weights model price, licence and 
 - ai slop (explainer), higgsfield ai, antigravity, opencode (what they are, price)
 P111. published | AI Agents | Claude Duet research preview, who gets it, cost and approvals (2026-12-04; six Anthropic pages; Google Trends rising query)
 P112. published | AI Models | Gemini 4 Carbon who can use it and API price (2026-12-04; two Google blog posts, two Gemini Help pages, model card, DeepMind model page, Google One plans; API pricing page refused fetch)
+P113. published | AI Productivity | Copilot Cowork who gets it, cost and setup (2026-12-04; Microsoft launch post, product and pricing pages, four Learn pages, Copilot Credits Guide; Google Trends rising query)
