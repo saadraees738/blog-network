@@ -1,0 +1,110 @@
+---
+title: 'How to use ChatGPT effectively: prompts and settings'
+description: 'To use ChatGPT effectively, state the goal, context, output and limits, refine in follow-ups, set custom instructions and verify facts before relying on them.'
+status: published
+queueReason: ''
+publishDate: 2026-12-04
+lastVerified: 2026-12-04
+category: AI Assistants
+author: saad-r
+heroImage: /images/site1/how-to-use-chatgpt-effectively-cover.jpg
+heroAlt: 'AI-generated illustration for a guide, with the title How to use ChatGPT well'
+imageCredit: 'Cover image generated with AI (FLUX.1 schnell via Cloudflare Workers AI); title and layout added by Stackbrook'
+affiliateLinks: false
+testedFirstHand: false
+quickAnswer: To use ChatGPT effectively, say what you want, give the background, describe the output and set limits, then improve the answer with follow-up messages. Save standing preferences in custom instructions instead of retyping them, use a non-personalised Temporary Chat when you want a blank slate, and check facts, quotes and citations yourself, because OpenAI says ChatGPT can sound convincing while being wrong.
+sources:
+  - title: 'Prompt engineering best practices for ChatGPT (OpenAI Help Center)'
+    url: https://help.openai.com/en/articles/10032626-prompt-engineering-best-practices-for-chatgpt
+    accessed: 2026-12-04
+  - title: 'Prompting (ChatGPT Learn)'
+    url: https://learn.chatgpt.com/docs/prompting
+    accessed: 2026-12-04
+  - title: 'Customizing ChatGPT (OpenAI Academy)'
+    url: https://academy.openai.com/public/clubs/work-users-ynjqu/resources/customizing-chatgpt
+    accessed: 2026-12-04
+  - title: 'ChatGPT release notes (OpenAI Help Center)'
+    url: https://help.openai.com/en/articles/6825453-custom-instructions-for-chatgpt
+    accessed: 2026-12-04
+  - title: 'Temporary Chat FAQ (OpenAI Help Center)'
+    url: https://help.openai.com/en/articles/8914046-temporary-chat-faq
+    accessed: 2026-12-04
+  - title: 'Does ChatGPT tell the truth? (OpenAI Help Center)'
+    url: https://help.openai.com/en/articles/8313428-does-chatgpt-tell-the-truth
+    accessed: 2026-12-04
+factCheck:
+  status: passed
+  reviewStatus: approved
+  notes: 'Drafted by Claude. One independent AI review round (REVISE with 9 findings - 1 high, 2 medium, 6 low - 8 applied, the low source-URL slug note left because only that URL was fetched; no second round). Pages were read through fetch tools that return condensed text, and only part of the long release notes was read, so wording and absence checks are not exhaustive. The Help Center memory, projects and data controls articles could not be fetched. Nothing was tested.'
+---
+
+To use ChatGPT effectively, tell it what you are trying to do, give it the background it cannot guess, say what the finished answer should look like, and then correct it in follow-up messages. After that, two habits save the most time: store your standing preferences once, and check anything that matters before you act on it. This guide is built from OpenAI pages read on 4 December 2026.
+
+*Disclosure: this post was drafted by Claude, an AI assistant made by Anthropic, which competes with OpenAI, and checked by a separate AI reviewer against the cited pages for figures, dates and wording. This is not a full human review. Stackbrook did not test the product and has no affiliate relationship with OpenAI at the time of writing. The header image is AI-generated.*
+
+## Write a prompt with four parts
+
+OpenAI's ChatGPT Learn page on prompting says a prompt can be a question, an instruction or a goal. For bigger jobs it suggests thinking about four things:
+
+| Part | What to write | Example for a small shop |
+| --- | --- | --- |
+| Goal | The result you want | A reply to a late-delivery complaint |
+| Context | Facts ChatGPT does not have | The order shipped two days late |
+| Output | Format, length, tone | Under 120 words, friendly |
+| Boundaries | What to leave alone, avoid or check with you first | Do not promise a refund |
+
+The examples in the table are ours. Put together, the prompt reads: "Draft a reply to a customer whose order shipped two days late. Keep it under 120 words and friendly. Do not promise a refund."
+
+## Six habits from OpenAI's best-practice page
+
+OpenAI's Help Center article on prompt engineering is written for ChatGPT Enterprise users, but the techniques are general writing habits.
+
+1. **Be clear and specific.** Replace "make this better" with what better means: shorter, plainer, or aimed at first-time buyers.
+2. **Give it a role.** Saying it is a data analyst for your marketing team, for instance, helps tailor the answer to an audience.
+3. **Mark the material.** Put the text you want processed between delimiters such as triple quotes, so it is not confused with your instructions.
+4. **Ask for steps.** For a layered task, list the steps in order, such as read, critique, rewrite, then translate.
+5. **Show an example.** One or a few sample inputs and outputs show the pattern you expect.
+6. **Name the tone.** Words such as formal, informal, friendly or professional steer the voice.
+
+Then iterate. Read the first answer, say what is wrong, add the missing context or simplify the request.
+
+## Save your preferences once
+
+Custom instructions hold the things you would otherwise repeat, such as your tone, level of detail and focus. An OpenAI Academy page, first published in September 2025, says they can be set at three levels: your user settings, a project's instructions, or a single chat. ChatGPT Learn gives the path as Settings, then Personalization. The Academy page words it as going to your profile and choosing "Personalize", so look for either label.
+
+OpenAI's release notes say that on 15 July 2026 the custom instructions limit for Plus, Pro, Enterprise, Business and Education users rose from 1,500 to 5,000 characters. The entry does not mention Free or Go.
+
+![Column chart of the ChatGPT custom instructions character limit for Plus, Pro, Enterprise, Business and Education users: 1,500 before 15 July 2026 and 5,000 from that date](/images/site1/how-to-use-chatgpt-effectively-chart.svg)
+*Chart created by Stackbrook from the cited pages.*
+
+The Academy page also suggests a useful trick for voice: paste samples of your own writing, ask ChatGPT to summarise your tone and style, then ask it to follow that style for a new piece. It also says memory can carry style preferences, formats and terminology across conversations.
+
+For recurring work, projects keep instructions together. A release note of 14 August 2026 says you can change the memory setting of an existing, eligible unshared project: open the project, use the three-dot menu, choose Project settings, then pick Default memory or Project-only memory. It says shared projects stay project-only, and ChatGPT Work is not available in projects using project-only memory.
+
+## Use Temporary Chat for a blank slate
+
+A release note of 27 August 2026 says temporary chats are non-personalised by default. You can instead choose a personalised one when you start it, which can use memory, custom instructions and plugins but does not create new memories. The choice cannot be changed once the chat begins, and saving a temporary chat turns it into a regular chat.
+
+OpenAI's Temporary Chat FAQ, which appears older, adds that these chats do not appear in your history, are not used to improve the models, and may be kept as a copy for up to 30 days for safety. It also says custom instructions still apply, which the newer note supersedes for the default. Check the options on screen before you type anything sensitive.
+
+## Check the answer
+
+OpenAI's page on truthfulness says ChatGPT can sound convincing while giving incorrect or misleading information, and that it can make up quotes and citations. It advises against relying on it as your only research source. Parts of that page, such as its notes on web access, appear older than today's product, but the caution still applies.
+
+A practical routine: open every cited link, recalculate any figure that affects money, and compare names, dates and prices with the original source. Do not send a draft to a customer before a person has read it.
+
+## For longer or multi-step jobs
+
+ChatGPT Learn describes ChatGPT Work for tasks that draw on different sources or tools, involve a sequence of steps, make changes or produce a larger deliverable. Its advice is to limit date ranges, separate required work from optional extras, and require your approval before anything is sent or published. Some tasks use more credits.
+
+In ChatGPT, connected sources such as Google Drive, Gmail or Slack need the matching plugin, which you can pick by typing @ in the composer (the message box). Availability can depend on your plan and workspace settings.
+
+## A five-minute setup
+
+- Add three lines of custom instructions: who you are, how you like answers, what to avoid.
+- Save one good prompt for your most common task.
+- Decide which facts you will always check by hand.
+
+If answers arrive with more buttons and charts than you want, see our guide to [ChatGPT Intelligent UI and simpler answers](/posts/chatgpt-intelligent-ui-explained-how-to-get-simpler-answers). Free users may also want to know [who sees ChatGPT ads](/posts/chatgpt-ads-who-sees-them-how-to-turn-off-personalization), and if you are weighing a switch, compare [Claude and ChatGPT plans](/posts/claude-vs-chatgpt-plans).
+
+Labels and limits change often, so treat the menu names here as correct to the pages we read, not as a guarantee of what your account shows. Stackbrook has not tested these steps. This is general information, not financial or legal advice.
