@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" font-family="Inter, DejaVu Sans, sans-serif">
+<rect width="1200" height="630" fill="#0f172a"/>
+<text x="40" y="70" font-size="36" font-weight="700" fill="#fff">What Claude Duet may and may not do</text>
+<text x="40" y="108" font-size="20" fill="#94a3b8">As described by Anthropic, checked 4 December 2026</text>
+<rect x="40" y="140" width="360" height="420" rx="16" fill="#1e293b"/><rect x="40" y="140" width="360" height="8" rx="4" fill="#fbbf24"/>
+<text x="64" y="195" font-size="24" font-weight="700" fill="#fbbf24">Asks you first</text>
+<text x="64" y="250" font-size="24" fill="#e2e8f0">Sending a message*</text>
+<text x="64" y="318" font-size="24" fill="#e2e8f0">Making a payment</text>
+<text x="64" y="386" font-size="24" fill="#e2e8f0">Signing a document</text>
+<text x="64" y="454" font-size="24" fill="#e2e8f0">Deleting something</text>
+<rect x="420" y="140" width="360" height="420" rx="16" fill="#1e293b"/><rect x="420" y="140" width="360" height="8" rx="4" fill="#f87171"/>
+<text x="444" y="195" font-size="24" font-weight="700" fill="#f87171">Blocked, even if approved</text>
+<text x="444" y="250" font-size="24" fill="#e2e8f0">Trading securities</text>
+<text x="444" y="318" font-size="24" fill="#e2e8f0">Moving money</text>
+<text x="444" y="350" font-size="24" fill="#e2e8f0">between accounts</text>
+<text x="444" y="418" font-size="24" fill="#e2e8f0">Accessing someone</text>
+<text x="444" y="450" font-size="24" fill="#e2e8f0">else's account</text>
+<rect x="800" y="140" width="360" height="420" rx="16" fill="#1e293b"/><rect x="800" y="140" width="360" height="8" rx="4" fill="#60a5fa"/>
+<text x="824" y="195" font-size="24" font-weight="700" fill="#60a5fa">Should never share</text>
+<text x="824" y="250" font-size="24" fill="#e2e8f0">Sign-in credentials</text>
+<text x="824" y="318" font-size="24" fill="#e2e8f0">Full card or bank</text>
+<text x="824" y="350" font-size="24" fill="#e2e8f0">account numbers</text>
+<text x="824" y="418" font-size="24" fill="#e2e8f0">Government ID</text>
+<text x="824" y="450" font-size="24" fill="#e2e8f0">numbers</text>
+<text x="40" y="600" font-size="18" fill="#94a3b8">*One Anthropic page says "a potentially sensitive message". Checks can miss things.</text></svg>

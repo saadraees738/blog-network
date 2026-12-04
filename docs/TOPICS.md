@@ -155,3 +155,4 @@ P110. published | AI Models | Amazon Ergo open-weights model price, licence and 
 - chatgpt codex / codex: what it is, limits, price
 - how to use chatgpt effectively (how-to), chatgpt desktop app
 - ai slop (explainer), higgsfield ai, antigravity, opencode (what they are, price)
+P111. published | AI Agents | Claude Duet research preview, who gets it, cost and approvals (2026-12-04; six Anthropic pages; Google Trends rising query)
