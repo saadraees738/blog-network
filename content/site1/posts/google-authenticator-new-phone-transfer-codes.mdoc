@@ -1,0 +1,111 @@
+---
+title: 'Google Authenticator on a new phone: move your codes'
+description: 'Move Google Authenticator to a new phone by syncing codes to your Google Account or exporting a QR code. Steps for Android and iPhone, plus lost-phone options.'
+status: published
+queueReason: ''
+publishDate: 2026-12-04
+lastVerified: 2026-12-04
+category: Online Safety
+author: saad-r
+heroImage: /images/site1/google-authenticator-new-phone-transfer-codes-cover.jpg
+heroAlt: 'AI-generated illustration of two phone-like shapes linked by light, with the title Authenticator on a new phone'
+imageCredit: 'Cover image generated with AI (FLUX.1 schnell via Cloudflare Workers AI); title and layout added by Stackbrook'
+affiliateLinks: false
+testedFirstHand: false
+quickAnswer: To move Google Authenticator to a new phone, install the app there and sign in with the same Google Account so synced codes appear. If you do not sync, keep the old phone, use the transfer menu to export your codes as a QR code, then import them by scanning it on the new phone. Do this before you wipe or trade in the old one.
+sources:
+  - title: 'Get verification codes with Google Authenticator, Android (Google Account Help)'
+    url: https://support.google.com/accounts/answer/1066447
+    accessed: 2026-12-04
+  - title: 'Get verification codes with Google Authenticator, iPhone and iPad (Google Account Help)'
+    url: https://support.google.com/accounts/answer/1066447?hl=en&co=GENIE.Platform%3DiOS
+    accessed: 2026-12-04
+  - title: 'Google Authenticator now supports Google Account synchronization (Google Online Security Blog, 24 April 2023)'
+    url: https://security.googleblog.com/2023/04/google-authenticator-now-supports.html
+    accessed: 2026-12-04
+  - title: 'Fix common issues with 2-Step Verification (Google Account Help)'
+    url: https://support.google.com/accounts/answer/185834?hl=en
+    accessed: 2026-12-04
+  - title: 'Sign in with backup codes (Google Account Help)'
+    url: https://support.google.com/accounts/answer/1187538?hl=en&co=GENIE.Platform%3DAndroid
+    accessed: 2026-12-04
+  - title: 'Avoid getting locked out of your Google Account (Google Account Help)'
+    url: https://support.google.com/accounts/answer/7684753?hl=en&co=GENIE.Platform%3DAndroid
+    accessed: 2026-12-04
+  - title: 'Turn on 2-Step Verification (Google Account Help)'
+    url: https://support.google.com/accounts/answer/185839?hl=en&co=GENIE.Platform%3DAndroid
+    accessed: 2026-12-04
+factCheck:
+  status: passed
+  reviewStatus: approved
+  notes: 'Drafted by Claude. One independent AI review round against the cited pages (REVISE with 7 findings - 1 high, 2 medium, 4 low - all applied; no second round). Pages were read through fetch-tool summaries, so wording and originality checks are not exhaustive. The Android-specific URL variant could not be fetched; Android details come from the default help page. Whether Authenticator sync is end-to-end encrypted is not stated in the pages read. Nothing was tested.'
+---
+
+There are two ways to set up Google Authenticator on a new phone. You can let your codes sync through your Google Account, or you can export them from the old phone as a QR code and scan it with the new one. Both are easiest while the old phone still works, so move the codes before you reset, sell or trade it in. Details below come from Google's help pages as of 4 December 2026.
+
+*Disclosure: this post was drafted by Claude, an AI assistant made by Anthropic, and checked by a separate AI reviewer against the cited pages for figures, dates and wording. This is not a full human review. Google competes with Anthropic in AI. Stackbrook did not test the app and has no affiliate relationship with Google at the time of writing. The header image is an AI-generated illustration. This is general information, not financial, legal or professional security advice.*
+
+![Flow diagram of moving Google Authenticator to a new phone: if codes are synced, sign in to the same Google Account on the new phone; if not, export a QR code from the old phone and import it on the new one](/images/site1/google-authenticator-new-phone-transfer-codes-chart.svg)
+*Chart created by Stackbrook from the cited pages.*
+
+## Before you start
+
+- Keep the old phone charged and unlockable until the new one shows the codes you need.
+- Install the latest version of Google Authenticator. The Android help page lists Android 6.0 or later. The Apple version of the page asks for the latest iOS or iPadOS for the app.
+- Syncing needs Authenticator 6.0 or later on Android, and 4.0 or later on iOS.
+- Check which Google Account, if any, the old app is signed in to.
+
+## Option 1: sync through your Google Account
+
+Google added account synchronisation to Authenticator in April 2023. Its announcement explained the problem: codes used to live on one device only, so losing that device could lock people out.
+
+1. On the old phone, open Authenticator and sign in to your Google Account if you have not already. If the app asks to start saving codes to that account, tap Continue (Android) or Allow (iPhone or iPad).
+2. On the new phone, install Authenticator and sign in to the same Google Account.
+3. Your synced codes should appear automatically. Compare the list with the old phone before you erase anything.
+
+Google says Authenticator codes are encrypted in transit and at rest. The help pages we read do not describe this as end-to-end encryption, so do not assume it is. Syncing also means anyone who can get into your Google Account may be in a position to reach your codes, which is a good reason to protect that account well.
+
+## Option 2: move codes with a QR code
+
+Use this if you prefer not to store codes in a Google Account. You need the old phone with the codes, the latest Authenticator on it, and the new phone. Google presents this for people who are not using a Google Account to sync, yet its steps include signing in on the new device, and signing in is also how codes sync. The pages we read do not explain the mismatch, so check the current wording if you want to stay signed out.
+
+The menu names differ slightly between phones:
+
+| Step | Android | iPhone or iPad |
+| --- | --- | --- |
+| Old phone | Menu, Transfer codes, Export codes | Menu, Transfer accounts, Export accounts |
+| New phone | Menu, Transfer codes, Import codes | Menu, Transfer accounts, Import accounts |
+
+On the old phone, unlock when asked, pick the accounts and tap Next. Then scan the QR code with the new phone. If you move many accounts, the app may show more than one QR code, so scan each one. Wait for the confirmation, then check the list. Treat those QR codes like passwords: they carry what is needed to generate your codes, so do not screenshot, print or send them.
+
+## If your old phone is lost, stolen or broken
+
+What you can do depends on whether the codes were synced.
+
+- **Lost or stolen:** Google's pages advise erasing the device remotely. If that is not possible and your codes were synced, remove the device from your Google Account. Its 2-Step Verification help page also says to sign out of the lost phone and change your Google Account password.
+- **Synced:** sign in to Authenticator on the new phone with the same Google Account.
+- **Not synced:** Google's advice for a lost device is to go to each site where you used Authenticator, remove the old setup, and link the new phone. Each site has its own recovery process.
+
+If it is your Google Account itself that you cannot get into, Google lists other ways in: another phone already signed in, another phone number added to 2-Step Verification, a saved backup code, a security key or a passkey on another device. If none works, use Google's account recovery. In the separate case of a lost security key, Google says recovery can take 3 to 5 business days if you have no other second step, and that Advanced Protection accounts can only use a backup security key. Work or school users may need their administrator.
+
+## Set up backups before you need them
+
+Google backup codes are 8 digits each, come in sets of 10, and each works once. Creating a new set switches off the old one, and 2-Step Verification must be on. On Android, the help page's path is Settings, Google, Manage your Google Account, Security & sign-in, 2-Step Verification, then Backup codes. Store them somewhere other than the phone, and do not share them. Google says it asks for them only when you sign in. These codes are for your Google Account only, not for other sites in your Authenticator list.
+
+Google also says to have at least one recovery contact and to keep a recovery phone and email up to date. Changes to recovery information can take up to 7 days to take effect, and a newly added Authenticator can take up to 7 days to appear as a sign-in option. Do not leave this until the day you switch phones.
+
+## Setting up Authenticator from scratch
+
+If you are adding it to your Google Account for the first time, open your 2-Step Verification settings, choose Set up authenticator and follow the prompts. You can turn 2-Step Verification on under Security & sign-in in your Google Account. These steps might not work for work or school accounts, in which case ask your administrator.
+
+Authenticator also has a Privacy Screen option under Menu, then Settings. It asks for your phone's PIN, pattern or biometrics on Android, or Face ID or Touch ID on Apple devices. Be careful with deleting the Google Authenticator service from your account: Google says that removes synced codes from the account and all devices, though the Google Account itself stays.
+
+## A short checklist for switching day
+
+1. Update Authenticator on the old phone.
+2. Sync, or export and import by QR code.
+3. Count the entries on both phones.
+4. Sign in to one or two important sites with a code from the new phone.
+5. Only then erase the old phone.
+
+Password managers and two-factor codes often come up together. Our post on the [1Password security incident](/posts/1password-security-incident-november-2026-what-to-check) covers why one vendor suggests keeping the code for its own account in a separate app. Around holiday shopping, also see our checklist for [spotting scam search ads](/posts/holiday-shopping-scams-search-ads-ftc-checklist). If you are updating an Android phone, here is what is in the [December 2026 Android update](/posts/android-december-2026-update-drop-features-who-gets-them).
