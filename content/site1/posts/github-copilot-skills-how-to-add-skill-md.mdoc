@@ -1,0 +1,110 @@
+---
+title: 'GitHub Copilot skills: what they are and how to add one'
+description: 'GitHub Copilot skills are folders with a SKILL.md file. See where to put them, which tools read them, the CLI commands to manage them and the safety checks.'
+status: published
+queueReason: ''
+publishDate: 2026-12-04
+lastVerified: 2026-12-04
+category: AI Coding
+author: saad-r
+heroImage: /images/site1/github-copilot-skills-how-to-add-skill-md-cover.jpg
+heroAlt: 'AI-generated illustration of stacked glowing folders and cards, with the title GitHub Copilot skills'
+imageCredit: 'Cover image generated with AI (FLUX.1 schnell via Cloudflare Workers AI); title and layout added by Stackbrook'
+affiliateLinks: false
+testedFirstHand: false
+quickAnswer: GitHub Copilot skills are folders that hold a SKILL.md file with instructions, and optionally scripts, that Copilot loads when relevant to your task. To add one to a project, create .github/skills/your-skill-name/SKILL.md with a name and a description. Read any downloaded skill and its scripts before you use it.
+sources:
+  - title: 'Adding agent skills for GitHub Copilot (GitHub Docs)'
+    url: https://docs.github.com/en/copilot/how-tos/copilot-on-github/customize-copilot/customize-cloud-agent/add-skills
+    accessed: 2026-12-04
+  - title: 'Adding agent skills for GitHub Copilot CLI (GitHub Docs)'
+    url: https://docs.github.com/en/copilot/how-tos/copilot-cli/customize-copilot/add-skills
+    accessed: 2026-12-04
+  - title: 'Copilot customization cheat sheet (GitHub Docs)'
+    url: https://docs.github.com/en/copilot/reference/customization-cheat-sheet
+    accessed: 2026-12-04
+  - title: 'Use Agent Skills in VS Code (Visual Studio Code Docs)'
+    url: https://code.visualstudio.com/docs/agent-customization/agent-skills.md
+    accessed: 2026-12-04
+factCheck:
+  status: passed
+  reviewStatus: approved
+  notes: 'Drafted by Claude. One independent AI review round against the cited pages (REVISE with 7 findings - 0 high, 2 medium, 5 low - all applied; no second round). Pages were read through fetch-tool summaries, so wording and originality checks are not exhaustive. Required paid plans are not stated on the pages read. Nothing was tested.'
+---
+
+GitHub Copilot skills (the documentation calls them agent skills) are folders of instructions that Copilot can pull in when a task calls for them. Each folder holds a file named `SKILL.md`, and may also hold scripts, examples or other notes. If you keep explaining the same routine to Copilot, such as how your team debugs a failed build, a skill is a place to write it down once. Details below come from GitHub and Visual Studio Code documentation as of 4 December 2026.
+
+*Disclosure: this post was drafted by Claude, an AI assistant made by Anthropic, and checked by a separate AI reviewer against the cited pages for figures, dates and wording. This is not a full human review. GitHub is owned by Microsoft, and its Copilot products compete with Anthropic's coding tools. Stackbrook did not test the feature and has no affiliate relationship with GitHub or Microsoft at the time of writing. The header image is an AI-generated illustration.*
+
+## Where GitHub Copilot skills work
+
+GitHub's how-to page lists the Copilot cloud agent, Copilot code review, Copilot CLI, the GitHub Copilot app and agent mode in VS Code. Its customization cheat sheet breaks support down by surface, shown below. The lists do not match: the cheat sheet also includes Visual Studio and, in preview, JetBrains. Neither page we read states which paid plan you need, so check your plan before relying on a skill at work.
+
+![Table of Copilot agent skill support by surface: VS Code, Visual Studio, GitHub.com and Copilot CLI yes, JetBrains preview, Eclipse and Xcode no](/images/site1/github-copilot-skills-how-to-add-skill-md-chart.svg)
+*Chart created by Stackbrook from the cited pages.*
+
+## Where the files go
+
+Skills can belong to one repository or to you personally.
+
+| Type | Folders the documentation lists |
+| --- | --- |
+| Project skill (in the repository) | `.github/skills`, `.claude/skills` or `.agents/skills` |
+| Personal skill (on your computer) | `~/.copilot/skills` or `~/.agents/skills` |
+
+Each skill gets its own subfolder, for example `.github/skills/webapp-testing`. Use lowercase names with hyphens. The instruction file must be called exactly `SKILL.md`.
+
+## How to add a skill to a project
+
+1. Create a folder such as `.github/skills/release-notes`.
+2. Inside it, create `SKILL.md`.
+3. At the top, add YAML frontmatter with a `name` and a `description`. Both are required.
+4. Below that, write the instructions in ordinary Markdown.
+
+Here is a short example we wrote to show the shape:
+
+```markdown
+---
+name: release-notes
+description: Draft release notes from merged changes. Use when preparing a release.
+---
+
+1. List the changes since the last tag.
+2. Group them into features, fixes and breaking changes.
+3. Write one plain sentence for each, and flag anything unclear.
+```
+
+The description matters. GitHub says it should explain what the skill does and when to use it, because Copilot uses your prompt and that description to decide whether to load the skill. A vague line such as "helps with releases" gives it little to match on. GitHub also documents two optional fields: `license` and `allowed-tools`.
+
+VS Code also offers a menu route. Run Chat: Open Customizations from the Command Palette, choose Skills, then New Skill next to Workspace or User. Keep the folder name the same as the name in the file. To check it works, start a fresh chat, look for the skill in the slash menu and try it on a small task.
+
+VS Code adds two switches you can put in the frontmatter. `user-invocable: false` hides the skill from the slash menu while still letting it load automatically. `disable-model-invocation: true` does the reverse: you can call it by hand, but it will not load on its own.
+
+## Managing skills in Copilot CLI
+
+In an interactive Copilot CLI session, you can call a skill by typing a slash and its name. These commands are documented:
+
+- `/skills list` to see what is available, and `/skills info` for details
+- `/skills reload` after adding files during a session
+- `/skills add` to add another folder to load skills from, and `/skills remove` to remove one you added directly (plugin skills are removed by managing the plugin)
+
+From the terminal there are also `copilot skill list`, `copilot skill add`, `copilot skill disable` and `copilot skill enable`.
+
+## Finding skills other people wrote
+
+GitHub CLI has a `gh skill` command for searching, previewing, installing, updating and publishing skills. It is in public preview, may change, and needs GitHub CLI 2.90.0 or later. For example, `gh skill preview OWNER/REPOSITORY SKILL` shows a skill before you install it. When installing, `gh skill install` with `--pin VERSION` locks a skill to a chosen version. VS Code also has a preview Customization Marketplace, though the page notes that some session types and organization policies limit it.
+
+## Safety checks before you install one
+
+A skill is not just advice. It can bring scripts with it, and GitHub warns that skills are not verified by GitHub and may contain prompt injections, hidden instructions or malicious scripts. Before using one:
+
+- Use `gh skill preview` where you can to see `SKILL.md` and the file list, then open every script and read it.
+- Take care with `allowed-tools`. Listing `shell` or `bash` there removes the permission prompt, and GitHub warns this can let a hostile skill or injected text run commands on your machine. If in doubt, leave them out.
+- Prefer sources you know, and pin a version so it does not change under you.
+- VS Code's skills from MCP servers (a connector standard for AI tools) need the Copilot harness (not Local sessions) and the `chat.agentHost.mcpSkills.enabled` setting, which is off by default, and they ask for approval before loading. Approve only servers you trust.
+
+Related reading: our explainer on [how the Codex sandbox limits coding agents](/posts/openai-codex-sandbox-explained-how-it-limits-commands) shows why command permissions matter. If Copilot reviews your pull requests, see the [30 December code review billing change](/posts/copilot-code-review-billing-organization-december-30-how-to), and for editor news, [VS Code 1.147](/posts/vs-code-1-147-send-later-browser-use-explained).
+
+## A sensible first skill
+
+Start with something low-risk and repetitive, with no scripts: a checklist for release notes, a house style for commit messages or the steps for reproducing a bug report. Keep it in the repository so teammates can review changes to it like any other file. If it never loads, tighten the description first. GitHub also notes that for code review, a review-focused folder name such as `code-review` helps Copilot code review pick the skill up.
