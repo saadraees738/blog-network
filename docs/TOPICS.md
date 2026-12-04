@@ -156,3 +156,4 @@ P110. published | AI Models | Amazon Ergo open-weights model price, licence and 
 - how to use chatgpt effectively (how-to), chatgpt desktop app
 - ai slop (explainer), higgsfield ai, antigravity, opencode (what they are, price)
 P111. published | AI Agents | Claude Duet research preview, who gets it, cost and approvals (2026-12-04; six Anthropic pages; Google Trends rising query)
+P112. published | AI Models | Gemini 4 Carbon who can use it and API price (2026-12-04; two Google blog posts, two Gemini Help pages, model card, DeepMind model page, Google One plans; API pricing page refused fetch)
