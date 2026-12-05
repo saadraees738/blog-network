@@ -165,3 +165,5 @@ P117. published | AI Agents | OpenClaw explained, cost, install and safety (2026
 P111. published | AI Coding | OpenCode explained, cost, install and permission defaults (2026-12-05; opencode.ai home, docs intro, providers, Go page and docs, permissions)
 P118. published | AI Video | Higgsfield AI explained, free plan, US prices, rights and refunds (2026-12-05; Higgsfield pricing file, help, blog and terms pages; Google Trends rising query)
 P119. published | AI Training | Google AI Professional Certificate cost, courses and small business offer (2026-12-05; Grow with Google, Coursera, two launch blogs; Google Trends rising query)
+
+P120. published | AI Images | ChatGPT Christmas photo how-to (2026-12-05; four OpenAI Help Center pages, Terms of Use, usage policies; Google Trends rising query)
