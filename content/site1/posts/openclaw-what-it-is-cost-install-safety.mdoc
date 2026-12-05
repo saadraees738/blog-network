@@ -1,0 +1,143 @@
+---
+title: 'What is OpenClaw? Cost, install and safety basics'
+description: 'OpenClaw is a free, MIT-licensed AI agent gateway you run yourself. See what you still pay for, how to install it, and which safety settings to check.'
+status: published
+queueReason: ''
+publishDate: 2026-12-05
+lastVerified: 2026-12-05
+category: AI Agents
+author: saad-r
+heroImage: /images/site1/openclaw-what-it-is-cost-install-safety-cover.jpg
+heroAlt: 'AI-generated illustration of a small home computer linked by light to floating message bubbles, with the title What is OpenClaw'
+imageCredit: 'Cover image generated with AI (FLUX.1 schnell via Cloudflare Workers AI); title and layout added by Stackbrook'
+affiliateLinks: false
+testedFirstHand: false
+quickAnswer: OpenClaw is open-source software under the MIT licence that runs on your own computer or server and connects chat apps such as WhatsApp, Telegram, Slack and Discord to AI agents. The software has no paid tier, but you may pay your AI model provider for usage. By default it can run commands on your machine without asking, so check the safety settings before you connect anything important.
+sources:
+  - title: 'OpenClaw documentation home'
+    url: https://docs.openclaw.ai/
+    accessed: 2026-12-05
+  - title: 'Getting started (OpenClaw docs)'
+    url: https://docs.openclaw.ai/start/getting-started
+    accessed: 2026-12-05
+  - title: 'Install (OpenClaw docs)'
+    url: https://docs.openclaw.ai/install
+    accessed: 2026-12-05
+  - title: 'Install OpenClaw (openclaw.ai)'
+    url: https://openclaw.ai/install
+    accessed: 2026-12-05
+  - title: 'openclaw/openclaw repository (GitHub)'
+    url: https://github.com/openclaw/openclaw
+    accessed: 2026-12-05
+  - title: 'Security trust model (OpenClaw docs)'
+    url: https://docs.openclaw.ai/gateway/security/trust-model
+    accessed: 2026-12-05
+  - title: 'Sandboxing (OpenClaw docs)'
+    url: https://docs.openclaw.ai/gateway/sandboxing
+    accessed: 2026-12-05
+  - title: 'Security and access control FAQ (OpenClaw docs)'
+    url: https://docs.openclaw.ai/help/faq/security-and-access-control
+    accessed: 2026-12-05
+  - title: 'Austrian creator of viral OpenClaw joins OpenAI (Euronews)'
+    url: https://www.euronews.com/2026/02/16/austrian-creator-of-viral-openclaw-joins-openai-to-build-next-generation-of-ai-agents
+    accessed: 2026-12-05
+factCheck:
+  status: passed
+  reviewStatus: approved
+  notes: 'Drafted by Claude. One independent AI review round (REVISE with 9 findings - 1 high, 4 medium, 4 low - all applied, some reworded; no second round). Documentation pages were read through fetch-tool summaries, which the reviewer cross-checked against the project''s repository text, so wording-overlap checks are limited. Not verified - nothing was installed or run, two further security documentation pages could not be fetched, and version and setup-time figures differ between pages.'
+---
+
+OpenClaw is free, open-source software that runs on a machine you control and connects your chat apps to an AI agent that can use tools, including running commands. You message it much as you would message a person, and it can act on that machine. This guide explains what it is, what you still pay for, how to install it and what to lock down first. It reflects the project's pages as read on 5 December 2026.
+
+*Disclosure: this post was drafted by Claude, an AI assistant made by Anthropic, and checked by a separate AI reviewer against the cited pages for figures, dates and wording. This is not a full human review. OpenAI, a competitor of Anthropic, is connected to this project, as described below. Stackbrook did not install or test OpenClaw and has no affiliate relationship with anyone mentioned at the time of writing. The header image is AI-generated. This is general information, not security advice.*
+
+## What is OpenClaw?
+
+The core piece is called the Gateway. It sits on your computer or server, receives messages from channels such as Discord, Telegram, WhatsApp, Slack and iMessage, and passes them to AI agents. The GitHub page says it covers more than 20 channels. There is also a browser dashboard, which on a regular install is by default at `http://127.0.0.1:18789/`, reachable from the same machine. Container setups may be configured differently, so check yours.
+
+If the word "agent" is new to you, our [plain-English guide to AI agents](/posts/what-are-ai-agents-plain-english) explains how an agent differs from a chatbot.
+
+![Flow diagram: chat apps send messages to the OpenClaw Gateway on your machine, which uses an AI model from your provider and runs tools on the host unless sandboxing is set up](/images/site1/openclaw-what-it-is-cost-install-safety-chart.svg)
+*Chart created by Stackbrook from the cited pages.*
+
+## Who is behind it
+
+The developer Peter Steinberger created OpenClaw. Euronews reported on 16 February 2026 that he was joining OpenAI and that OpenClaw would move to a foundation so it stayed open source, with OpenAI supporting it. The GitHub page now describes the OpenClaw Foundation as an independent 501(c)(3) non-profit that employs the core team and signs releases. Its listed donors include OpenAI and Amazon, among others. So OpenClaw is not an OpenAI product, though OpenAI is a backer.
+
+## What does OpenClaw cost?
+
+The software is released under the MIT licence, and the project pages we read show no paid tier or hosted plan. The bills come from elsewhere:
+
+| Item | What to expect |
+| --- | --- |
+| OpenClaw software | Free, MIT licence |
+| AI model usage | Hosted providers may charge under their terms; local models are also supported |
+| The machine it runs on | Your own computer, or a server you rent |
+
+The documentation home page says you need an API key from a model provider. The getting-started guide adds that setup can instead reuse an existing Claude Code or Codex CLI login. The GitHub page says local model providers also work. Whichever you use, check that provider's limits and terms. We have not estimated a monthly figure, because it depends on the model and how much you use it, and the pages we read give none.
+
+## How to install OpenClaw
+
+The openclaw.ai install page recommends the desktop apps. As listed on 5 December:
+
+- **macOS:** version 26.2 or later, Apple Silicon or Intel.
+- **Windows:** Windows 10 20H2 or later, or Windows 11, x64 or ARM64.
+- **Linux:** x64, as an AppImage or .deb package.
+
+For a terminal install, the same page gives these commands. On macOS or Linux:
+
+```bash
+curl -fsSL https://openclaw.ai/install.sh | bash
+```
+
+On Windows:
+
+```powershell
+powershell -c "irm https://openclaw.ai/install.ps1 | iex"
+```
+
+Both commands download a script and run it straight away. If that makes you uneasy, download the script and read it first.
+
+The command-line version needs Node.js 24.16 or later in the 24 series, or 26.1 or later. The documentation recommends 24.22.1 or 26.12.1 and above for security fixes. The installer can add Node for you. On a first macOS run it may ask for an administrator password to install Homebrew.
+
+After installing:
+
+1. The installer may start onboarding itself. If not, run `openclaw onboard`. Choose Quick start.
+2. Decide whether it should keep running in the background. "Yes" installs a service. "No" runs it only until you press Ctrl+C.
+3. Check it with `openclaw gateway status` and `openclaw doctor`.
+4. Open the dashboard with `openclaw dashboard`.
+
+Setup time estimates differ: openclaw.ai says about two minutes, the documentation about five. Version numbers differ too. The documentation showed v2026.12.2 as latest, while the install page listed v2026.12.3 for the Mac and Linux apps.
+
+## Is OpenClaw safe?
+
+It depends heavily on how you set it up. The project is open about this. Its trust model assumes one operator, or a team that trusts each other, per Gateway. It says a shared Gateway for people who do not trust one another is not supported.
+
+Three defaults matter most:
+
+- **Commands run without asking.** In the default single-operator setup, commands run on the host with no approval prompt. The documentation says this is intentional.
+- **Sandboxing is off.** A sandbox keeps tool actions inside a restricted space, such as a Docker container. You have to switch it on, and the documentation says it is not a perfect boundary. The Gateway itself stays on the host.
+- **Most chat channels pair unknown senders first.** On those, a stranger gets a pairing code and the message is not processed until you approve it. Defaults vary by channel, and some workspace channels let members in, so check the page for each channel you add.
+
+Pairing does not solve prompt injection, which means hidden instructions in a web page, email or document that steer the AI. The project's FAQ warns this can happen even if you are the only person who messages the bot.
+
+## A cautious first setup
+
+These steps draw on the project's own advice, plus our suggestion to start on a spare machine:
+
+1. Try it on a spare computer or a separate server with no sensitive files.
+2. Turn on sandboxing before giving it real work, and check the mode. A `non-main` setting is meant to leave your main session outside the sandbox, while `all` covers every session.
+3. Keep the Gateway private: reachable only from the same machine, or over authenticated private access. Do not leave it openly exposed to the internet.
+4. Deny or tightly limit the command, browser, gateway and scheduling tools until you need them.
+5. Keep direct messages on pairing or an allowlist.
+6. Give it its own email or phone number where practical, and approve drafts before anything is sent.
+7. Installing someone else's skill or plugin means trusting their code, so read it before you enable it.
+8. Run `openclaw security audit --deep` after changing settings.
+
+Teams wanting a separate sandbox layer can read our explainer on [Nvidia OpenShell](/posts/nvidia-openshell-agent-sandbox-explained-requirements-limits), which OpenClaw lists as one of its sandbox backends.
+
+## Who it suits
+
+OpenClaw suits people comfortable with a terminal who want an agent on hardware they control and are willing to manage its permissions. If you would rather not install or maintain anything on your own machine, a hosted assistant may be easier; our explainer on [OpenAI dots](/posts/openai-dots-always-on-agent-explained) covers one, including who can get it. A small business should not connect it to customer data or shared inboxes before someone has worked through the security pages.
+
+Running it yourself also does not mean nothing leaves your machine. Messages and files the agent works on may be sent to your model provider. The GitHub page also says a daily update check is on by default. Feature statistics are opt-in, but some identifier-free install and update information can be sent without that opt-in. Its telemetry notes explain the `update.checkOnStart: false` setting for turning the check off.
