@@ -160,3 +160,4 @@ P112. published | AI Models | Gemini 4 Carbon who can use it and API price (2026
 P113. published | AI Productivity | Copilot Cowork who gets it, cost and setup (2026-12-04; Microsoft launch post, product and pricing pages, four Learn pages, Copilot Credits Guide; Google Trends rising query)
 P114. published | AI Assistants | How to use ChatGPT effectively (2026-12-04; OpenAI prompting, release notes, Temporary Chat, truthfulness and Academy pages; Google Trends rising query)
 P115. published | Online Safety | Google Authenticator on a new phone, sync or QR transfer how-to (2026-12-04; Google Account Help pages + Google security blog 2023; Google Trends rising query)
+P116. published | AI Assistants | Claude skills, what they are and how to add one (2026-12-05; three Claude Help Center skills pages, Plugins page article, two claude.com skills docs; Google Trends rising query)

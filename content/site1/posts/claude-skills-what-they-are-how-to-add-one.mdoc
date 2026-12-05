@@ -1,0 +1,124 @@
+---
+title: 'Claude skills: what they are and how to add one'
+description: 'Claude skills are folders of instructions Claude loads when a task calls for them. See who gets them, how to turn them on, upload your own and stay safe.'
+status: published
+queueReason: ''
+publishDate: 2026-12-05
+lastVerified: 2026-12-05
+category: AI Assistants
+author: saad-r
+heroImage: /images/site1/claude-skills-what-they-are-how-to-add-one-cover.jpg
+heroAlt: 'AI-generated illustration of floating blank cards and folders linked by light, with the title Claude skills explained'
+imageCredit: 'Cover image generated with AI (FLUX.1 schnell via Cloudflare Workers AI); title and layout added by Stackbrook'
+affiliateLinks: false
+testedFirstHand: false
+quickAnswer: Claude skills are folders of instructions, and optionally scripts and files, that Claude loads when a task matches. Anthropic's Help Center lists them for Free, Pro, Max, Ultra, Team and Enterprise, with code execution switched on, although its documentation names only Pro, Max, Team and Enterprise. You can use built-in skills or upload your own as a ZIP file containing a SKILL.md file.
+sources:
+  - title: 'What are skills? (Claude Help Center)'
+    url: https://support.claude.com/en/articles/12512176-what-are-skills
+    accessed: 2026-12-05
+  - title: 'Use skills in Claude (Claude Help Center)'
+    url: https://support.claude.com/en/articles/12512180-use-skills-in-claude
+    accessed: 2026-12-05
+  - title: 'How to create custom skills (Claude Help Center)'
+    url: https://support.claude.com/en/articles/12512198-how-to-create-custom-skills
+    accessed: 2026-12-05
+  - title: 'Manage plugins, skills, and connectors from one Plugins page (Claude Help Center)'
+    url: https://support.claude.com/en/articles/17740565-manage-plugins-skills-and-connectors-from-one-plugins-page
+    accessed: 2026-12-05
+  - title: 'Skills overview (Claude documentation)'
+    url: https://claude.com/docs/skills/overview
+    accessed: 2026-12-05
+  - title: 'Create custom skills (Claude documentation)'
+    url: https://claude.com/docs/skills/how-to
+    accessed: 2026-12-05
+factCheck:
+  status: passed
+  reviewStatus: approved
+  notes: 'Drafted by Claude. One independent AI review round against the six cited Anthropic pages (REVISE with 6 findings - 0 high, 2 medium, 1 low to medium, 3 low - all applied; no second round). Help Center pages were read through fetch-tool summaries, so wording-overlap checks on them are limited. Not verified - the screens and upload steps were not tested, and the pages disagree on Free and Ultra availability, menu paths and name and description limits.'
+---
+
+Anthropic describes Claude skills as folders of instructions, scripts and resources that Claude loads when a task calls for them. If you keep pasting the same house style, report layout or checklist into chats, a skill is a place to write it down once. This guide covers who can use skills, how to turn them on, how to upload your own and what to check first. It reflects Anthropic's pages as read on 5 December 2026.
+
+*Disclosure: this post was drafted by Claude, an AI assistant made by Anthropic, and checked by a separate AI reviewer against the cited pages for figures, dates and wording. This is not a full human review. The feature covered here is Anthropic's own, so the drafter has an obvious interest in it. Stackbrook did not test the feature and has no affiliate relationship with Anthropic at the time of writing. The header image is AI-generated. This is general information, not security advice.*
+
+## What Claude skills do
+
+The idea is that Claude does not read everything all the time. According to the documentation, it first sees only each skill's name and short description. When your request matches, it reads the skill's main file, `SKILL.md`, and opens any extra files only if it needs them.
+
+![Flow diagram of how Claude uses a skill: it sees the name and description, loads SKILL.md when a request matches, then opens extra files only when needed](/images/site1/claude-skills-what-they-are-how-to-add-one-chart.svg)
+*Chart created by Stackbrook from the cited pages.*
+
+Anthropic describes several kinds. Its own skills cover Excel, Word, PowerPoint and PDF work and are used automatically. Custom skills are ones you or a colleague write. Team and Enterprise owners can provide skills to the whole organization, and partners such as Notion, Figma and Atlassian offer skills meant to pair with their connectors.
+
+Skills differ from some neighbouring features:
+
+| Feature | When it applies |
+| --- | --- |
+| Skill | Loaded when a task matches its description |
+| Project | Background that is always loaded in that project's chats |
+| Custom instructions | All your conversations |
+| Connector (MCP) | Lets Claude reach outside services and data |
+
+## Who can use them
+
+The Help Center lists skills for Free, Pro, Max, Ultra, Team and Enterprise plans. Anthropic's documentation overview names only Pro, Max, Team and Enterprise, so the two pages disagree. If you are on Free or Ultra, check what your own account shows.
+
+Skills require code execution (the setting for creating and editing files). Skills are also available in Claude Code, and in beta for API users through the code execution tool.
+
+## How to turn skills on
+
+1. **Individual plans:** open Settings, then Capabilities, and switch on code execution and file creation.
+2. **Team or Enterprise:** an owner checks that code execution and file creation (some pages say cloud code execution) and Skills are enabled. Anthropic's pages give different paths (Plugins & skills or Library, then Policy, while the documentation says Capabilities), so check under Organization settings. For Team plans the Help Center says the feature is on by default.
+3. Open the skills list (Customize, then Skills, or the Plugins page if you have it) and toggle on the ones you want.
+
+Menu names are changing. Anthropic's skills pages still say Customize, then Skills, but a newer article says Customize is becoming a single Plugins page: Free, Pro, Max and Ultra have it, Team rollout began gradually on 30 November, and Enterprise follows in the coming weeks. Our [guide to the new Plugins page](/posts/claude-plugins-page-team-skills-setting-november-30) explains what owners should check.
+
+To use a skill, describe your task, or type `/` in the chat and pick one.
+
+## How to add your own skill
+
+At minimum, a custom skill is a folder containing a `SKILL.md` file. The file starts with a short YAML header giving a `name` and a `description`, followed by plain instructions. Here is an example we wrote to show the shape:
+
+```markdown
+---
+name: weekly-report
+description: Format a weekly team report. Use when asked to write or tidy a status update.
+---
+
+1. Start with three headline points.
+2. List blockers, each with an owner.
+3. Keep it under one page.
+```
+
+Anthropic's two guides set different limits. Both cap the name at 64 characters. The documentation requires lowercase letters, numbers and hyphens, matching the folder name, and allows a description of up to 1,024 characters. The Help Center article shows a name with spaces and caps the description at 200 characters. A lowercase hyphenated name and a description under 200 characters fits within both.
+
+Then upload it:
+
+1. Zip the folder itself, so the ZIP opens to `weekly-report/SKILL.md`. A loose `SKILL.md` at the top of the ZIP is not recognized.
+2. In the skills area, click the plus button, then Create skill, then Upload a skill. (These are the Help Center's labels, which may differ on the new Plugins page.)
+3. Upload the ZIP and toggle the skill on.
+4. Try a few prompts. If Claude does not pick it up, make the description say more clearly when to use it.
+
+On Pro, Max, Ultra and Team, there is also a Record a skill option, limited to Cowork in Claude for Mac: you show a task on screen and Claude proposes a skill from it. It needs screen recording and accessibility permissions, so do not type passwords or show private information while recording. The microphone can be on, so mind what you say. Screenshots from the session stay in the Cowork task until you delete it. You review the proposed skill before saving it.
+
+## Sharing with a team
+
+On Team and Enterprise, you can share a skill with named people from its menu, if your owners allow it. Shared skills are view-only for recipients. A Publish to org button offers it more widely, and may involve review. Group sharing is an Enterprise option. If you move a personal account to Team or Enterprise, custom skills do not come with you, so download them first.
+
+## Safety checks before you switch one on
+
+A skill can carry code, and its instructions run as part of your conversation. Anthropic warns of prompt injection (hidden instructions that steer the AI) and data leaks, and says skills you upload or receive from others are not reviewed by Anthropic. Before enabling one:
+
+- Read `SKILL.md` and every bundled file and script.
+- Check what packages it installs and whether it asks to contact outside servers.
+- Only use sources you trust.
+- Never put passwords or API keys inside a skill.
+
+Enterprise owners can also turn on scanning for uploaded skills and plugins. That does not remove the need to read what you install.
+
+## A sensible first skill
+
+Pick something repetitive and low-risk with no scripts: a report layout, a tone guide or a meeting-notes format. Anthropic advises keeping each skill focused. A skill is a poor fit for one-off requests or live data; the documentation points to connectors for the latter.
+
+Related reading: if you also write code, see how [GitHub Copilot skills](/posts/github-copilot-skills-how-to-add-skill-md) use a similar folder, and for another Claude feature, [what Claude Docs is and how to export from it](/posts/claude-docs-what-it-is-who-gets-it-export).
