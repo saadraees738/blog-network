@@ -1,0 +1,159 @@
+---
+title: 'What is OpenCode? Cost, install and safety'
+description: 'OpenCode is an open-source AI coding agent. Free models need no account; Go plans start at $10 a month. How to install it and what to lock down first.'
+status: published
+queueReason: ''
+publishDate: 2026-12-05
+lastVerified: 2026-12-05
+category: AI Coding
+author: saad-r
+heroImage: /images/site1/opencode-what-it-is-cost-install-safety-cover.jpg
+heroAlt: 'AI-generated illustration of a glowing terminal window linked to floating blank code blocks, with the title What is OpenCode'
+imageCredit: 'Cover image generated with AI (FLUX.1 schnell via Cloudflare Workers AI); title and layout added by Stackbrook'
+affiliateLinks: false
+testedFirstHand: false
+quickAnswer: OpenCode is an open-source AI coding agent, MIT licensed, that runs in the terminal, as a desktop app or on the web. Some models are free without an account, and optional OpenCode Go plans start at $10 a month. By default it can edit files and run commands without asking, so set permission rules before using it on anything important.
+sources:
+  - title: 'OpenCode home page'
+    url: https://opencode.ai/
+    accessed: 2026-12-05
+  - title: 'Intro (OpenCode docs)'
+    url: https://opencode.ai/docs
+    accessed: 2026-12-05
+  - title: 'Providers (OpenCode docs)'
+    url: https://opencode.ai/docs/providers/
+    accessed: 2026-12-05
+  - title: 'OpenCode Go page'
+    url: https://opencode.ai/go
+    accessed: 2026-12-05
+  - title: 'Go (OpenCode docs)'
+    url: https://opencode.ai/docs/go
+    accessed: 2026-12-05
+  - title: 'Permissions (OpenCode docs)'
+    url: https://opencode.ai/docs/permissions/
+    accessed: 2026-12-05
+factCheck:
+  status: passed
+  reviewStatus: approved
+  notes: 'Drafted by Claude. One independent AI review round (REVISE with 11 findings - 2 high, 4 medium, 5 low - all applied, some reworded; no second round). Pages were read through fetch-tool summaries, so wording-overlap checks are limited. Not verified - nothing was installed or run, legal and privacy policy pages were not read, and data terms for the account-free models are not covered.'
+---
+
+OpenCode is an open-source AI coding agent. You give it a task in plain language, and it uses an AI model to work on your code, which can include editing files and running commands. The project's home page says it is MIT licensed, and the software works with models from many providers. This explainer covers what it is, what you may pay, how to install it and which safety setting matters most, based on the project's pages as read on 5 December 2026.
+
+*Disclosure: this post was drafted by Claude, an AI assistant made by Anthropic, and checked by a separate AI reviewer against the cited pages for figures, dates and wording. This is not a full human review. OpenCode can connect to Anthropic models and to those of competitors such as OpenAI and Google, and Anthropic sells its own coding agent, Claude Code. Stackbrook did not install or test OpenCode and has no affiliate relationship with anyone mentioned at the time of writing. The header image is AI-generated. This is general information, not security advice.*
+
+## What is OpenCode?
+
+The documentation describes three main ways to use it: a terminal interface, a desktop app and a web interface. The desktop app is listed for macOS, Windows and Linux. The home page also points to iPhone and Android apps, and the docs mention a Docker image.
+
+It is built by a company called Anomaly. Unlike a tool tied to one AI company, OpenCode lets you choose where the model comes from. The home page says you can connect models from more than 200 providers.
+
+If "agent" is a new term, our [plain-English guide to AI agents](/posts/what-are-ai-agents-plain-english) explains how an agent differs from a chatbot.
+
+## Which models can you use?
+
+The providers page lists several routes:
+
+- **Free models**, which the home page says need no account.
+- **A ChatGPT Plus or Pro subscription**, by signing in with ChatGPT.
+- **A Claude plan or other Claude Code login**, through the Claude Agent connection, which requires Claude Code to be installed and signed in.
+- **GitHub Copilot**, if your account has Copilot Chat access.
+- **API keys or cloud accounts**, including OpenAI, OpenRouter, Amazon Bedrock, Google Vertex and Azure.
+- **Local models** through Ollama, LM Studio or vLLM.
+
+Inside the program, `/connect` sets up a provider and `/models` picks a model. Each provider's own terms, limits and bills still apply.
+
+## OpenCode pricing
+
+The software itself is free to use. What costs money is usually the model behind it. OpenCode sells an optional subscription called Go, which its documentation says you do not need in order to use OpenCode.
+
+| Option | Price as of 5 December 2026 |
+| --- | --- |
+| OpenCode software | Free, MIT licence |
+| Go | $10 a month |
+| Go Plus | $40 a month |
+| Go Teams | $20 per member a month, 2-member minimum |
+
+![Column chart of OpenCode Go monthly prices: Go 10 dollars, Go Teams 20 dollars per member with a two-member minimum, Go Plus 40 dollars](/images/site1/opencode-what-it-is-cost-install-safety-chart.svg)
+*Chart created by Stackbrook from the cited pages.*
+
+A Go subscription is not unlimited. The docs set a five-hour limit equal to 20% of the monthly allowance and a weekly limit equal to 50%. The five-hour window starts when you first use it, and the weekly limit resets on Monday at 00:00 UTC. Allowances differ by model. For example, the Go page listed Claude Haiku 5.5 with a $15 monthly limit on Go and $60 on Go Plus, and GLM-5.3 with $200 and $400. After a limit, optional "Extra Usage" can charge a prepaid Console balance as you go.
+
+The Go page also states a refund window: within 14 days of the charge, if you have used almost none of that period's allowance.
+
+Free models are not a guarantee of unlimited use either. The Go page says free models have a daily request limit. Free line-ups can change, so check what is on offer when you start.
+
+For what GitHub Copilot, Cursor and Claude Code charge, see our [comparison of AI coding assistant pricing](/posts/ai-coding-assistants-pricing-compared).
+
+## How to install OpenCode
+
+On Windows, skip the commands below: the docs say Windows package managers are not supported, and list a standalone download and a desktop installer instead.
+
+The documentation gives this install script for the command-line version:
+
+```bash
+curl -fsSL https://opencode.ai/v2/install | bash
+```
+
+The home page also lists package manager options:
+
+```bash
+npm install -g @opencode/cli
+brew install anomalyco/tap/opencode-v2
+```
+
+A script piped straight into your shell runs as soon as it downloads. If that worries you, save it and read it first. Then:
+
+1. Install using one of the options above, or the desktop app.
+2. Start OpenCode in a copy of a project, not your only copy.
+3. Run `/connect` to add a provider, or choose a free model.
+4. Run `/models` to select the model.
+5. Add permission rules (below) before giving it real work.
+
+## Is OpenCode safe?
+
+The most important point is the default. According to the permissions page, every agent starts with a rule that allows all actions on all resources. Reading `.env` files, which often hold secrets, prompts you first (the example file `.env.example` is allowed). That rule covers the file-reading action. Shell commands are checked separately and are allowed by default, so do not count on it to keep secrets from the agent. Shell commands and access to folders outside your project are allowed without asking unless you add rules. The docs warn that shell commands run with your computer user's access to files, processes and the network.
+
+The same page also says that if no rule matches, OpenCode asks. Because the starting rule matches everything, do not rely on that sentence to mean you will be prompted.
+
+The agents differ. The built-in plan agent is set to deny file edits apart from its own plans folder, but under the default rules it can still run shell commands without asking, and a shell command can change or delete files. Do not treat it as read-only.
+
+Permission rules have three parts: an action, a resource and an effect of `allow`, `ask` or `deny`. When several rules match, the last one wins. When prompted, you can approve once, approve always for that project pattern, or reject.
+
+Rules go in `opencode.jsonc`. This example is ours, based on the format on the permissions page. Older version 1 guides use different names.
+
+```jsonc
+{
+  "$schema": "https://opencode.ai/config.json",
+  "permissions": [
+    { "action": "shell", "resource": "*", "effect": "ask" },
+    { "action": "edit", "resource": "*", "effect": "ask" },
+    { "action": "external_directory", "resource": "*", "effect": "ask" }
+  ]
+}
+```
+
+Global rules are applied after an agent's built-in rules and the last match wins, so a broad `ask` rule for edits may replace the plan agent's edit denial with a prompt. To keep the denial, add an `edit` `deny` rule under `agents.plan.permissions`, with an allow for `~/.opencode/plan/*` after it if you want plan files.
+
+A cautious setup, which is our suggestion rather than the project's:
+
+- Set shell commands, edits and outside-folder access to `ask`.
+- Keep passwords, keys and customer files off the machine or container the agent runs in. Moving them out of the project folder is not enough on its own.
+- Use version control and commit first, so you can undo changes to tracked files. It will not undo changes outside the project or actions over the network.
+- Run it in a container or spare machine for unfamiliar code.
+
+Our look at [how the OpenAI Codex sandbox limits commands](/posts/openai-codex-sandbox-explained-how-it-limits-commands) shows one different approach to the same risk.
+
+## Where does your code go?
+
+Using a hosted model means sending prompts, which can include code, to that provider. For paid Go endpoints, the docs say that by default those that train on request data are blocked, and allowed regions are Europe and the United States, with an exception for some China-origin requests in workspaces without saved privacy settings.
+
+Retention is not the same for every model. The Go docs list many models at zero days, several at 30 days, including Claude Haiku 5.5 and GPT 6 Luna, and Gemini 4 Argon at 55 days. Some "Contributor" models are offered cheaply or free in exchange for permission to train on your prompts and completions. Do not use those for client work without agreement.
+
+Those statements are about Go. They do not cover free models, your own API key or your ChatGPT or Claude plan, so read the terms for whichever route you choose.
+
+## Who it suits
+
+OpenCode suits developers who are comfortable with a terminal and want to switch between models, including local ones. A small business with no one to manage permissions and provider terms may prefer a single vendor's tool.
+
+We did not check the project's legal terms, privacy policy or a security audit for this article, and we make no claim about how well it codes.

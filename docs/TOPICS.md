@@ -162,3 +162,4 @@ P114. published | AI Assistants | How to use ChatGPT effectively (2026-12-04; Op
 P115. published | Online Safety | Google Authenticator on a new phone, sync or QR transfer how-to (2026-12-04; Google Account Help pages + Google security blog 2023; Google Trends rising query)
 P116. published | AI Assistants | Claude skills, what they are and how to add one (2026-12-05; three Claude Help Center skills pages, Plugins page article, two claude.com skills docs; Google Trends rising query)
 P117. published | AI Agents | OpenClaw explained, cost, install and safety (2026-12-05; OpenClaw docs, install page, GitHub, security pages + Euronews; Google Trends rising query)
+P111. published | AI Coding | OpenCode explained, cost, install and permission defaults (2026-12-05; opencode.ai home, docs intro, providers, Go page and docs, permissions)
