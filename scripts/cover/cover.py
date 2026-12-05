@@ -11,6 +11,7 @@ ACC={'Search':(56,189,248),'CRM':(76,201,240),'Automation':(255,138,61),'AI Codi
      'AI Writing':(52,211,153),'AI Assistants':(251,146,120),'AI Productivity':(45,212,191),'AI Meetings':(129,140,248),
      'AI Explainers':(96,165,250),'AI Hardware':(251,191,36),'Robots':(248,113,113),'AI Safety':(74,222,128),'AI Presentations':(232,121,249),'Gaming':(45,212,191),'AI Models':(129,140,248),'AI Agents':(52,211,153),'AI Privacy':(94,234,212),'AI Developer Tools':(45,212,191),'AI Infrastructure':(56,189,248),'AI Shopping':(250,204,21),'AI Music':(244,114,182),'AI Phones':(96,165,250),'AI Social Media':(129,140,248),'AI Search':(96,165,250),'AI Business':(45,212,191),'Online Safety':(74,222,128),'Messaging Apps':(74,222,128),'AI 3D':(45,212,191),'AI Browsers':(251,146,60),'AI Voice':(192,132,252),'AI in Cars':(56,189,248),'AI Email':(45,212,191),'AI Customer Service':(251,191,36)}
 POSTS={
+'higgsfield-ai-what-it-is-free-plan-price-commercial-use':('AI Video','Higgsfield AI explained'),
 'opencode-what-it-is-cost-install-safety':('AI Coding','What is OpenCode?'),
 'gemini-notebook-what-it-is-free-limits-plans':('AI Productivity','Gemini Notebook explained'),
 'openclaw-what-it-is-cost-install-safety':('AI Agents','What is OpenClaw?'),
