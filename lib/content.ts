@@ -69,8 +69,16 @@ export function siteBaseUrl(domains: string[]) {
 
 // Other published posts, same category first, newest first.
 export async function getRelatedPosts(siteId: string, slug: string, category?: string | null, limit = 3) {
-  const all = (await getPublishedPosts(siteId)).filter((p: any) => p.slug !== slug);
-  const same = all.filter((p: any) => category && p.category === category);
-  const rest = all.filter((p: any) => !(category && p.category === category));
-  return [...same, ...rest].slice(0, limit);
+  // Ring neighbours (next, previous, next+1) so every post receives inbound links, not just the newest ones.
+  const all = await getPublishedPosts(siteId);
+  const ring = (list: any[]) => {
+    const i = list.findIndex((p: any) => p.slug === slug);
+    if (i < 0 || list.length < 2) return [];
+    const n = list.length;
+    return [list[(i + 1) % n], list[(i - 1 + n) % n], list[(i + 2) % n]].filter((p: any) => p.slug !== slug);
+  };
+  const same = category ? all.filter((p: any) => p.category === category) : [];
+  const out: any[] = [];
+  for (const p of [...ring(same), ...ring(all)]) if (!out.some((o) => o.slug === p.slug)) out.push(p);
+  return out.slice(0, limit);
 }
