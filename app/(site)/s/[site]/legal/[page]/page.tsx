@@ -14,13 +14,17 @@ export async function generateMetadata({ params }: { params: Promise<{ site: str
   const site = siteById(id);
   const doc = site ? (legalPages(site) as any)[page] : null;
   if (!site || !doc) return {};
-  const description = `${doc.title}: ${String(doc.body[0]).slice(0, 120).replace(/\s+\S*$/, '')}. ${site.name}.`;
+  const first = String(doc.body[0]);
+  const description = (first.length > 150 ? first.slice(0, 150).replace(/\s+\S*$/, '') + '…' : first);
+  const host = site.domains.find((d) => d !== 'localhost') ?? site.domains[0];
+  const url = `https://${host}/legal/${page}`;
+  const title = doc.title.includes(site.name) ? doc.title : `${doc.title} | ${site.name}`;
   return {
-    title: `${doc.title} | ${site.name}`,
+    title: { absolute: title },
     description,
-    alternates: { canonical: `/legal/${page}` },
-    openGraph: { type: 'website', siteName: site.name, title: doc.title, description, url: `/legal/${page}` },
-    twitter: { card: 'summary', title: doc.title, description },
+    alternates: { canonical: url },
+    openGraph: { type: 'website', siteName: site.name, title, description, url },
+    twitter: { card: 'summary', title, description },
   };
 }
 
