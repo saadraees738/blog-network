@@ -21,7 +21,7 @@ export const legalPages = (s: SiteConfig) => ({
   privacy: {
     title: 'Privacy policy',
     body: [
-      `This policy explains what ${s.name} collects and why. Effective date: PLACEHOLDER.`,
+      `This policy explains what ${s.name} collects and why. Last updated: 6 December 2026.`,
       `Analytics: we may use privacy-focused or Google Analytics to understand which pages are read. Where required (EU/UK), analytics and advertising cookies are only set after you consent.`,
       `Advertising: if we show ads (for example through Google AdSense), the ad provider may use cookies to show personalised or non-personalised ads. You can manage this in the consent banner and in Google's ad settings.`,
       `Email: if you subscribe to a newsletter we store your email address to send it. You can unsubscribe at any time from any email.`,

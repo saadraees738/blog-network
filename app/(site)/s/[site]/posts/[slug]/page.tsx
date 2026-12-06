@@ -2,6 +2,7 @@ import { notFound } from 'next/navigation';
 import type { Metadata } from 'next';
 import { siteById, sites } from '../../../../../../sites.config';
 import { getPost, getPublishedPosts, getRelatedPosts, imageUrl, siteBaseUrl, socialImageUrl } from '../../../../../../lib/content';
+import { seoTitle, seoDesc } from '../../../../../../lib/seo';
 import { Render } from '../../../../../../components/Render';
 
 export const dynamicParams = false;
@@ -26,15 +27,15 @@ export async function generateMetadata({ params }: P): Promise<Metadata> {
   const img = post.heroImage ? socialImageUrl(id, post.heroImage) : undefined;
   return {
     ...(base ? { metadataBase: new URL(base) } : {}),
-    title: post.title,
-    description: post.description,
+    title: { absolute: seoTitle(post.title) },
+    description: seoDesc(post.description),
     alternates: { canonical: `/posts/${slug}` },
     openGraph: {
       type: 'article',
       url: `/posts/${slug}`,
       siteName: site?.name,
       title: post.title,
-      description: post.description,
+      description: seoDesc(post.description),
       publishedTime: post.publishDate,
       modifiedTime: post.lastVerified ?? post.publishDate,
       authors: post.authorData ? [post.authorData.name] : undefined,
