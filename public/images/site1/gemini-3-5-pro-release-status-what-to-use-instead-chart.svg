@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" font-family="DejaVu Sans, Arial, sans-serif">
+<rect width="1200" height="630" fill="#0f172a"/>
+<text x="60" y="70" font-size="34" font-weight="700" fill="#f8fafc">Gemini 3.5 Pro: what Google has said, 2026</text>
+<text x="60" y="108" font-size="20" fill="#94a3b8">Timeline built from Google blog posts and Gemini Apps release notes</text>
+<line x1="90" y1="330" x2="1110" y2="330" stroke="#475569" stroke-width="4"/>
+<g font-size="20" fill="#e2e8f0" text-anchor="middle">
+<circle cx="150" cy="330" r="14" fill="#38bdf8"/>
+<text x="150" y="285" font-weight="700">19 May</text>
+<text x="150" y="375" font-size="18">3.5 Flash launches;</text>
+<text x="150" y="400" font-size="18">3.5 Pro promised</text>
+<text x="150" y="425" font-size="18">"next month"</text>
+<circle cx="480" cy="330" r="14" fill="#fbbf24"/>
+<text x="480" y="285" font-weight="700">21 Jul</text>
+<text x="480" y="375" font-size="18">3.6 Flash launches;</text>
+<text x="480" y="400" font-size="18">3.5 Pro "testing</text>
+<text x="480" y="425" font-size="18">with partners"</text>
+<circle cx="800" cy="330" r="14" fill="#a78bfa"/>
+<text x="800" y="285" font-weight="700">13 Oct</text>
+<text x="800" y="375" font-size="18">Gemini 4 Argon rolls</text>
+<text x="800" y="400" font-size="18">out to AI Pro</text>
+<text x="800" y="425" font-size="18">and Ultra</text>
+<circle cx="1040" cy="330" r="14" fill="#f87171"/>
+<text x="1040" y="285" font-weight="700">19 Nov</text>
+<text x="1040" y="375" font-size="18">Latest release-notes</text>
+<text x="1040" y="400" font-size="18">entry read: no</text>
+<text x="1040" y="425" font-size="18">3.5 Pro entry</text>
+</g>
+<text x="60" y="560" font-size="20" fill="#94a3b8">No Google page we read says 3.5 Pro was released. Checked 6 Dec 2026.</text>
+<text x="60" y="595" font-size="16" fill="#64748b">Chart created by Stackbrook</text>
+</svg>
