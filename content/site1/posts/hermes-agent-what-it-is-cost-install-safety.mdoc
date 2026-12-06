@@ -1,0 +1,128 @@
+---
+title: 'What is Hermes Agent? Cost, install and safety basics'
+description: 'Hermes Agent is a free, MIT-licensed AI agent from Nous Research. See what you still pay for, how to install it, and which approval and access settings to check first.'
+status: published
+queueReason: ''
+publishDate: 2026-12-06
+lastVerified: 2026-12-06
+category: AI Agents
+author: saad-r
+heroImage: /images/site1/hermes-agent-what-it-is-cost-install-safety-cover.jpg
+heroAlt: 'AI-generated illustration of a winged sandal, golden wings, floating blank cards and a small padlock on a dark blue background, with the title What is Hermes Agent'
+imageCredit: 'Cover image generated with AI (FLUX.1 schnell via Cloudflare Workers AI); title and layout added by Stackbrook'
+affiliateLinks: false
+testedFirstHand: false
+quickAnswer: Hermes Agent is a free, open-source AI agent from Nous Research under the MIT licence. The software costs nothing, but you pay your AI model provider for usage unless you run a local model. Nous also sells optional Nous Portal plans at $0, $20, $100 and $200 a month. Its docs say the default approval mode is smart and that the messaging gateway denies unknown users by default.
+sources:
+  - title: 'Hermes Agent documentation home (Nous Research)'
+    url: https://hermes-agent.nousresearch.com/docs/index
+    accessed: 2026-12-06
+  - title: 'Hermes Agent home page and pricing FAQ (Nous Research)'
+    url: https://hermes-agent.nousresearch.com/
+    accessed: 2026-12-06
+  - title: 'hermes-agent on PyPI'
+    url: https://pypi.org/project/hermes-agent
+    accessed: 2026-12-06
+  - title: 'Nous Research home page'
+    url: https://nousresearch.com/?p=5667
+    accessed: 2026-12-06
+  - title: 'Hermes Agent docs index for LLMs (llms.txt)'
+    url: https://hermes-agent.nousresearch.com/docs/llms.txt
+    accessed: 2026-12-06
+  - title: 'Security (Hermes Agent docs)'
+    url: https://hermes-agent.nousresearch.com/docs/user-guide/security
+    accessed: 2026-12-06
+  - title: 'FAQ and troubleshooting (Hermes Agent docs)'
+    url: https://hermes-agent.nousresearch.com/docs/reference/faq
+    accessed: 2026-12-06
+  - title: 'Messaging Gateway (Hermes Agent docs)'
+    url: https://hermes-agent.nousresearch.com/docs/user-guide/messaging
+    accessed: 2026-12-06
+factCheck:
+  status: passed
+  reviewStatus: approved
+  notes: 'Drafted by Claude. One independent AI review round (REVISE with 10 findings - 0 high, 5 medium, 5 low - all applied, some reworded; no second round). Pages were read through fetch-tool summaries and stored copies from 5 December, and the last part of the security page was not read. Not verified - nothing was installed or run, and the OpenShell plugin claim rests on Nous Research social posts.'
+---
+
+Hermes Agent is a free, open-source AI agent made by Nous Research. You run it yourself, give it an AI model to think with, and it can run commands, remember what it learned and write reusable "skills" for itself. This guide explains what it is, what you still pay for, how to install it and which safety settings to look at first. It reflects the project's pages as read on 6 December 2026.
+
+*Disclosure: this post was drafted by Claude, an AI assistant made by Anthropic, and checked by a separate AI reviewer against the cited pages for figures, dates and wording. This is not a full human review. Anthropic is one of the model providers Hermes lists as supported, as described below. Stackbrook did not install or test Hermes Agent and has no affiliate relationship with anyone mentioned at the time of writing. The header image is AI-generated. This is general information, not security advice.*
+
+## What is Hermes Agent?
+
+The documentation calls it a self-improving AI agent and an autonomous agent that gets more capable the longer it runs. Nous Research, the company behind it, says it built Hermes Agent and describes it as an open-source agent harness. The docs list these main parts:
+
+- **Memory.** It keeps persistent memory that grows across sessions and can search past conversations.
+- **Skills.** It can create skills from experience and improve them as it is used. The docs describe skills as compatible with agentskills.io. If you know Claude's version, see our guide to [Claude skills](/posts/claude-skills-what-they-are-how-to-add-one).
+- **Messaging gateway.** One process connects it to chat apps. The docs index lists 20+ platforms, including Telegram, Discord, Slack, WhatsApp, Signal and email, while the llms.txt file says 21+ and the messaging page's table lists more, so counts vary between pages.
+- **Scheduling.** Built-in cron jobs can deliver results to a chat platform.
+- **Tools.** The docs index says 60+ built-in tools, plus MCP support and subagents. A table on the PyPI page gives a different tool count, so treat the number as approximate.
+
+If "agent" is a new word, our [plain-English guide to AI agents](/posts/what-are-ai-agents-plain-english) explains how an agent differs from a chatbot.
+
+## What does Hermes Agent cost?
+
+The software is free. The home page and the FAQ both say it is released under the MIT licence. The FAQ adds that you pay only for usage with the model provider you choose, and that local models are free to run.
+
+| Item | What to expect |
+| --- | --- |
+| Hermes Agent software | Free, MIT licence |
+| AI model usage | Billed by your chosen provider; local models cost nothing to run beyond your hardware |
+| Nous Portal (optional) | Free plan at $0 pay-as-you-go (free models only); Plus $20, Super $100, Ultra $200 a month |
+
+![Bar chart of the four Nous Portal plan prices per month: Free 0 dollars, Plus 20 dollars, Super 100 dollars, Ultra 200 dollars](/images/site1/hermes-agent-what-it-is-cost-install-safety-chart.svg)
+*Chart created by Stackbrook from the cited pages.*
+
+The home page says all paid tiers include usage in Hermes Agent, access to 200+ models, built-in tool use and one cloud agent. It lists usage only in relative terms (Super 5x and Ultra 10x the Plus amount), with higher rate limits on paid tiers. We found no absolute allowances or per-token prices, so we cannot say what a month of use would cost. Portal plans are optional: the FAQ lists other providers too, including OpenRouter, OpenAI, Anthropic, Google Gemini and any OpenAI-compatible server such as Ollama or llama.cpp.
+
+## How to install Hermes Agent
+
+The home page offers downloads for Mac, Windows and Linux. As listed on 6 December, it names macOS 12 or later and Windows 10 or 11. It gives a Windows desktop installer, from the Microsoft Store or as an .exe file.
+
+For a terminal install, the docs index gives this command for Linux, macOS and WSL2:
+
+```bash
+curl -fsSL https://hermes-agent.nousresearch.com/install.sh | bash
+```
+
+and this one for native Windows in PowerShell:
+
+```powershell
+iex (irm https://hermes-agent.nousresearch.com/install.ps1)
+```
+
+Both commands download a script and run it at once. If that makes you uneasy, download the script and read it first. The llms.txt file shows a different script address, on raw.githubusercontent.com, so the pages do not fully agree on where the installer lives. After installing, the docs index points to `hermes setup --portal`.
+
+There is also a Python package. The PyPI page showed hermes-agent version 0.19.0, released 20 July 2026, installable with `pip install hermes-agent`. Python versions disagree between pages: PyPI says Python 3.11 or newer but below 3.14, while the FAQ says first-party installs need Python 3.14. The Windows installer is described on PyPI as setting up Python and other tools for you, so most people can ignore this.
+
+On where your data goes, the FAQ says conversations, memory and skills are stored locally in `~/.hermes/`, that API calls go only to the provider you configure, and that Hermes collects no telemetry or analytics.
+
+## Is Hermes Agent safe?
+
+An agent that can run commands is only as safe as its settings. The security page describes these defaults:
+
+- **Approval mode is "smart".** The config setting `approvals.mode` takes `smart`, `manual` or `off`. In smart mode, a helper model assesses risk, low-risk commands run, "genuinely dangerous" ones are denied and uncertain cases ask you. Manual mode always asks for dangerous commands. `off` removes all safety prompts, and the page says to use it only in trusted environments such as containers.
+- **Unanswered approvals are denied.** The approval prompt times out after 300 seconds by default and the command is then denied. Scheduled and non-interactive runs default to deny too.
+- **A hardline blocklist.** Commands such as `rm -rf /` are refused even in YOLO mode or with approvals off.
+- **Containers change the checks.** The security page says dangerous-command checks are skipped on container backends (Docker, Modal, Daytona and Vercel Sandbox) because the container itself is treated as the security boundary, so do not expect extra prompts there.
+- **Strangers are denied.** The messaging page says the gateway by default denies users who are not on an allowlist or paired by direct message. Unknown users get a one-time code that you approve, and codes expire after an hour. The FAQ describes pairing differently, saying the first user to message "claims access", so confirm the behaviour on your version before relying on it.
+
+Two warnings from the docs deserve attention. `GATEWAY_ALLOW_ALL_USERS=true` is labelled "use with extreme caution" in the docs, so leave it unset. And the docs say that with no admins configured, every allowed user counts as an admin for the YOLO check and can answer pending approvals, which is why the allowlist matters. Unknown email senders are ignored unless email pairing is enabled.
+
+None of this prevents prompt injection, where hidden instructions in a web page, email or document steer the AI. The pages we read did not claim otherwise.
+
+## A cautious first setup
+
+These steps draw on the project's own settings, plus our suggestion to start small:
+
+1. Try it on a spare computer or separate server with no sensitive files.
+2. Keep approvals on `smart` or switch to `manual`. Leave `off` and YOLO mode alone.
+3. Set an allowlist for your own user ID before connecting a chat app, and keep `GATEWAY_ALLOW_ALL_USERS` unset.
+4. Give it a limited set of tools at first, and read any skill or plugin before enabling it, because it is someone else's code.
+5. Do not connect customer data or a shared inbox until someone has read the security page.
+
+Nous Research's site, quoting its social posts, says a Hermes plugin can run it inside an Nvidia OpenShell sandbox, in beta, as announced on 3 December. For background on that sandbox, see our [Nvidia OpenShell explainer](/posts/nvidia-openshell-agent-sandbox-explained-requirements-limits).
+
+## How it compares
+
+The pages differ on details such as the number of terminal backends. The docs index lists six (local, Docker, SSH, Daytona, Modal and Vercel Sandbox), the home page lists five, and PyPI lists six with Singularity. Check the backend you plan to use. For other self-run options, see our guides to [OpenClaw](/posts/openclaw-what-it-is-cost-install-safety) and [OpenCode](/posts/opencode-what-it-is-cost-install-safety). Hermes suits people comfortable with a terminal who want an agent on hardware they control and will manage its permissions. Running it yourself does not mean nothing leaves your machine, because files and messages the agent works on go to your model provider.
