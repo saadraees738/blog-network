@@ -1,6 +1,6 @@
-# Scheduled publishing task: standalone prompt (8 runs a day)
+# Scheduled publishing task: standalone prompt (2 runs a day)
 
-Every run starts in a fresh session with no memory, so everything it needs is here and in this repo. Updated 2026-11-18: the owner asked for 8 posts a day (one post per run, 8 runs a day; raised from 5 on 2026-11-18).
+Every run starts in a fresh session with no memory, so everything it needs is here and in this repo. Updated 2026-12-06: the owner changed this to 2 posts a day (one post per run, 2 runs a day: 09:13 and 19:13 Asia/Riyadh), each on a HIGHLY TRENDING topic for ordinary people, not technical.
 
 ## Goal
 Each run adds exactly ONE new post to the site in `docs/ACTIVE_SITE.md` by committing to this GitHub repo (`saadraees738/blog-network`, branch `main`). A doubtful post is committed with `status: queue`; the run then stops (the next run tries a new topic). Never publish a weak post to hit the number. Quality beats the count: if no topic can be fully verified in this run, queue the best draft and say why.
@@ -22,13 +22,14 @@ Each run adds exactly ONE new post to the site in `docs/ACTIVE_SITE.md` by commi
 8. **Independent review.** After drafting, a separate agent (Agent tool, no edit rights) checks the draft against the cited pages and returns numbered findings with severity and APPROVE or REVISE. Apply all findings. Only then set `status: published`, `factCheck.status: passed`, `factCheck.reviewStatus: approved`, and put a factCheck note stating one review round, the number of findings applied, and what could not be verified. If the reviewer finds a high-severity problem you cannot fix from sources, queue the post.
 9. **Validation.** Run `node scripts/validate-content.mjs` (not piped, check the exit code) and `npm run build` before pushing. Failure = fix, or set `status: queue` with `queueReason`.
 
-## Choosing the topic (SEARCH DEMAND FIRST, updated 2026-12-03)
-The owner wants posts on what people are actively searching right now, not only what was announced. Order of preference:
-1. **Trending queries first.** Load the Keyword Tool tool via ToolSearch (`mcp__Keyword_Tool_Free_SEO_Keyword_Research__keywordtool-suggestions-guest`) and call it with `platform: "google-trends"`, `type: "rising"`, `country: "United States"`, `limit: 25` for 2 seeds per run, rotating through: ai, chatgpt, claude, gemini, copilot, openai, anthropic, google ai, ai tools, ai agents, ai pricing. Guest limit is 120 calls a day across all runs, so use at most 3 calls per run. Pick a rising query that (a) is about AI tools, models, plans, prices, limits or how-tos for ordinary users and small businesses, (b) has official pages you can fetch in this run, and (c) is not already covered (grep the repo). If Keyword Tool is unavailable, use Ubersuggest `keyword_suggestions` or WebSearch for what is trending today.
-2. Make the searched phrase the title lead and answer it in the first paragraph and quick answer (e.g. "Claude Cowork: what it is, who gets it and what it costs"). Question-style searches ("how to cancel ChatGPT subscription", "ChatGPT Go vs Plus") are welcome as how-tos and comparisons, built only from official help and pricing pages.
-3. At least 5 of the 8 posts each day must target a rising or high-volume query found this way. The rest can be news explainers from the last 48 hours or items from `docs/TOPICS.md`.
-4. Variety rules still apply: never the same category as the newest post; at most 2 of any 5 consecutive posts in one category; no more than about 1 in 4 a pricing comparison. Skip rumour-only topics and anything where the facts cannot be confirmed from official pages (queue instead).
-5. Audience: small businesses and everyday users of AI tools and software; neutral, no identity targeting.
+## Choosing the topic (HIGH-TRAFFIC, EVERYDAY-PERSON TOPICS, updated 2026-12-06)
+With only 2 posts a day, every post must go after real traffic. The owner's rules: (1) highly trending, what many people are searching right now; (2) NOT technical; (3) written for an average person who does not work in tech.
+1. **Find what is hot today.** Load the Keyword Tool tool via ToolSearch (`mcp__Keyword_Tool_Free_SEO_Keyword_Research__keywordtool-suggestions-guest`) and call it with `platform: "google-trends"`, `type: "rising"`, `country: "United States"`, `limit: 25` for up to 3 seeds per run, rotating through everyday-person seeds: chatgpt, claude, gemini, ai app, ai photo, ai video, iphone, android, windows, netflix, amazon, subscription, free, scam, privacy, password, wifi, phone battery, smart tv, black friday, gift ideas, ai for school, ai for work, side hustle. Also check Ubersuggest `keyword_suggestions` for volume on the 2-3 best candidates. Prefer queries with the largest volume that still have official pages to cite. If tools are unavailable, WebSearch what is trending today.
+2. **Good topics (examples):** what a popular AI app now does or costs, free vs paid plans, how to do an everyday thing with ChatGPT/Gemini/Claude, is X safe or a scam, how to cancel/delete/turn off/switch something, new phone or app features people notice, price changes for subscriptions, holiday and seasonal tech questions, "X vs Y" for products ordinary people use.
+3. **Avoid:** developer tools, APIs, model benchmarks, chips, cloud infrastructure, enterprise or admin features, research papers, jargon-heavy news. If a trending story is technical, write it only if you can explain it as "what this means for you" in plain words, otherwise pick another topic.
+4. **Write for an average reader:** short sentences, plain words (explain any term the first time), a clear answer in the first paragraph, step lists for how-tos, a "who this is for / what to do" section. Reading level about grade 8. Headline leads with the phrase people search.
+5. Variety: never the same category as the newest post; at most 1 of any 3 consecutive posts a pricing comparison; the two posts of a day must be different topics and categories. Skip rumour-only topics and anything the official pages cannot confirm (queue instead). Never repeat a topic already in the repo.
+6. Audience: everyday users and small-business owners; neutral, no identity targeting.
 
 ## SEO (added 2026-12-03, part of every run, no extra posts)
 The owner wants SEO handled without his involvement. Each run does these on top of the post:
@@ -61,13 +62,8 @@ Copy the keys of a recent post (e.g. `content/site1/posts/gemini-4-hydrogen-expl
 ## Steps
 1. Setup, topic choice (above). 2. Research official pages. 3. Draft `.mdoc` + chart. 4. Cover. 5. Independent review, apply fixes. 6. Validate + build. 7. Commit `post: <slug>` (or `queue: <slug> (<reason>)`) with trailers `Co-Authored-By: Claude Sonnet 5.5 <noreply@anthropic.com>`; `git pull --rebase origin main`; `git push origin HEAD:main`. 8. End with a 3-line summary: slug, category, published or queued (and why).
 
-## Daily and weekly limits
-Target 8 per day (about 56 per week); this is the owner's explicit setting (2026-11-18). Count today's posts first (by `publishDate` = today). If 8 or more already exist today (for example the owner added some by hand), stop without publishing. A run that cannot produce a fully verified post queues instead.
-
-
-## Catch-up rule (the owner wants 8 published posts every day, no gaps)
-Runs are at 07:13, 09:13, 11:13, 13:13, 15:13, 17:13, 19:13 and 21:13 Asia/Qatar. At the start, count posts with `status: published` and `publishDate` = today (Qatar date). Let N = the number of scheduled run times that have already passed today, including this one (07:13 = 1 ... 21:13 = 8). If published_today < N - 1, you are behind: publish TWO posts in this run (one after the other, each fully reviewed), never exceeding 8 for the day. A queued draft does not count as published. Never lower quality to catch up: a post still needs 2+ fetched official sources and an independent review.
-Never stop at the first obstacle: if a source is blocked, a topic is thin or the reviewer says REVISE, fix it or switch topic and continue. End the run only with a pushed published post (or, after 4 failed topics, one queued draft plus a clear reason in the summary).
+## Daily limit
+Target 2 posts per day (about 14 per week), the owner's explicit setting (2026-12-06). Count today's posts first (by `publishDate` = today, Asia/Qatar date, status published). If 2 or more already exist today, stop without publishing. If the run is the evening one (19:13) and fewer than 1 post exists today, you are behind: publish ONE post (never exceed 2 for the day). There is no catch-up beyond that. A run that cannot produce a fully verified post queues instead. Never stop at the first obstacle: if a source is blocked, a topic is thin or the reviewer says REVISE, fix it or switch topic (up to 4 topics) and continue; end only with a pushed published post or one queued draft plus the reason.
 
 ## Safety brake
 `docs/PAUSED` (created by the owner after a Google manual action, AdSense policy warning, 50%+ traffic collapse or copyright complaint) turns every run into queue-only.
