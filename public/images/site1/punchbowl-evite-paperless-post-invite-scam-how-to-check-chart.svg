@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" font-family="Inter, DejaVu Sans, Arial, sans-serif">
+<rect width="1200" height="630" fill="#ffffff"/>
+<text x="40" y="58" font-size="32" fill="#111827" font-weight="700">What each company says a real invitation looks like</text>
+<text x="40" y="92" font-size="20" fill="#4b5563" font-weight="400">From company help pages and blog, read 7 December 2026</text>
+<rect x="40" y="115" width="1120" height="54" rx="8" fill="#14532d"/>
+<text x="60" y="150" font-size="21" fill="#ffffff" font-weight="700">Service</text>
+<text x="280" y="150" font-size="21" fill="#ffffff" font-weight="700">Email comes from</text>
+<text x="640" y="150" font-size="21" fill="#ffffff" font-weight="700">Link goes to</text>
+<text x="970" y="150" font-size="21" fill="#ffffff" font-weight="700">Sign in to view?</text>
+<rect x="40" y="180" width="1120" height="120" rx="8" fill="#f0fdf4" stroke="#d1d5db"/>
+<text x="60" y="246" font-size="23" fill="#111827" font-weight="700">Punchbowl</text>
+<text x="280" y="246" font-size="20" fill="#1f2937" font-weight="400">mail@mail.punchbowl.com</text>
+<text x="640" y="246" font-size="19" fill="#1f2937" font-weight="400">https://www.punchbowl.com</text>
+<text x="970" y="246" font-size="19" fill="#1f2937" font-weight="400">Not needed</text>
+<rect x="40" y="308" width="1120" height="120" rx="8" fill="#f9fafb" stroke="#d1d5db"/>
+<text x="60" y="374" font-size="23" fill="#111827" font-weight="700">Paperless Post</text>
+<text x="280" y="359" font-size="20" fill="#1f2937" font-weight="400">An @paperlesspost.com</text>
+<text x="280" y="389" font-size="20" fill="#1f2937" font-weight="400">address</text>
+<text x="640" y="344" font-size="19" fill="#1f2937" font-weight="400">https://paperlesspost.com</text>
+<text x="640" y="374" font-size="19" fill="#1f2937" font-weight="400">https://links.paperlesspost.com</text>
+<text x="640" y="404" font-size="19" fill="#1f2937" font-weight="400">https://pp.events/</text>
+<text x="970" y="374" font-size="19" fill="#1f2937" font-weight="400">Not needed</text>
+<rect x="40" y="436" width="1120" height="120" rx="8" fill="#f0fdf4" stroke="#d1d5db"/>
+<text x="60" y="502" font-size="23" fill="#111827" font-weight="700">Evite</text>
+<text x="280" y="487" font-size="20" fill="#1f2937" font-weight="400">evite.com or its</text>
+<text x="280" y="517" font-size="20" fill="#1f2937" font-weight="400">verified subdomains</text>
+<text x="640" y="487" font-size="19" fill="#1f2937" font-weight="400">https://evite.com</text>
+<text x="640" y="517" font-size="19" fill="#1f2937" font-weight="400">https://evite.me</text>
+<text x="970" y="487" font-size="19" fill="#1f2937" font-weight="400">Not stated on</text>
+<text x="970" y="517" font-size="19" fill="#1f2937" font-weight="400">page read</text>
+<text x="40" y="585" font-size="21" fill="#b91c1c" font-weight="700">Any invitation asking for your email password to open it is a scam, says the FTC.</text>
+<text x="40" y="614" font-size="18" fill="#374151" font-weight="400">Check the ending: the company address must be followed by / or nothing, not by more letters, a dot or @.</text>
+</svg>
