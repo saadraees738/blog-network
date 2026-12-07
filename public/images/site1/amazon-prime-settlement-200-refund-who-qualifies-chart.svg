@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" font-family="Inter, DejaVu Sans, sans-serif">
+<rect width="1200" height="630" fill="#ffffff"/>
+<text x="60" y="80" font-size="38" font-weight="700" fill="#111827">Amazon Prime refund: the dates that matter</text>
+<text x="60" y="122" font-size="22" fill="#4b5563">US customers. Dates from the FTC release and court order, checked 7 December 2026.</text>
+<line x1="90" y1="330" x2="1110" y2="330" stroke="#9ca3af" stroke-width="6"/>
+<circle cx="180" cy="330" r="20" fill="#6b7280"/><text x="180" y="275" font-size="28" font-weight="700" text-anchor="middle" fill="#6b7280">27 Jul 2026</text>
+<text x="180" y="395" font-size="22" text-anchor="middle" fill="#111827">Claim forms</text>
+<text x="180" y="427" font-size="22" text-anchor="middle" fill="#111827">closed</text>
+<circle cx="460" cy="330" r="20" fill="#2563eb"/><text x="460" y="275" font-size="28" font-weight="700" text-anchor="middle" fill="#2563eb">1 Oct 2026</text>
+<text x="460" y="395" font-size="22" text-anchor="middle" fill="#111827">Payments due for</text>
+<text x="460" y="427" font-size="22" text-anchor="middle" fill="#111827">11-20 benefit group</text>
+<circle cx="740" cy="330" r="20" fill="#dc2626"/><text x="740" y="275" font-size="28" font-weight="700" text-anchor="middle" fill="#dc2626">5 Mar 2027</text>
+<text x="740" y="395" font-size="22" text-anchor="middle" fill="#111827">Court&#39;s last date</text>
+<text x="740" y="427" font-size="22" text-anchor="middle" fill="#111827">to accept: don&#39;t wait</text>
+<circle cx="1020" cy="330" r="20" fill="#d97706"/><text x="1020" y="275" font-size="28" font-weight="700" text-anchor="middle" fill="#d97706">End Apr 2027</text>
+<text x="1020" y="395" font-size="22" text-anchor="middle" fill="#111827">Any extra payments</text>
+<text x="1020" y="427" font-size="22" text-anchor="middle" fill="#111827">(up to $149) start</text>
+<rect x="60" y="505" width="1080" height="80" rx="12" fill="#f3f4f6"/><text x="600" y="553" font-size="24" text-anchor="middle" fill="#111827">Maximum per person: $200 in total (earlier limit $51). The extra is not guaranteed.</text></svg>
