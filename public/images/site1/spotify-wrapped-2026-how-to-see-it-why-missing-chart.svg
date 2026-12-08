@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" font-family="Inter, Arial, sans-serif">
+<rect width="1200" height="630" fill="#ffffff"/>
+<text x="60" y="68" font-size="36" font-weight="700" fill="#0f172a">Can you see Spotify Wrapped 2026?</text>
+<text x="60" y="104" font-size="20" fill="#475569">Four checks from Spotify's help page, read 8 December 2026</text>
+<g fill="#ecfdf5" stroke="#15803d" stroke-width="2">
+<rect x="60" y="140" width="660" height="88" rx="14"/>
+<rect x="60" y="256" width="660" height="88" rx="14"/>
+<rect x="60" y="372" width="660" height="88" rx="14"/>
+<rect x="60" y="488" width="660" height="88" rx="14"/>
+</g>
+<g font-size="24" font-weight="700" fill="#0f172a">
+<text x="86" y="177">1. Using the iPhone or Android app?</text>
+<text x="86" y="293">2. App version 9.1.94 or later?</text>
+<text x="86" y="409">3. Signed in to the account you listened on?</text>
+<text x="86" y="525">4. Enough listening, 1 Jan to 15 Nov 2026?</text>
+</g>
+<g font-size="19" fill="#334155">
+<text x="86" y="209">Phone needs iOS 16.1+ or Android 7.0+</text>
+<text x="86" y="325">Update Spotify in your app store</text>
+<text x="86" y="441">Check email, phone, Google or Apple sign-in</text>
+<text x="86" y="557">30 songs, 30 seconds each, 5 artists (minimum)</text>
+</g>
+<g stroke="#64748b" stroke-width="3" fill="none">
+<path d="M390 228V250M390 344V366M390 460V482"/>
+<path d="M720 184H790M720 300H790M720 416H790M720 532H790"/>
+</g>
+<g fill="#64748b">
+<path d="M382 244h16l-8 12zM382 360h16l-8 12zM382 476h16l-8 12z"/>
+<path d="M786 176v16l12-8zM786 292v16l12-8zM786 408v16l12-8zM786 524v16l12-8z"/>
+</g>
+<g fill="#fff7ed" stroke="#c2410c" stroke-width="2">
+<rect x="800" y="150" width="340" height="68" rx="12"/>
+<rect x="800" y="266" width="340" height="68" rx="12"/>
+<rect x="800" y="382" width="340" height="68" rx="12"/>
+<rect x="800" y="498" width="340" height="68" rx="12"/>
+</g>
+<g font-size="19" fill="#7c2d12">
+<text x="820" y="180">No: it is not on desktop</text><text x="820" y="206">or web. Switch to your phone.</text>
+<text x="820" y="296">No: update, then open</text><text x="820" y="322">Spotify again.</text>
+<text x="820" y="412">No: log out and back in</text><text x="820" y="438">with your usual method.</text>
+<text x="820" y="528">No: you may not get a</text><text x="820" y="554">personal Wrapped.</text>
+</g>
+<text x="60" y="610" font-size="18" fill="#475569">All four yes: open the Wrapped feed on Home. Account must also be in a country that has Wrapped.</text>
+</svg>

@@ -167,3 +167,4 @@ P118. published | AI Video | Higgsfield AI explained, free plan, US prices, righ
 P119. published | AI Training | Google AI Professional Certificate cost, courses and small business offer (2026-12-05; Grow with Google, Coursera, two launch blogs; Google Trends rising query)
 
 P120. published | AI Images | ChatGPT Christmas photo how-to (2026-12-05; four OpenAI Help Center pages, Terms of Use, usage policies; Google Trends rising query)
+P121. published | Music Apps | Spotify Wrapped 2026, how to see it and why it is missing (2026-12-08; Spotify Support eligibility page + six Spotify Newsroom posts of 2 Dec; Google Trends rising query)
