@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" font-family="Helvetica, Arial, sans-serif">
+<rect width="1200" height="630" fill="#ffffff"/>
+<text x="60" y="60" font-size="32" font-weight="700" fill="#1a1a1a">US starting prices: before and after 9 September 2026</text>
+<text x="60" y="96" font-size="20" fill="#555">Each older iPhone went up $100 (Apple Store prices, starting storage)</text>
+<line x1="320" x2="880" y1="507" y2="507" stroke="#eee"/>
+<text x="110" y="513" font-size="16" fill="#999" text-anchor="end">$600</text>
+<line x1="320" x2="880" y1="440" y2="440" stroke="#eee"/>
+<text x="110" y="446" font-size="16" fill="#999" text-anchor="end">$700</text>
+<line x1="320" x2="880" y1="373" y2="373" stroke="#eee"/>
+<text x="110" y="379" font-size="16" fill="#999" text-anchor="end">$800</text>
+<line x1="320" x2="880" y1="307" y2="307" stroke="#eee"/>
+<text x="110" y="313" font-size="16" fill="#999" text-anchor="end">$900</text>
+<line x1="320" x2="880" y1="240" y2="240" stroke="#eee"/>
+<text x="110" y="246" font-size="16" fill="#999" text-anchor="end">$1,000</text>
+<line x1="320" x2="880" y1="173" y2="173" stroke="#eee"/>
+<text x="110" y="179" font-size="16" fill="#999" text-anchor="end">$1,100</text>
+<text x="360" y="580" font-size="20" font-weight="700" fill="#333" text-anchor="middle">Before</text>
+<text x="840" y="580" font-size="20" font-weight="700" fill="#333" text-anchor="middle">From 9 Sept 2026</text>
+<line x1="360" y1="507" x2="840" y2="441" stroke="#d6457a" stroke-width="4"/>
+<circle cx="360" cy="507" r="8" fill="#d6457a"/>
+<circle cx="840" cy="441" r="8" fill="#d6457a"/>
+<text x="860" y="448" font-size="20" font-weight="700" fill="#d6457a">iPhone 17e $699</text>
+
+<line x1="360" y1="441" x2="840" y2="374" stroke="#7a7f8c" stroke-width="4"/>
+<circle cx="360" cy="441" r="8" fill="#7a7f8c"/>
+<circle cx="840" cy="374" r="8" fill="#7a7f8c"/>
+<text x="860" y="381" font-size="20" font-weight="700" fill="#7a7f8c">iPhone 16 $799</text>
+
+<line x1="360" y1="374" x2="840" y2="307" stroke="#2f6fd6" stroke-width="4"/>
+<circle cx="360" cy="374" r="8" fill="#2f6fd6"/>
+<circle cx="840" cy="307" r="8" fill="#2f6fd6"/>
+<text x="860" y="314" font-size="20" font-weight="700" fill="#2f6fd6">iPhone 17 $899</text>
+
+<line x1="360" y1="241" x2="840" y2="174" stroke="#2a9d74" stroke-width="4"/>
+<circle cx="360" cy="241" r="8" fill="#2a9d74"/>
+<circle cx="840" cy="174" r="8" fill="#2a9d74"/>
+<text x="860" y="181" font-size="20" font-weight="700" fill="#2a9d74">iPhone Air $1,099</text>
+
+<text x="60" y="615" font-size="15" fill="#777">Source: Apple Store page for iPhone 17e (Dec 2026); earlier prices as reported by MacRumors, TechCrunch and Engadget.</text>
+<text x="340" y="514" font-size="20" font-weight="700" fill="#d6457a" text-anchor="end">$599</text><text x="340" y="448" font-size="20" font-weight="700" fill="#7a7f8c" text-anchor="end">$699</text><text x="340" y="381" font-size="20" font-weight="700" fill="#2f6fd6" text-anchor="end">$799</text><text x="340" y="248" font-size="20" font-weight="700" fill="#2a9d74" text-anchor="end">$999</text></svg>
