@@ -168,3 +168,4 @@ P119. published | AI Training | Google AI Professional Certificate cost, courses
 
 P120. published | AI Images | ChatGPT Christmas photo how-to (2026-12-05; four OpenAI Help Center pages, Terms of Use, usage policies; Google Trends rising query)
 P121. published | Music Apps | Spotify Wrapped 2026, how to see it and why it is missing (2026-12-08; Spotify Support eligibility page + six Spotify Newsroom posts of 2 Dec; Google Trends rising query)
+P122. published | AI Images | ChatGPT caricature trend prompt, how-to and memory privacy (2026-12-10; two OpenAI memory posts + chatgpt.com pricing + Bitdefender, Fast Company, TechRadar; Help Center pages unfetchable; Google Trends rising query, chatgpt caricature prompt 5,400/mo)
