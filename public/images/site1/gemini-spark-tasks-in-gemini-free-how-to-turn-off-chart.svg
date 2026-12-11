@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" font-family="Helvetica, Arial, sans-serif">
+<rect width="1200" height="630" fill="#ffffff"/>
+<text x="60" y="62" font-size="32" font-weight="700" fill="#1a1a1a">Tasks in Gemini: limits by plan</text>
+<text x="60" y="98" font-size="20" fill="#555">From Google's Gemini Apps Help pages, read 11 December 2026</text>
+<text x="60" y="160" font-size="22" font-weight="700" fill="#333">Active schedules you can keep</text>
+<text x="60" y="210" font-size="19" fill="#333">Google AI Pro or Ultra</text>
+<rect x="360" y="188" width="700" height="34" rx="4" fill="#f4845f"/>
+<text x="1075" y="212" font-size="20" font-weight="700" fill="#1a1a1a">50</text>
+<text x="60" y="262" font-size="19" fill="#333">Google AI Plus or free</text>
+<rect x="360" y="240" width="140" height="34" rx="4" fill="#94a3b8"/>
+<text x="515" y="264" font-size="20" font-weight="700" fill="#1a1a1a">10</text>
+<text x="60" y="340" font-size="22" font-weight="700" fill="#333">Tasks running at the same time</text>
+<text x="60" y="390" font-size="19" fill="#333">Any eligible account</text>
+<rect x="360" y="368" width="210" height="34" rx="4" fill="#2dd4bf"/>
+<text x="585" y="392" font-size="20" font-weight="700" fill="#1a1a1a">15</text>
+<text x="60" y="470" font-size="22" font-weight="700" fill="#333">How often a schedule can run</text>
+<text x="60" y="510" font-size="19" fill="#333">Pro or Ultra: once or repeating, hourly to yearly, plus Gmail and topic monitors</text>
+<text x="60" y="545" font-size="19" fill="#333">Plus or free: up to once a day, in an overnight, daytime or evening window</text>
+<text x="60" y="600" font-size="16" fill="#888">Bar length matches the number shown. Compute-based usage limits also rise with higher plans (amounts not published).</text>
+</svg>
