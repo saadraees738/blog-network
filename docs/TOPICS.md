@@ -173,3 +173,4 @@ P123. published | AI Assistants | Gemini Spark renamed Tasks in Gemini, free eli
 P124. published | Music Apps | Apple Music Replay 2026, how to see it and why it is missing (2026-12-12; two Apple Support pages + Apple Newsroom 30 Nov; Ubersuggest apple music replay 246,000/mo)
 P125. published | Phone How-Tos | How to clear cache on Android, Pixel, Samsung and Chrome (2026-12-12; Pixel, Chrome and Play Help pages + Samsung Support; Google Trends rising query, Ubersuggest how to clear cache on android 27,100/mo)
 P126. published | Phone How-Tos | How to transfer data to a new iPhone (2026-12-13; nine Apple Support pages; Ubersuggest how to transfer data to new iphone 9,900/mo US, holiday gift season)
+P127. published | Shopping | Christmas shipping deadlines 2026, USPS and UPS (2026-12-14; three USPS pages, USPS Canada alerts, two UPS pages; FedEx pages refused access; Ubersuggest usps christmas shipping deadline, seasonal spike)
