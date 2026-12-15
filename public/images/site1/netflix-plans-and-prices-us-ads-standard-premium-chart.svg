@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" font-family="DejaVu Sans, Arial, sans-serif">
+<rect width="1200" height="630" fill="#ffffff"/>
+<text x="60" y="66" font-size="34" font-weight="bold" fill="#111827">Netflix US plans: price per month</text>
+<text x="60" y="102" font-size="20" fill="#4b5563">Per Netflix's Plans and Pricing page, read 15 December 2026. Taxes may apply.</text>
+<line x1="120" y1="520" x2="1100" y2="520" stroke="#9ca3af" stroke-width="2"/>
+<rect x="190" y="437" width="220" height="83" rx="6" fill="#3b82f6"/>
+<text x="300" y="425" font-size="30" font-weight="bold" fill="#111827" text-anchor="middle">$8.99</text>
+<text x="300" y="552" font-size="22" font-weight="bold" fill="#111827" text-anchor="middle">Standard with ads</text>
+<text x="300" y="578" font-size="17" fill="#4b5563" text-anchor="middle">2 screens, 1080p, ads</text>
+<rect x="490" y="334" width="220" height="186" rx="6" fill="#10b981"/>
+<text x="600" y="322" font-size="30" font-weight="bold" fill="#111827" text-anchor="middle">$19.99</text>
+<text x="600" y="552" font-size="22" font-weight="bold" fill="#111827" text-anchor="middle">Standard</text>
+<text x="600" y="578" font-size="17" fill="#4b5563" text-anchor="middle">2 screens, 1080p, no ads</text>
+<rect x="790" y="271" width="220" height="249" rx="6" fill="#f97316"/>
+<text x="900" y="259" font-size="30" font-weight="bold" fill="#111827" text-anchor="middle">$26.99</text>
+<text x="900" y="552" font-size="22" font-weight="bold" fill="#111827" text-anchor="middle">Premium</text>
+<text x="900" y="578" font-size="17" fill="#4b5563" text-anchor="middle">4 screens, 4K + HDR, no ads</text>
+<text x="60" y="150" font-size="20" fill="#4b5563">Extra member slot: $7.99 with ads, $9.99 without (Standard and Premium).</text>
+</svg>
