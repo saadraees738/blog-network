@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" font-family="DejaVu Sans, Arial, sans-serif">
+<rect width="1200" height="630" fill="#f8f5ee"/>
+<text x="60" y="70" font-size="36" font-weight="700" fill="#1f2a44">When NORAD's Santa phone line has live operators</text>
+<text x="60" y="112" font-size="23" fill="#4a5568">Thursday 24 December 2026, your local time. Call 1-877-446-6723.</text>
+<line x1="250.0" y1="160" x2="250.0" y2="510" stroke="#d9d3c5"/><text x="250.0" y="542" font-size="19" text-anchor="middle" fill="#4a5568">midnight</text>
+<line x1="440.71428571428567" y1="160" x2="440.71428571428567" y2="510" stroke="#d9d3c5"/><text x="440.71428571428567" y="542" font-size="19" text-anchor="middle" fill="#4a5568">6 a.m.</text>
+<line x1="631.4285714285713" y1="160" x2="631.4285714285713" y2="510" stroke="#d9d3c5"/><text x="631.4285714285713" y="542" font-size="19" text-anchor="middle" fill="#4a5568">noon</text>
+<line x1="822.1428571428572" y1="160" x2="822.1428571428572" y2="510" stroke="#d9d3c5"/><text x="822.1428571428572" y="542" font-size="19" text-anchor="middle" fill="#4a5568">6 p.m.</text>
+<line x1="1012.8571428571428" y1="160" x2="1012.8571428571428" y2="510" stroke="#d9d3c5"/><text x="1012.8571428571428" y="542" font-size="19" text-anchor="middle" fill="#4a5568">midnight</text>
+<text x="60" y="217" font-size="25" font-weight="700" fill="#1f2a44">Eastern</text>
+<rect x="440.71428571428567" y="185" width="635.7142857142859" height="50" rx="12" fill="#9b2c2c"/>
+<text x="758.5714285714287" y="218" font-size="23" text-anchor="middle" fill="#ffffff">6 a.m. to 2 a.m.</text>
+<text x="60" y="299" font-size="25" font-weight="700" fill="#1f2a44">Central</text>
+<rect x="408.92857142857144" y="267" width="635.7142857142859" height="50" rx="12" fill="#b7791f"/>
+<text x="726.7857142857144" y="300" font-size="23" text-anchor="middle" fill="#ffffff">5 a.m. to 1 a.m.</text>
+<text x="60" y="381" font-size="25" font-weight="700" fill="#1f2a44">Mountain</text>
+<rect x="377.1428571428571" y="349" width="635.7142857142857" height="50" rx="12" fill="#276749"/>
+<text x="695.0" y="382" font-size="23" text-anchor="middle" fill="#ffffff">4 a.m. to midnight</text>
+<text x="60" y="463" font-size="25" font-weight="700" fill="#1f2a44">Pacific</text>
+<rect x="345.35714285714283" y="431" width="635.7142857142858" height="50" rx="12" fill="#2c5282"/>
+<text x="663.2142857142857" y="464" font-size="23" text-anchor="middle" fill="#ffffff">3 a.m. to 11 p.m.</text>
+<text x="60" y="598" font-size="19" fill="#4a5568">Converted from 4 a.m. to midnight MST, as stated in NORAD's release of 30 November 2026. Chart by Stackbrook.</text></svg>
