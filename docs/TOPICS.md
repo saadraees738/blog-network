@@ -176,3 +176,4 @@ P126. published | Phone How-Tos | How to transfer data to a new iPhone (2026-12-
 P127. published | Shopping | Christmas shipping deadlines 2026, USPS and UPS (2026-12-14; three USPS pages, USPS Canada alerts, two UPS pages; FedEx pages refused access; Ubersuggest usps christmas shipping deadline, seasonal spike)
 P128. published | Phone How-Tos | iOS 27 parental controls, set up a child's iPhone, defaults by age (2026-12-14; 13 Apple support and guide pages + Apple Newsroom 14 Sep; Google Trends rising query ios 27 parental controls)
 P129. published | Holidays | How to track Santa 2026, NORAD phone number, app and times (2026-12-16; NORAD 2026 release on DVIDS + DVIDS feature page + norad.mil page + Google 2019 blog and Santa Tracker; Ubersuggest santa tracker 823,000/mo US)
+P130. published | Phone How-Tos | How to factory reset an iPhone (2026-12-16; nine Apple Support pages; Ubersuggest how to factory reset iphone 110,000/mo US)

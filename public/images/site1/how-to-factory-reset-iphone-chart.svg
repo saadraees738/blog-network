@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" font-family="DejaVu Sans, Arial, sans-serif">
+<rect width="1200" height="630" fill="#f3f6fa"/>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0L10 5L0 10z" fill="#4a5568"/></marker></defs>
+<text x="50" y="62" font-size="36" font-weight="700" fill="#1f2a44">How to factory reset your iPhone: which way?</text>
+<text x="50" y="100" font-size="22" fill="#4a5568">Back up first if you can. Every reset below erases the phone.</text>
+<g font-size="22" text-anchor="middle">
+<rect x="50" y="145" width="490" height="88" rx="16" fill="#1f2a44"/>
+<text x="295" y="198" fill="#fff" font-weight="700">Do you know the passcode?</text>
+<rect x="660" y="145" width="490" height="88" rx="16" fill="#276749"/>
+<text x="905" y="180" fill="#fff" font-weight="700">YES: Settings &gt; General &gt;</text>
+<text x="905" y="212" fill="#fff" font-weight="700">Transfer or Reset iPhone &gt; Erase</text>
+<line x1="540" y1="189" x2="654" y2="189" stroke="#4a5568" stroke-width="3" marker-end="url(#a)"/>
+<line x1="295" y1="233" x2="295" y2="287" stroke="#4a5568" stroke-width="3" marker-end="url(#a)"/>
+<text x="335" y="268" fill="#4a5568" font-size="20">no</text>
+<rect x="50" y="293" width="490" height="88" rx="16" fill="#1f2a44"/>
+<text x="295" y="328" fill="#fff" font-weight="700">Is Find My on, with internet,</text>
+<text x="295" y="360" fill="#fff" font-weight="700">and you know the Apple password?</text>
+<rect x="660" y="293" width="490" height="88" rx="16" fill="#2c5282"/>
+<text x="905" y="328" fill="#fff" font-weight="700">YES: Lock screen &gt;</text>
+<text x="905" y="360" fill="#fff" font-weight="700">Forgot Passcode? &gt; reset</text>
+<line x1="540" y1="337" x2="654" y2="337" stroke="#4a5568" stroke-width="3" marker-end="url(#a)"/>
+<line x1="295" y1="381" x2="295" y2="435" stroke="#4a5568" stroke-width="3" marker-end="url(#a)"/>
+<text x="335" y="416" fill="#4a5568" font-size="20">no</text>
+<rect x="50" y="441" width="1100" height="100" rx="16" fill="#9b2c2c"/>
+<text x="600" y="481" fill="#fff" font-weight="700">Use a Mac or PC and recovery mode (up to 60 minutes),</text>
+<text x="600" y="516" fill="#fff">or visit Apple. Activation Lock may still ask for the Apple Account password.</text>
+</g>
+<text x="50" y="595" font-size="19" fill="#4a5568">Changed your passcode in the last 72 hours? Try your old one first (iOS 17 or later). Chart by Stackbrook.</text></svg>
