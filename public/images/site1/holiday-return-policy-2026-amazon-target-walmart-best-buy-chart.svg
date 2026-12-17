@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" font-family="Inter, DejaVu Sans, sans-serif">
+<rect width="1200" height="630" fill="#f8fafc"/>
+<text x="60" y="70" font-size="38" font-weight="700" fill="#0f172a">Last day to return holiday buys, January 2027</text>
+<text x="60" y="110" font-size="24" fill="#475569">US store policies checked 17 December 2026. Exceptions apply.</text>
+<line x1="100" y1="360" x2="1100" y2="360" stroke="#cbd5e1" stroke-width="6" stroke-linecap="round"/>
+<!-- x = 100 + (day-5)*1000/26 -->
+<g>
+<circle cx="215" cy="360" r="20" fill="#dc2626"/>
+<line x1="215" y1="340" x2="215" y2="265" stroke="#dc2626" stroke-width="3"/>
+<text x="215" y="185" text-anchor="middle" font-size="34" font-weight="700" fill="#dc2626">Jan 8</text>
+<text x="215" y="222" text-anchor="middle" font-size="22" fill="#0f172a">Target: Apple, Beats,</text>
+<text x="215" y="250" text-anchor="middle" font-size="22" fill="#0f172a">unlocked/prepaid phones</text>
+</g>
+<g>
+<circle cx="485" cy="360" r="20" fill="#d97706"/>
+<line x1="485" y1="380" x2="485" y2="445" stroke="#d97706" stroke-width="3"/>
+<text x="485" y="485" text-anchor="middle" font-size="34" font-weight="700" fill="#b45309">Jan 15</text>
+<text x="485" y="522" text-anchor="middle" font-size="22" fill="#0f172a">Best Buy: most items</text>
+<text x="485" y="550" text-anchor="middle" font-size="22" fill="#0f172a">Amazon: Apple items</text>
+</g>
+<g>
+<circle cx="831" cy="360" r="20" fill="#2563eb"/>
+<line x1="831" y1="340" x2="831" y2="265" stroke="#2563eb" stroke-width="3"/>
+<text x="811" y="185" text-anchor="middle" font-size="34" font-weight="700" fill="#2563eb">Jan 24</text>
+<text x="811" y="222" text-anchor="middle" font-size="22" fill="#0f172a">Target: electronics</text>
+<text x="811" y="250" text-anchor="middle" font-size="22" fill="#0f172a">(not Apple or Beats)</text>
+</g>
+<g>
+<circle cx="1100" cy="360" r="20" fill="#16a34a"/>
+<line x1="1100" y1="380" x2="1100" y2="445" stroke="#16a34a" stroke-width="3"/>
+<text x="1140" y="485" text-anchor="end" font-size="34" font-weight="700" fill="#15803d">Jan 31</text>
+<text x="1140" y="522" text-anchor="end" font-size="22" fill="#0f172a">Amazon: most items</text>
+<text x="1140" y="550" text-anchor="end" font-size="22" fill="#0f172a">Walmart: most items</text>
+</g>
+<text x="60" y="605" font-size="19" fill="#64748b">Stackbrook chart from Amazon, Target, Walmart and Best Buy pages</text>
+</svg>
