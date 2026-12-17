@@ -13,6 +13,7 @@ ACC={'Shopping':(250,204,21),'Phone How-Tos':(96,165,250),'Music Apps':(74,222,1
 POSTS={
  'holiday-return-policy-2026-amazon-target-walmart-best-buy':('Shopping','Holiday return policy 2026'),
  'how-to-factory-reset-iphone':('Phone How-Tos','How to factory reset an iPhone'),
+ 'how-to-change-wifi-password':('Online Safety','How to change your WiFi password'),
 'how-to-track-santa-2026-norad-google':('Holidays','How to track Santa 2026'),
     'netflix-plans-and-prices-us-ads-standard-premium':('Streaming','Netflix plans and prices'),
     'how-to-cancel-subscription-iphone-android-free-trial':('Subscriptions','Cancel a subscription: iPhone, Android'),
