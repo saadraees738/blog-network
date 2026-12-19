@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" font-family="DejaVu Sans, Arial, sans-serif">
+<rect width="1200" height="630" fill="#f8fafc"/>
+<text x="60" y="64" font-size="36" font-weight="bold" fill="#0f172a">What each ChatGPT plan lists for you</text>
+<text x="60" y="100" font-size="20" fill="#475569">From a copy of the ChatGPT pricing page dated 15 December 2026. Words are the page's own labels.</text>
+<text x="470.0" y="150" font-size="26" font-weight="bold" fill="#0f172a" text-anchor="middle">Free</text>
+<text x="660.0" y="150" font-size="26" font-weight="bold" fill="#0f172a" text-anchor="middle">Go</text>
+<text x="850.0" y="150" font-size="26" font-weight="bold" fill="#0f172a" text-anchor="middle">Plus</text>
+<text x="1040.0" y="150" font-size="26" font-weight="bold" fill="#0f172a" text-anchor="middle">Pro</text>
+<text x="60" y="206" font-size="23" fill="#0f172a">File uploads</text>
+<rect x="380" y="170" width="180" height="52" rx="10" fill="#fde68a"/><text x="470.0" y="204" font-size="22" font-weight="bold" fill="#78350f" text-anchor="middle">Limited</text>
+<rect x="570" y="170" width="180" height="52" rx="10" fill="#bfdbfe"/><text x="660.0" y="204" font-size="22" font-weight="bold" fill="#1e3a8a" text-anchor="middle">Yes</text>
+<rect x="760" y="170" width="180" height="52" rx="10" fill="#bfdbfe"/><text x="850.0" y="204" font-size="22" font-weight="bold" fill="#1e3a8a" text-anchor="middle">Yes</text>
+<rect x="950" y="170" width="180" height="52" rx="10" fill="#bfdbfe"/><text x="1040.0" y="204" font-size="22" font-weight="bold" fill="#1e3a8a" text-anchor="middle">Yes</text>
+<text x="60" y="272" font-size="23" fill="#0f172a">Image creation</text>
+<rect x="380" y="236" width="180" height="52" rx="10" fill="#fde68a"/><text x="470.0" y="270" font-size="22" font-weight="bold" fill="#78350f" text-anchor="middle">Limited</text>
+<rect x="570" y="236" width="180" height="52" rx="10" fill="#bfdbfe"/><text x="660.0" y="270" font-size="22" font-weight="bold" fill="#1e3a8a" text-anchor="middle">Yes</text>
+<rect x="760" y="236" width="180" height="52" rx="10" fill="#bfdbfe"/><text x="850.0" y="270" font-size="22" font-weight="bold" fill="#1e3a8a" text-anchor="middle">Yes</text>
+<rect x="950" y="236" width="180" height="52" rx="10" fill="#bfdbfe"/><text x="1040.0" y="270" font-size="22" font-weight="bold" fill="#1e3a8a" text-anchor="middle">Yes</text>
+<text x="60" y="338" font-size="23" fill="#0f172a">Memory</text>
+<rect x="380" y="302" width="180" height="52" rx="10" fill="#fde68a"/><text x="470.0" y="336" font-size="22" font-weight="bold" fill="#78350f" text-anchor="middle">Limited</text>
+<rect x="570" y="302" width="180" height="52" rx="10" fill="#bfdbfe"/><text x="660.0" y="336" font-size="22" font-weight="bold" fill="#1e3a8a" text-anchor="middle">Yes</text>
+<rect x="760" y="302" width="180" height="52" rx="10" fill="#86efac"/><text x="850.0" y="336" font-size="22" font-weight="bold" fill="#14532d" text-anchor="middle">Expanded</text>
+<rect x="950" y="302" width="180" height="52" rx="10" fill="#86efac"/><text x="1040.0" y="336" font-size="22" font-weight="bold" fill="#14532d" text-anchor="middle">Expanded</text>
+<text x="60" y="404" font-size="23" fill="#0f172a">Deep research</text>
+<rect x="380" y="368" width="180" height="52" rx="10" fill="#fde68a"/><text x="470.0" y="402" font-size="22" font-weight="bold" fill="#78350f" text-anchor="middle">Limited</text>
+<rect x="570" y="368" width="180" height="52" rx="10" fill="#fde68a"/><text x="660.0" y="402" font-size="22" font-weight="bold" fill="#78350f" text-anchor="middle">Limited</text>
+<rect x="760" y="368" width="180" height="52" rx="10" fill="#bfdbfe"/><text x="850.0" y="402" font-size="22" font-weight="bold" fill="#1e3a8a" text-anchor="middle">Yes</text>
+<rect x="950" y="368" width="180" height="52" rx="10" fill="#bfdbfe"/><text x="1040.0" y="402" font-size="22" font-weight="bold" fill="#1e3a8a" text-anchor="middle">Yes</text>
+<text x="60" y="470" font-size="23" fill="#0f172a">Codex (coding helper)</text>
+<rect x="380" y="434" width="180" height="52" rx="10" fill="#fde68a"/><text x="470.0" y="468" font-size="22" font-weight="bold" fill="#78350f" text-anchor="middle">Limited</text>
+<rect x="570" y="434" width="180" height="52" rx="10" fill="#fde68a"/><text x="660.0" y="468" font-size="22" font-weight="bold" fill="#78350f" text-anchor="middle">Limited</text>
+<rect x="760" y="434" width="180" height="52" rx="10" fill="#bfdbfe"/><text x="850.0" y="468" font-size="22" font-weight="bold" fill="#1e3a8a" text-anchor="middle">Yes</text>
+<rect x="950" y="434" width="180" height="52" rx="10" fill="#86efac"/><text x="1040.0" y="468" font-size="22" font-weight="bold" fill="#14532d" text-anchor="middle">Expanded</text>
+<text x="60" y="536" font-size="23" fill="#0f172a">Dots (Plus feature)</text>
+<rect x="380" y="500" width="180" height="52" rx="10" fill="#e2e8f0"/><text x="470.0" y="534" font-size="22" font-weight="bold" fill="#475569" text-anchor="middle">No</text>
+<rect x="570" y="500" width="180" height="52" rx="10" fill="#e2e8f0"/><text x="660.0" y="534" font-size="22" font-weight="bold" fill="#475569" text-anchor="middle">No</text>
+<rect x="760" y="500" width="180" height="52" rx="10" fill="#bfdbfe"/><text x="850.0" y="534" font-size="22" font-weight="bold" fill="#1e3a8a" text-anchor="middle">Yes</text>
+<rect x="950" y="500" width="180" height="52" rx="10" fill="#bfdbfe"/><text x="1040.0" y="534" font-size="22" font-weight="bold" fill="#1e3a8a" text-anchor="middle">Yes</text>
+<text x="60" y="598" font-size="18" fill="#64748b">Chart created by Stackbrook from the cited pages. Limits are not given as numbers on the page.</text></svg>
