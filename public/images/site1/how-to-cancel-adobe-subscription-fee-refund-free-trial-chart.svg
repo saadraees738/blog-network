@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" font-family="DejaVu Sans, Arial, sans-serif">
+<rect width="1200" height="630" fill="#f8fafc"/>
+<text x="60" y="70" font-size="36" font-weight="bold" fill="#0f172a">What cancelling an Adobe plan costs you</text>
+<text x="60" y="108" font-size="21" fill="#475569">US individual plans bought from Adobe, per Adobe pages checked 19 December 2026.</text>
+<rect x="60" y="140" width="1080" height="56" rx="10" fill="#0f172a"/>
+<text x="84" y="176" font-size="22" font-weight="bold" fill="#ffffff">Your plan</text>
+<text x="470" y="176" font-size="22" font-weight="bold" fill="#ffffff">Cancel in first 14 days</text>
+<text x="810" y="176" font-size="22" font-weight="bold" fill="#ffffff">Cancel after 14 days</text>
+<g stroke="#cbd5e1" stroke-width="2" fill="#ffffff">
+<rect x="60" y="206" width="1080" height="110" rx="10"/>
+<rect x="60" y="326" width="1080" height="110" rx="10"/>
+<rect x="60" y="446" width="1080" height="110" rx="10" fill="#fff7ed" stroke="#fdba74"/>
+</g>
+<text x="84" y="252" font-size="24" font-weight="bold" fill="#0f172a">Monthly</text>
+<text x="84" y="284" font-size="19" fill="#475569">pay month to month</text>
+<text x="470" y="252" font-size="22" fill="#166534" font-weight="bold">Full refund (most plans)</text>
+<text x="470" y="284" font-size="19" fill="#334155">exceptions not listed by Adobe</text>
+<text x="810" y="252" font-size="22" fill="#334155" font-weight="bold">No refund</text>
+<text x="810" y="284" font-size="19" fill="#334155">access to end of month</text>
+<text x="84" y="372" font-size="24" font-weight="bold" fill="#0f172a">Annual, paid monthly</text>
+<text x="84" y="404" font-size="19" fill="#475569">one-year commitment</text>
+<text x="470" y="372" font-size="22" fill="#166534" font-weight="bold">Full refund (most plans)</text>
+<text x="470" y="404" font-size="19" fill="#334155">exceptions not listed by Adobe</text>
+<text x="810" y="372" font-size="22" fill="#b45309" font-weight="bold">Fee: 50% of the</text>
+<text x="810" y="404" font-size="22" fill="#b45309" font-weight="bold">remaining balance</text>
+<text x="84" y="492" font-size="24" font-weight="bold" fill="#0f172a">Annual, prepaid</text>
+<text x="84" y="524" font-size="19" fill="#475569">pay for the year up front</text>
+<text x="470" y="492" font-size="22" fill="#166534" font-weight="bold">Full refund (most plans)</text>
+<text x="470" y="524" font-size="19" fill="#334155">exceptions not listed by Adobe</text>
+<text x="810" y="492" font-size="22" fill="#334155" font-weight="bold">No refund</text>
+<text x="810" y="524" font-size="19" fill="#334155">access to end of term</text>
+<text x="60" y="592" font-size="17" fill="#64748b">Chart by Stackbrook. Check checkout terms for exceptions. Other countries and states differ.</text>
+</svg>
