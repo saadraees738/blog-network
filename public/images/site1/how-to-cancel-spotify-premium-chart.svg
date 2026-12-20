@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" font-family="Inter, DejaVu Sans, Arial, sans-serif">
+  <rect width="1200" height="630" fill="#0b1220"/>
+  <text x="60" y="80" font-size="34" font-weight="700" fill="#ffffff">What happens when you cancel Spotify Premium</text>
+  <text x="60" y="118" font-size="20" fill="#9fb0c8">Timeline for a paid plan billed by Spotify, as described on Spotify's support pages</text>
+  <line x1="120" y1="330" x2="1080" y2="330" stroke="#334155" stroke-width="6" stroke-linecap="round"/>
+  <line x1="120" y1="330" x2="640" y2="330" stroke="#4ade80" stroke-width="10" stroke-linecap="round"/>
+  <line x1="640" y1="330" x2="1080" y2="330" stroke="#60a5fa" stroke-width="10" stroke-linecap="round" stroke-dasharray="2 18"/>
+  <circle cx="120" cy="330" r="22" fill="#0b1220" stroke="#4ade80" stroke-width="6"/>
+  <circle cx="640" cy="330" r="22" fill="#0b1220" stroke="#facc15" stroke-width="6"/>
+  <circle cx="1060" cy="330" r="22" fill="#0b1220" stroke="#60a5fa" stroke-width="6"/>
+  <text x="120" y="226" font-size="26" font-weight="700" fill="#ffffff" text-anchor="start">1. You cancel</text>
+  <text x="120" y="260" font-size="20" fill="#cbd5e1" text-anchor="start">Manage your plan,</text>
+  <text x="120" y="286" font-size="20" fill="#cbd5e1" text-anchor="start"> then Cancel subscription</text>
+  <text x="640" y="226" font-size="26" font-weight="700" fill="#ffffff" text-anchor="middle">2. Next billing date</text>
+  <text x="640" y="260" font-size="20" fill="#cbd5e1" text-anchor="middle">Premium ends here,</text>
+  <text x="640" y="286" font-size="20" fill="#cbd5e1" text-anchor="middle">no new payment</text>
+  <text x="1060" y="226" font-size="26" font-weight="700" fill="#ffffff" text-anchor="end">3. Free plan</text>
+  <text x="1060" y="260" font-size="20" fill="#cbd5e1" text-anchor="end">Same account,</text>
+  <text x="1060" y="286" font-size="20" fill="#cbd5e1" text-anchor="end">plays with ads</text>
+  <rect x="120" y="390" width="520" height="64" rx="14" fill="#14532d"/>
+  <text x="380" y="430" font-size="22" font-weight="700" fill="#bbf7d0" text-anchor="middle">Premium keeps working until here</text>
+  <rect x="660" y="390" width="400" height="64" rx="14" fill="#1e3a5f"/>
+  <text x="860" y="430" font-size="22" font-weight="700" fill="#bfdbfe" text-anchor="middle">Playlists and saved music stay</text>
+  <text x="60" y="540" font-size="20" fill="#9fb0c8">Free trial: Spotify says the account switches to free straight away.</text>
+  <text x="60" y="572" font-size="20" fill="#9fb0c8">Billed by Apple, Google Play or a partner: cancel with them instead.</text>
+  <text x="1140" y="600" font-size="16" fill="#64748b" text-anchor="end">stackbrook.com</text>
+</svg>
