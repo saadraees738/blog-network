@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" font-family="DejaVu Sans, Arial, sans-serif">
+<rect width="1200" height="630" fill="#0f172a"/>
+<text x="60" y="70" font-size="34" font-weight="700" fill="#f8fafc">Cancel vs pause on YouTube TV: what the help pages say</text>
+<text x="60" y="108" font-size="20" fill="#94a3b8">Based on YouTube TV Help pages read 21 Dec 2026</text>
+<rect x="60" y="150" width="520" height="400" rx="16" fill="#1e293b" stroke="#fb923c" stroke-width="3"/>
+<text x="90" y="200" font-size="30" font-weight="700" fill="#fb923c">Cancel</text>
+<g font-size="22" fill="#e2e8f0">
+<text x="90" y="250">Access continues to end of paid period</text>
+<text x="90" y="295">Add-on networks lost after that</text>
+<text x="90" y="340">Recordings expire after 21 days</text>
+<text x="90" y="385">Restart may lose promo prices</text>
+<text x="90" y="430">No refund for part of a billing period</text>
+<text x="90" y="475">Cancels Sunday Ticket renewal too</text>
+</g>
+<rect x="620" y="150" width="520" height="400" rx="16" fill="#1e293b" stroke="#38bdf8" stroke-width="3"/>
+<text x="650" y="200" font-size="30" font-weight="700" fill="#38bdf8">Pause</text>
+<g font-size="22" fill="#e2e8f0">
+<text x="650" y="250">Starts after current billing cycle ends</text>
+<text x="650" y="295">Up to 6 months (web, Android: 4 wk min)</text>
+<text x="650" y="340">No access, no new recordings meanwhile</text>
+<text x="650" y="385">Old recordings kept (9-month expiry)</text>
+<text x="650" y="430">Normal monthly price when it ends</text>
+<text x="650" y="475">Cannot be extended, can be re-paused</text>
+</g>
+<text x="60" y="600" font-size="18" fill="#94a3b8">Chart created by Stackbrook from the cited pages.</text>
+</svg>

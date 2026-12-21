@@ -39,6 +39,7 @@ POSTS={
  'amazon-prime-settlement-200-refund-who-qualifies':('Subscriptions','Amazon Prime refund: up to $200'),
 'punchbowl-evite-paperless-post-invite-scam-how-to-check':('Online Safety','Fake party invite? Check first'),
 'how-to-cancel-spotify-premium':('Music Apps','How to cancel Spotify Premium'),
+'how-to-cancel-youtube-tv':('Subscriptions','How to cancel YouTube TV'),
 'hermes-agent-what-it-is-cost-install-safety':('AI Agents','What is Hermes Agent?'),
 'gemini-3-5-pro-release-status-what-to-use-instead':('AI Models','Gemini 3.5 Pro: status'),
 'chatgpt-christmas-photo-how-to-make-one':('AI Images','ChatGPT Christmas photo'),
