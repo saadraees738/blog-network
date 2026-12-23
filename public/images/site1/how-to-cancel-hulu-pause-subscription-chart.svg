@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" font-family="Arial, Helvetica, sans-serif">
+<rect width="1200" height="630" fill="#f7f8fb"/>
+<text x="600" y="58" text-anchor="middle" font-size="34" font-weight="700" fill="#14213d">How to cancel Hulu: who bills you?</text>
+<text x="600" y="92" text-anchor="middle" font-size="20" fill="#4a5568">Check Payment Information on your Account page</text>
+<rect x="60" y="120" width="1080" height="56" fill="#14213d"/>
+<text x="90" y="156" font-size="23" font-weight="700" fill="#ffffff">Billed by</text>
+<text x="400" y="156" font-size="23" font-weight="700" fill="#ffffff">Where to cancel</text>
+<text x="880" y="156" font-size="23" font-weight="700" fill="#ffffff">Pause possible?</text>
+<g font-size="22" fill="#14213d">
+<rect x="60" y="176" width="1080" height="58" fill="#e6f4ea"/>
+<text x="90" y="213" font-weight="700">Hulu (card)</text><text x="400" y="213">Hulu Account page</text><text x="880" y="213">If eligible, 12 weeks</text>
+<rect x="60" y="234" width="1080" height="58" fill="#ffffff"/>
+<text x="90" y="271" font-weight="700">Amazon</text><text x="400" y="271">Hulu.com or Amazon Pay</text><text x="880" y="271">Up to 12 weeks</text>
+<rect x="60" y="292" width="1080" height="58" fill="#e6f4ea"/>
+<text x="90" y="329" font-weight="700">Roku</text><text x="400" y="329">Hulu.com</text><text x="880" y="329">Up to 12 weeks</text>
+<rect x="60" y="350" width="1080" height="58" fill="#ffffff"/>
+<text x="90" y="387" font-weight="700">Apple</text><text x="400" y="387">Through Apple</text><text x="880" y="387">Not offered</text>
+<rect x="60" y="408" width="1080" height="58" fill="#e6f4ea"/>
+<text x="90" y="445" font-weight="700">Google</text><text x="400" y="445">Through Google</text><text x="880" y="445">Not offered</text>
+<rect x="60" y="466" width="1080" height="58" fill="#ffffff"/>
+<text x="90" y="503" font-weight="700">Disney</text><text x="400" y="503">disneyplus.com/account</text><text x="880" y="503">Not offered</text>
+<rect x="60" y="524" width="1080" height="58" fill="#e6f4ea"/>
+<text x="90" y="561" font-weight="700">Spotify</text><text x="400" y="561">Spotify: Your Services</text><text x="880" y="561">Not offered</text>
+</g>
+<rect x="60" y="120" width="1080" height="462" fill="none" stroke="#14213d" stroke-width="2"/>
+<text x="600" y="612" text-anchor="middle" font-size="17" fill="#4a5568">Source: Hulu Help pages, read 23 Dec 2026. Access runs to the end of the billing cycle.</text>
+</svg>
