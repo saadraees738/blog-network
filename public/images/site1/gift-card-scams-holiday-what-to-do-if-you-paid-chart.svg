@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" font-family="Arial, Helvetica, sans-serif">
+<rect width="1200" height="630" fill="#f7f8fb"/>
+<text x="600" y="52" text-anchor="middle" font-size="32" font-weight="700" fill="#14213d">Paid a scammer with a gift card? Call the card company</text>
+<text x="600" y="84" text-anchor="middle" font-size="19" fill="#4a5568">Phone numbers as listed on the FTC gift card scam page (check the card or issuer site if yours differs)</text>
+<rect x="120" y="108" width="960" height="46" fill="#14213d"/>
+<text x="150" y="139" font-size="21" font-weight="700" fill="#ffffff">Card</text>
+<text x="560" y="139" font-size="21" font-weight="700" fill="#ffffff">Fraud contact listed by the FTC</text>
+<rect x="120" y="154" width="960" height="46" fill="#ffffff"/>
+<text x="150" y="185" font-size="21" fill="#14213d">Amazon</text><text x="560" y="185" font-size="21" fill="#14213d">1 (888) 280-4331</text>
+<rect x="120" y="200" width="960" height="46" fill="#eef1f7"/>
+<text x="150" y="231" font-size="21" fill="#14213d">Apple / iTunes</text><text x="560" y="231" font-size="21" fill="#14213d">1 (800) 275-2273</text>
+<rect x="120" y="246" width="960" height="46" fill="#ffffff"/>
+<text x="150" y="277" font-size="21" fill="#14213d">Best Buy</text><text x="560" y="277" font-size="21" fill="#14213d">1 (888) 237-8289</text>
+<rect x="120" y="292" width="960" height="46" fill="#eef1f7"/>
+<text x="150" y="323" font-size="21" fill="#14213d">Target</text><text x="560" y="323" font-size="21" fill="#14213d">1 (800) 544-2943</text>
+<rect x="120" y="338" width="960" height="46" fill="#ffffff"/>
+<text x="150" y="369" font-size="21" fill="#14213d">Walmart</text><text x="560" y="369" font-size="21" fill="#14213d">1 (888) 537-5503</text>
+<rect x="120" y="384" width="960" height="46" fill="#eef1f7"/>
+<text x="150" y="415" font-size="21" fill="#14213d">Vanilla</text><text x="560" y="415" font-size="21" fill="#14213d">1 (833) 322-6760</text>
+<rect x="120" y="430" width="960" height="46" fill="#ffffff"/>
+<text x="150" y="461" font-size="21" fill="#14213d">Visa</text><text x="560" y="461" font-size="21" fill="#14213d">1 (800) 847-2911</text>
+<rect x="120" y="476" width="960" height="46" fill="#eef1f7"/>
+<text x="150" y="507" font-size="21" fill="#14213d">Google Play and Steam</text><text x="560" y="507" font-size="21" fill="#14213d">Online support page, no phone listed</text>
+<rect x="120" y="540" width="960" height="52" rx="8" fill="#fff4e5" stroke="#dd6b20" stroke-width="2"/>
+<text x="600" y="573" text-anchor="middle" font-size="22" font-weight="700" fill="#7b341e">Then report it to the FTC at ReportFraud.ftc.gov</text>
+</svg>
