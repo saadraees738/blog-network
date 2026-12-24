@@ -43,6 +43,7 @@ POSTS={
 'how-to-cancel-youtube-tv':('Subscriptions','How to cancel YouTube TV'),
     'how-to-cancel-peacock':('Streaming','How to cancel Peacock'),
     'how-to-cancel-hulu-pause-subscription':('Streaming','How to cancel or pause Hulu'),
+    'how-to-redeem-gift-card-apple-google-play-playstation-nintendo':('Shopping','How to redeem a gift card'),
 'hermes-agent-what-it-is-cost-install-safety':('AI Agents','What is Hermes Agent?'),
 'gemini-3-5-pro-release-status-what-to-use-instead':('AI Models','Gemini 3.5 Pro: status'),
 'chatgpt-christmas-photo-how-to-make-one':('AI Images','ChatGPT Christmas photo'),

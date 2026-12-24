@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" font-family="Arial, Helvetica, sans-serif">
+<rect width="1200" height="630" fill="#f7f8fb"/>
+<text x="600" y="58" text-anchor="middle" font-size="34" font-weight="700" fill="#14213d">How long is the code on your gift card?</text>
+<text x="600" y="94" text-anchor="middle" font-size="20" fill="#4a5568">Characters in the redeem code, from each company's help page</text>
+<g font-size="24" fill="#14213d">
+<text x="60" y="214" font-weight="700">Apple</text>
+<rect x="300" y="170" width="720" height="62" fill="#2a9d8f"/>
+<text x="1040" y="212" font-weight="700">16</text>
+<text x="60" y="324" font-weight="700">Google Play</text>
+<rect x="300" y="280" width="720" height="62" fill="#2a9d8f"/>
+<text x="1040" y="322" font-weight="700">16*</text>
+<text x="60" y="434" font-weight="700">Nintendo</text>
+<rect x="300" y="390" width="720" height="62" fill="#2a9d8f"/>
+<text x="1040" y="432" font-weight="700">16</text>
+<text x="60" y="544" font-weight="700">PlayStation</text>
+<rect x="300" y="500" width="540" height="62" fill="#e9a23b"/>
+<text x="860" y="542" font-weight="700">12</text>
+</g>
+<text x="60" y="600" font-size="18" fill="#4a5568">*Google says typically 16; some digital codes differ. A PlayStation 10-digit code is a discount code. Read 24 Dec 2026.</text>
+</svg>
