@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" font-family="Arial, Helvetica, sans-serif">
+<rect width="1200" height="630" fill="#f7f8fb"/>
+<text x="600" y="56" text-anchor="middle" font-size="34" font-weight="700" fill="#14213d">Windows antivirus options at a glance</text>
+<text x="600" y="92" text-anchor="middle" font-size="20" fill="#4a5568">What each company's own page says (read 24 Dec 2026)</text>
+<g font-size="22" fill="#14213d">
+<rect x="40" y="120" width="1120" height="56" fill="#14213d"/>
+<g fill="#fff" font-weight="700"><text x="60" y="156">Option</text><text x="330" y="156">Platforms</text><text x="600" y="156">Extras named on page</text><text x="890" y="156">Not in the plan</text></g>
+<rect x="40" y="176" width="1120" height="110" fill="#e6f4f1"/>
+<text x="60" y="222" font-weight="700">Windows Security</text><text x="60" y="254" font-size="18" fill="#4a5568">built into Windows</text>
+<text x="330" y="222">Windows</text>
+<text x="600" y="214" font-size="19">8 areas incl. firewall,</text><text x="600" y="240" font-size="19">family options</text>
+<text x="890" y="222" font-size="19">Price not stated</text>
+<rect x="40" y="286" width="1120" height="110" fill="#ffffff"/>
+<text x="60" y="332" font-weight="700">Bitdefender Free</text><text x="60" y="364" font-size="18" fill="#4a5568">free to use, forever</text>
+<text x="330" y="332">Windows only</text>
+<text x="600" y="324" font-size="19">Basic ransomware</text><text x="600" y="350" font-size="19">protection, 200 MB VPN/day</text>
+<text x="890" y="324" font-size="19">Anti-tracking, social</text><text x="890" y="350" font-size="19">network protection,</text><text x="890" y="376" font-size="19">full-system analysis</text>
+<rect x="40" y="396" width="1120" height="110" fill="#fdf3e1"/>
+<text x="60" y="442" font-weight="700">Avast Free Antivirus</text><text x="60" y="474" font-size="18" fill="#4a5568">Avast One with Free Antivirus</text>
+<text x="330" y="442">Win, Mac, Android, iOS</text>
+<text x="600" y="434" font-size="19">Email shield, hack alerts,</text><text x="600" y="460" font-size="19">Wi-Fi scanner</text>
+<text x="890" y="442" font-size="19">Paid features not stated</text>
+</g>
+<text x="40" y="560" font-size="18" fill="#4a5568">Companies' own claims; no independent tests were read.</text>
+<text x="40" y="590" font-size="18" fill="#4a5568">Source: Microsoft Support, Bitdefender and Avast pages.</text>
+</svg>
