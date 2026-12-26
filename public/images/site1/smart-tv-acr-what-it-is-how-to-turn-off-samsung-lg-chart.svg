@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" font-family="Arial, Helvetica, sans-serif">
+<rect width="1200" height="630" fill="#f7f8fb"/>
+<text x="600" y="58" text-anchor="middle" font-size="34" font-weight="700" fill="#14213d">Smart TV ACR: what each maker says</text>
+<text x="600" y="92" text-anchor="middle" font-size="20" fill="#4a5568">From Samsung US support and LG US statement (12 Sep 2026)</text>
+<rect x="60" y="120" width="1080" height="60" rx="10" fill="#14213d"/>
+<text x="90" y="158" font-size="22" font-weight="700" fill="#fff">Question</text>
+<text x="450" y="158" font-size="22" font-weight="700" fill="#fff">Samsung says</text>
+<text x="820" y="158" font-size="22" font-weight="700" fill="#fff">LG says</text>
+<rect x="60" y="190" width="1080" height="90" rx="8" fill="#e6f4ea"/>
+<text x="90" y="242" font-size="21" font-weight="700" fill="#22543d">Is ACR optional?</text>
+<text x="450" y="242" font-size="20" fill="#22543d">Yes, opt-in</text>
+<text x="820" y="242" font-size="20" fill="#22543d">Yes, off by default</text>
+<rect x="60" y="290" width="1080" height="90" rx="8" fill="#eef2ff"/>
+<text x="90" y="342" font-size="21" font-weight="700" fill="#2a3a8c">How to turn off?</text>
+<text x="450" y="342" font-size="20" fill="#2a3a8c">Settings menu</text>
+<text x="820" y="342" font-size="20" fill="#2a3a8c">TV settings, any time</text>
+<rect x="60" y="390" width="1080" height="90" rx="8" fill="#fff4e0"/>
+<text x="90" y="442" font-size="21" font-weight="700" fill="#7b341e">Exact menu steps?</text>
+<text x="450" y="442" font-size="20" fill="#7b341e">Not given</text>
+<text x="820" y="442" font-size="20" fill="#7b341e">Not given</text>
+<rect x="60" y="490" width="1080" height="90" rx="8" fill="#f1f5f9"/>
+<text x="90" y="542" font-size="21" font-weight="700" fill="#334155">Features lost if off?</text>
+<text x="450" y="542" font-size="20" fill="#334155">Not stated</text>
+<text x="820" y="542" font-size="20" fill="#334155">Some voice features</text>
+</svg>
