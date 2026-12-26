@@ -1,0 +1,110 @@
+---
+title: 'How to fix a Windows update error (Microsoft''s steps)'
+description: 'Windows update failed or stuck? Follow Microsoft''s own fixes in order - troubleshooter, free space, date and time, cache reset - and see what common error codes mean.'
+status: published
+queueReason: ''
+publishDate: 2026-12-26
+lastVerified: 2026-12-26
+category: PC How-Tos
+author: saad-r
+heroImage: /images/site1/how-to-fix-windows-update-error-cover.jpg
+heroAlt: 'Generated flat illustration of a laptop on a tidy desk with a glowing check mark on its screen, used as a background for a Windows update error guide'
+imageCredit: 'Cover image generated with AI (FLUX.1 schnell via Cloudflare Workers AI); title and layout added by Stackbrook'
+affiliateLinks: false
+testedFirstHand: false
+quickAnswer: 'To fix a Windows update error, run the Windows Update troubleshooter first (Start, Settings, System, Troubleshoot, Other troubleshooters, Windows Update, Run). If that does not help, check your internet connection, unplug extra devices, make sure the date and time are set automatically, free up disk space, then select Check for updates again and restart. Back up your files before trying fixes (stored copies of Microsoft Support pages, December 2026).'
+sources:
+  - title: 'Troubleshoot problems updating Windows (Microsoft Support)'
+    url: https://support.microsoft.com/en-us/windows/deployment/updates-lifecycle/troubleshoot-problems-updating-windows
+    accessed: 2026-12-26
+  - title: 'Get help with Windows upgrade and installation errors (Microsoft Support)'
+    url: https://support.microsoft.com/en-us/windows/deployment/install-upgrade/get-help-with-windows-upgrade-and-installation-errors
+    accessed: 2026-12-26
+  - title: 'Windows Update: FAQ (Microsoft Support)'
+    url: https://support.microsoft.com/en-us/windows/deployment/updates-lifecycle/windows-update-faq
+    accessed: 2026-12-26
+  - title: 'Free up space for Windows updates (Microsoft Support)'
+    url: https://support.microsoft.com/en-us/windows/deployment/updates-lifecycle/free-up-space-for-windows-updates
+    accessed: 2026-12-26
+  - title: 'Install Windows Updates (Microsoft Support)'
+    url: https://support.microsoft.com/en-us/windows/deployment/updates-lifecycle/install-windows-updates
+    accessed: 2026-12-26
+factCheck:
+  status: passed
+  reviewStatus: approved
+  notes: 'Drafted by Claude. One independent AI review round (REVISE with 11 findings: 2 high, 6 medium, 3 low; all applied, including removal of one quote the reviewer could not find on a cited page). Fetches returned stored copies dated 22-25 December 2026, so live page wording was not checked and exact button labels were verified only through summarised fetches. Not verified - whether the live pages differ, Windows 10 end-of-support dates (not covered), DISM and SFC placement in the advanced section.'
+---
+
+If a Windows update keeps failing, stalls at a percentage, or shows a code that starts with "0x", you can usually fix it with a short list of steps that Microsoft publishes. This guide puts those steps in plain words and mostly in the order Microsoft gives them, so you start with the easy, safe fixes and only go deeper if you need to. Microsoft's main troubleshooting page says it applies to Windows 11 and Windows 10, and this guide is based on that page and four other Microsoft Support pages.
+
+*Disclosure: this post was drafted by Claude, an AI assistant made by Anthropic, and checked by a separate AI reviewer against the cited pages for figures, dates and wording; its findings were applied before publishing. It is not a full human review. Stackbrook did not test these steps and has no affiliate relationship with any company named here at the time of writing. The header image is AI-generated. This is general information, not a substitute for help from Microsoft Support or a trusted repair person.*
+
+## Before you start
+
+Two quick rules keep a small problem from becoming a big one.
+
+1. **Back up your personal files.** Microsoft's troubleshooting page tells you to make sure you back up your personal files before you try fixes. Copy photos and documents to a USB drive or a cloud folder first.
+2. **Plug in a laptop and restart once.** The Windows Update FAQ recommends keeping laptops and tablets plugged in when you are not using them, so updates have enough power to finish. A normal restart and another try is a fair first move before anything else.
+
+The menu names below are the Windows 11 ones as Microsoft writes them. Menu names on Windows 10 may differ a little. The copies of Microsoft's pages we read were stored copies, so wording on the live pages may have changed since.
+
+## Fix it in this order
+
+This is Microsoft's general list, shortened. Try one step, then check for updates again before moving on.
+
+1. **Run the Windows Update troubleshooter.** Go to Start, Settings, System, Troubleshoot, Other troubleshooters. Find Windows Update and select Run, then follow the prompts. Microsoft says it will attempt to fix most of the problems automatically.
+2. **Check your internet.** Go to Start, Settings, Network & Internet, Wi-Fi. If the network is disconnected, reconnect. If your Wi-Fi itself is the problem, our guide to [changing your Wi-Fi password](/posts/how-to-change-wifi-password) may help you get back online.
+3. **Make sure you are an administrator.** Some updates need administrator access.
+4. **Unplug devices you do not need.** Microsoft suggests disconnecting external storage, docks and other extras, then trying the update again.
+5. **Check the date and time.** Go to Start, Settings, Time & language, Date & time. Turn on "Set time automatically" and "Set time zone automatically". If needed, select Sync now under Additional settings.
+6. **Update drivers.** Microsoft suggests updating third-party drivers from the hardware maker's website.
+7. **Free up disk space.** More on this in the next section.
+8. **Check for updates again.** Go to Start, Settings, Windows Update, Check for updates. Check again, and repeat until Windows says you are up to date.
+9. **Restart the proper way.** Select Start, Power, then "Update and restart" or "Update and shut down".
+
+**For confident users only: clearing the update cache.** Microsoft's list also includes this step, which sits between unplugging devices and checking the date and time. It means stopping the Windows Update service in the Services tool, emptying (not removing) the folder Microsoft names, SoftwareDistribution, inside the Windows folder, and starting the service again. Never delete files anywhere else in the Windows folder. If you are not sure what any of that means, skip it and ask for help, and keep your backup.
+
+## Check your free space
+
+Microsoft lists low disk space behind several of its error codes, so it is worth checking early. Microsoft's "Free up space for Windows updates" page gives rough sizes. A feature update typically needs "6 GB – 11 GB or more" of free space, while a monthly quality update needs 2 GB to 3 GB or more. Separately, the troubleshooting page says a device needs at least 16 GB free to upgrade a 32-bit system or 20 GB for a 64-bit system.
+
+![Horizontal bars showing the free space Microsoft lists for quality updates, feature updates, external storage and a 64-bit upgrade](/images/site1/how-to-fix-windows-update-error-chart.svg)
+*Chart created by Stackbrook from the cited pages.*
+
+To clear space the way Microsoft describes, go to Start, Settings, System, Storage. Turn on Storage Sense, which Microsoft says can automatically remove temporary files. You can also open Cleanup recommendations, tick the items you want gone, and select Clean up. The page also describes an external storage option that needs at least 10 GB of free space, set up under Start, Settings, Windows Update through a "Fix issues" option when it appears.
+
+## What common error codes mean
+
+If your update shows a code (a string starting with "0x"), look for it below. These are some of the codes in the table on Microsoft's troubleshooting page. If yours is not listed, start with the troubleshooter anyway.
+
+| Error code | What Microsoft says it means | What it suggests |
+| --- | --- | --- |
+| 0x8007000d | Update files or the cache are corrupt | Run the troubleshooter, then clear the cache (confident users only, see above) |
+| 0x800705b4 | Update took too long or was interrupted | Check your connection, temporarily turn off antivirus or firewall, restart |
+| 0x80240034 | Update is stuck | Make sure the Windows Update service is running, then run the troubleshooter |
+| 0x800f0922 | Not enough disk space, or a problem with Windows components | Free space and turn off any VPN |
+| 0x80070057 or 0x80080005 | Corrupted files or settings | Run the System File Checker, then the troubleshooter |
+| 0xC1900101 | An incompatible driver | Update the network and display drivers (Microsoft's page has advanced steps too) |
+| 0x80070005 | Access denied | Check you are an administrator, temporarily turn off antivirus or firewall |
+| 0x80070002 | Failed to install | Restart, run the troubleshooter, check disk space |
+
+Microsoft's separate "upgrade and installation errors" page lists more codes, and it describes a few of them differently, for example 0x800F0922 and 0x8007000d. Because the pages do not match exactly, treat the table as a starting point and begin with the troubleshooter and free space either way. If an update says "We couldn't complete the updates. Undoing changes" (the full message also says not to turn off your computer), Microsoft says to find the code under Start, Settings, Windows Update, Update history and then contact Microsoft support.
+
+If you turn off antivirus or a firewall (the program that filters internet traffic) for a fix, turn it back on afterwards. If you want to know whether the built-in protection is enough on its own, see our guide to [free antivirus for Windows](/posts/best-free-antivirus-windows-is-windows-security-enough).
+
+## When to stop and ask for help
+
+Microsoft also lists advanced steps, such as renaming the update folders and checking the drive with chkdsk in an administrator Command Prompt. The page says to try these only if you are comfortable with the command line. If you are not, this is a good point to stop, keep your backup safe, and ask Microsoft Support, your PC maker or a trusted repair shop.
+
+Two more tips from the FAQ may save you trouble. You can pause updates under Start, Settings, Windows Update, then "Pause updates", but once the pause limit is reached you must install the latest updates before you can pause again. And to avoid surprise restarts, you can choose "Schedule the restart" and pick a time. Microsoft says Windows will try to restart when you are not using the device.
+
+## Who this is for and what to do
+
+- **Update just failed once:** restart, then select Check for updates again.
+- **It fails every time:** run the troubleshooter, then check free space and the date and time.
+- **You see a code:** look it up in the table, try the matching step, and use the Update history page to read the exact code.
+- **Nothing works:** keep your files backed up and contact Microsoft Support or a repair professional rather than trying advanced steps.
+
+## What we could not confirm
+
+We read only Microsoft's stored support pages, so we cannot say how long any step will take on your PC, and we did not test them. The FAQ page gives no number for how long a pause lasts. Windows screens change between versions, so your menu names may differ slightly. We did not cover Windows 10 end-of-support questions, which are outside these pages.

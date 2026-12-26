@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" font-family="Helvetica, Arial, sans-serif">
+<rect width="1200" height="630" fill="#f7fafc"/>
+<text x="60" y="80" font-size="38" font-weight="700" fill="#12263a">How much free space does a Windows update need?</text>
+<text x="60" y="118" font-size="22" fill="#4a5a6a">Free space Microsoft says to have, in GB (stored copies of Microsoft Support pages, Dec 2026)</text>
+<line x1="400" y1="160" x2="400" y2="520" stroke="#d5dde5"/><text x="400" y="548" font-size="20" fill="#4a5a6a" text-anchor="middle">0 GB</text>
+<line x1="570" y1="160" x2="570" y2="520" stroke="#d5dde5"/><text x="570" y="548" font-size="20" fill="#4a5a6a" text-anchor="middle">5 GB</text>
+<line x1="740" y1="160" x2="740" y2="520" stroke="#d5dde5"/><text x="740" y="548" font-size="20" fill="#4a5a6a" text-anchor="middle">10 GB</text>
+<line x1="910" y1="160" x2="910" y2="520" stroke="#d5dde5"/><text x="910" y="548" font-size="20" fill="#4a5a6a" text-anchor="middle">15 GB</text>
+<line x1="1080" y1="160" x2="1080" y2="520" stroke="#d5dde5"/><text x="1080" y="548" font-size="20" fill="#4a5a6a" text-anchor="middle">20 GB</text>
+<text x="60" y="219" font-size="24" fill="#12263a">Monthly quality update</text>
+<rect x="400" y="185" width="68" height="50" rx="6" fill="#0f7b8a"/>
+<rect x="468" y="185" width="34" height="50" rx="6" fill="#7fc8d1"/>
+<text x="516" y="219" font-size="22" fill="#12263a">2 to 3 GB or more</text>
+<text x="60" y="304" font-size="24" fill="#12263a">Feature update</text>
+<rect x="400" y="270" width="204" height="50" rx="6" fill="#0f7b8a"/>
+<rect x="604" y="270" width="170" height="50" rx="6" fill="#7fc8d1"/>
+<text x="788" y="304" font-size="22" fill="#12263a">6 to 11 GB or more</text>
+<text x="60" y="389" font-size="24" fill="#12263a">Update using external storage</text>
+<rect x="400" y="355" width="340" height="50" rx="6" fill="#0f7b8a"/>
+<text x="754" y="389" font-size="22" fill="#12263a">at least 10 GB on the drive</text>
+<text x="60" y="474" font-size="24" fill="#12263a">Upgrade, 64-bit system</text>
+<rect x="400" y="440" width="680" height="50" rx="6" fill="#0f7b8a"/>
+<text x="1094" y="474" font-size="22" fill="#12263a">20 GB</text>
+<text x="60" y="595" font-size="18" fill="#4a5a6a">Dark bar = lower figure; light bar = range up to the higher figure. Source figures from two different pages, so compare with care.</text></svg>
