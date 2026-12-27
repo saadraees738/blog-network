@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" font-family="Arial, Helvetica, sans-serif">
+<defs><marker id="a" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto"><path d="M0,0 L12,6 L0,12 z" fill="#14213d"/></marker></defs>
+<rect width="1200" height="630" fill="#f7f8fb"/>
+<text x="600" y="56" text-anchor="middle" font-size="34" font-weight="700" fill="#14213d">Cancel HBO Max in 3 steps</text>
+<text x="600" y="90" text-anchor="middle" font-size="20" fill="#4a5568">The right place to cancel depends on who bills you</text>
+<rect x="50" y="130" width="320" height="250" rx="16" fill="#ffffff" stroke="#14213d" stroke-width="3"/>
+<text x="210" y="178" text-anchor="middle" font-size="30" font-weight="700" fill="#14213d">1. Find your biller</text>
+<g font-size="20" fill="#14213d" text-anchor="middle"><text x="210" y="225">Open the Subscription</text><text x="210" y="252">screen (web, app or TV)</text><text x="210" y="290">It shows who bills you.</text><text x="210" y="326">Or check your bank</text><text x="210" y="353">statement.</text></g>
+<rect x="440" y="130" width="320" height="250" rx="16" fill="#e6f4ea" stroke="#14213d" stroke-width="3"/>
+<text x="600" y="178" text-anchor="middle" font-size="30" font-weight="700" fill="#14213d">2. Cancel there</text>
+<g font-size="20" fill="#14213d" text-anchor="middle"><text x="600" y="225">Billed by HBO Max:</text><text x="600" y="252">hbomax.com/subscription</text><text x="600" y="290">Apple, Google, Roku, Amazon,</text><text x="600" y="317">Hulu, YouTube: cancel with</text><text x="600" y="344">that company instead.</text></g>
+<rect x="830" y="130" width="320" height="250" rx="16" fill="#ffffff" stroke="#14213d" stroke-width="3"/>
+<text x="990" y="178" text-anchor="middle" font-size="30" font-weight="700" fill="#14213d">3. Save proof</text>
+<g font-size="20" fill="#14213d" text-anchor="middle"><text x="990" y="225">Note the expiry date and</text><text x="990" y="252">keep the confirmation</text><text x="990" y="279">email.</text><text x="990" y="326">You can stream until the</text><text x="990" y="353">billing period ends.</text></g>
+<line x1="372" y1="255" x2="436" y2="255" stroke="#14213d" stroke-width="4" marker-end="url(#a)"/>
+<line x1="762" y1="255" x2="826" y2="255" stroke="#14213d" stroke-width="4" marker-end="url(#a)"/>
+<rect x="50" y="420" width="1100" height="130" rx="16" fill="#fff7e6" stroke="#b7791f" stroke-width="2"/>
+<text x="600" y="466" text-anchor="middle" font-size="24" font-weight="700" fill="#14213d">Deleting the app does not cancel your plan</text>
+<text x="600" y="502" text-anchor="middle" font-size="19" fill="#14213d">WarnerMedia and Apple billing pages: cancel at least 24 hours before your next billing date.</text>
+<text x="600" y="532" text-anchor="middle" font-size="19" fill="#14213d">Apple billing: no longer available to new or returning subscribers since 9 March 2026.</text>
+<text x="600" y="598" text-anchor="middle" font-size="17" fill="#4a5568">Source: HBO Max US help pages, read 27 Dec 2026.</text>
+</svg>
