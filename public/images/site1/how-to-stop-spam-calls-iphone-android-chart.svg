@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" font-family="Arial, Helvetica, sans-serif">
+<rect width="1200" height="630" fill="#f7f8fb"/>
+<text x="600" y="58" text-anchor="middle" font-size="34" font-weight="700" fill="#14213d">Where to switch on spam-call protection</text>
+<text x="600" y="92" text-anchor="middle" font-size="20" fill="#4a5568">Menu names as written on Apple, Google and FTC pages, checked 27 Dec 2026</text>
+<rect x="40" y="120" width="1120" height="52" rx="8" fill="#14213d"/>
+<g font-size="22" font-weight="700" fill="#ffffff"><text x="60" y="154">Phone</text><text x="360" y="154">Where to look</text><text x="720" y="154">What it is called</text></g>
+<rect x="40" y="180" width="1120" height="92" fill="#ffffff" stroke="#cbd5e0"/>
+<g font-size="22" fill="#14213d"><text x="60" y="234" font-weight="700">iPhone</text><text x="360" y="234">Settings > Apps > Phone</text><text x="720" y="234">Screen Unknown Callers, Call Filtering</text></g>
+<rect x="40" y="280" width="1120" height="92" fill="#e6f0fb" stroke="#cbd5e0"/>
+<g font-size="22" fill="#14213d"><text x="60" y="334" font-weight="700">Android (Google app)</text><text x="360" y="334">Phone > More > Settings</text><text x="720" y="334">Caller ID and spam, Blocked numbers</text></g>
+<rect x="40" y="380" width="1120" height="92" fill="#ffffff" stroke="#cbd5e0"/>
+<g font-size="22" fill="#14213d"><text x="60" y="434" font-weight="700">Pixel phones</text><text x="360" y="434">Phone > More > Settings</text><text x="720" y="434">Call Screen (where available)</text></g>
+<rect x="40" y="480" width="1120" height="92" fill="#e6f0fb" stroke="#cbd5e0"/>
+<g font-size="22" fill="#14213d"><text x="60" y="534" font-weight="700">Any phone</text><text x="360" y="534">donotcall.gov or 1-888-382-1222</text><text x="720" y="534">Do Not Call Registry (sales calls)</text></g>
+<text x="600" y="600" text-anchor="middle" font-size="18" fill="#4a5568">The Registry does not stop scam calls, says the FTC.</text></svg>
