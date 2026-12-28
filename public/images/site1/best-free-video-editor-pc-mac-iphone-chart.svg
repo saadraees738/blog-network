@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" font-family="DejaVu Sans, Arial, sans-serif">
+<rect width="1200" height="630" fill="#0f172a"/>
+<text x="60" y="68" font-size="34" font-weight="700" fill="#f8fafc">Which free video editor fits you?</text>
+<text x="60" y="104" font-size="19" fill="#94a3b8">Start at the left and follow your answer. Based on the vendors' own pages, read 28 Dec 2026.</text>
+<rect x="60" y="150" width="270" height="110" rx="14" fill="#1e293b" stroke="#60a5fa" stroke-width="3"/>
+<text x="195" y="195" font-size="22" font-weight="700" fill="#f8fafc" text-anchor="middle">What do you</text>
+<text x="195" y="226" font-size="22" font-weight="700" fill="#f8fafc" text-anchor="middle">edit on?</text>
+<g stroke="#64748b" stroke-width="3" fill="none"><path d="M330 205 H400"/><path d="M400 205 V190 M400 205 V345 M400 205 V500"/><path d="M400 190 H450 M400 345 H450 M400 500 H450"/></g>
+<rect x="450" y="140" width="300" height="100" rx="12" fill="#1e293b" stroke="#34d399" stroke-width="3"/>
+<text x="470" y="178" font-size="20" font-weight="700" fill="#34d399">iPhone or iPad</text>
+<text x="470" y="208" font-size="18" fill="#cbd5e1">Quick edits, no cost</text>
+<rect x="450" y="295" width="300" height="100" rx="12" fill="#1e293b" stroke="#fbbf24" stroke-width="3"/>
+<text x="470" y="333" font-size="20" font-weight="700" fill="#fbbf24">Windows or browser</text>
+<text x="470" y="363" font-size="18" fill="#cbd5e1">Simple, no install needed</text>
+<rect x="450" y="450" width="300" height="100" rx="12" fill="#1e293b" stroke="#f472b6" stroke-width="3"/>
+<text x="470" y="488" font-size="20" font-weight="700" fill="#f472b6">Mac, PC or Linux</text>
+<text x="470" y="518" font-size="18" fill="#cbd5e1">Want full control</text>
+<g stroke="#64748b" stroke-width="3"><path d="M750 190 H820"/><path d="M750 345 H820"/><path d="M750 500 H820"/></g>
+<rect x="820" y="140" width="320" height="100" rx="12" fill="#34d399" fill-opacity="0.15" stroke="#34d399" stroke-width="3"/>
+<text x="840" y="178" font-size="24" font-weight="700" fill="#f8fafc">iMovie</text>
+<text x="840" y="208" font-size="18" fill="#cbd5e1">Free from Apple</text>
+<rect x="820" y="295" width="320" height="100" rx="12" fill="#fbbf24" fill-opacity="0.15" stroke="#fbbf24" stroke-width="3"/>
+<text x="840" y="333" font-size="24" font-weight="700" fill="#f8fafc">Clipchamp</text>
+<text x="840" y="363" font-size="18" fill="#cbd5e1">Free export up to 1080p</text>
+<rect x="820" y="450" width="320" height="100" rx="12" fill="#f472b6" fill-opacity="0.15" stroke="#f472b6" stroke-width="3"/>
+<text x="840" y="488" font-size="24" font-weight="700" fill="#f8fafc">Resolve or Shotcut</text>
+<text x="840" y="518" font-size="18" fill="#cbd5e1">Resolve free: up to UHD, 60 fps</text>
+<text x="60" y="600" font-size="16" fill="#64748b">CapCut is free to start, but Pro items can add a watermark on export. Chart by Stackbrook.</text>
+</svg>
