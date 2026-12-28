@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" font-family="DejaVu Sans, Arial, sans-serif">
+<rect width="1200" height="630" fill="#0f172a"/>
+<text x="60" y="68" font-size="34" font-weight="700" fill="#f8fafc">What more iCloud space costs each month (US)</text>
+<text x="60" y="104" font-size="19" fill="#94a3b8">Every Apple Account gets 5 GB free. Paid plans are iCloud+. Source: Apple Support, read 28 Dec 2026.</text>
+<text x="60" y="184" font-size="24" font-weight="700" fill="#f8fafc">Free (5 GB)</text>
+<rect x="270" y="150" width="6" height="52" rx="8" fill="#64748b"/>
+<text x="292" y="186" font-size="26" font-weight="700" fill="#f8fafc">$0</text>
+<text x="60" y="256" font-size="24" font-weight="700" fill="#f8fafc">50 GB</text>
+<rect x="270" y="222" width="10" height="52" rx="8" fill="#34d399"/>
+<text x="296" y="258" font-size="26" font-weight="700" fill="#f8fafc">$0.99</text>
+<text x="60" y="328" font-size="24" font-weight="700" fill="#f8fafc">200 GB</text>
+<rect x="270" y="294" width="31" height="52" rx="8" fill="#34d399"/>
+<text x="317" y="330" font-size="26" font-weight="700" fill="#f8fafc">$2.99</text>
+<text x="60" y="400" font-size="24" font-weight="700" fill="#f8fafc">2 TB</text>
+<rect x="270" y="366" width="106" height="52" rx="8" fill="#60a5fa"/>
+<text x="392" y="402" font-size="26" font-weight="700" fill="#f8fafc">$9.99</text>
+<text x="60" y="472" font-size="24" font-weight="700" fill="#f8fafc">6 TB</text>
+<rect x="270" y="438" width="319" height="52" rx="8" fill="#fbbf24"/>
+<text x="605" y="474" font-size="26" font-weight="700" fill="#f8fafc">$29.99</text>
+<text x="60" y="544" font-size="24" font-weight="700" fill="#f8fafc">12 TB</text>
+<rect x="270" y="510" width="640" height="52" rx="8" fill="#f87171"/>
+<text x="926" y="546" font-size="26" font-weight="700" fill="#f8fafc">$59.99</text>
+<text x="60" y="600" font-size="17" fill="#94a3b8">Prices before any state tax. Billed monthly. Bars drawn to scale.</text>
+</svg>
