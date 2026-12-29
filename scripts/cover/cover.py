@@ -34,6 +34,7 @@ POSTS={
     'ios-27-parental-controls-how-to-set-up':('Phone How-Tos','iOS 27 parental controls'),
     'christmas-shipping-deadlines-2026-usps-ups':('Shopping','Christmas shipping deadlines 2026'),
     'how-to-transfer-data-to-new-iphone':('Phone How-Tos','Move to a new iPhone, step by step'),
+    'how-to-remove-malware-from-android-phone':('Online Safety','Remove malware from Android'),
     'how-to-back-up-iphone-icloud-computer':('Phone How-Tos','Back up your iPhone, step by step'),
     'youtube-recap-2026-how-to-see-it-why-not-showing':('Music Apps','YouTube Recap 2026: see yours'),
     'how-to-clear-cache-on-android':('Phone How-Tos','How to clear cache on Android'),
