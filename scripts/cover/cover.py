@@ -37,6 +37,7 @@ POSTS={
     'how-to-remove-malware-from-android-phone':('Online Safety','Remove malware from Android'),
     'how-to-back-up-iphone-icloud-computer':('Phone How-Tos','Back up your iPhone, step by step'),
     'youtube-recap-2026-how-to-see-it-why-not-showing':('Music Apps','YouTube Recap 2026: see yours'),
+    'free-stock-photos-no-attribution-rules':('PC How-Tos','Free stock photos: need credit?'),
     'how-to-clear-cache-on-android':('Phone How-Tos','How to clear cache on Android'),
     'apple-music-replay-2026-how-to-see-it-why-missing':('Music Apps','Apple Music Replay 2026: see yours'),
     'gemini-spark-tasks-in-gemini-free-how-to-turn-off':('AI Assistants','What happened to Gemini Spark?'),

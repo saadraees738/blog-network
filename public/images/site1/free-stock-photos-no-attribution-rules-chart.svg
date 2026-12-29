@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" font-family="DejaVu Sans, Arial, sans-serif">
+<rect width="1200" height="630" fill="#0f172a"/>
+<text x="60" y="68" font-size="34" font-weight="700" fill="#f8fafc">Credit is optional on all three sites. The limits differ.</text>
+<text x="60" y="104" font-size="19" fill="#94a3b8">From each site's own license page, read 29 Dec 2026. "Not listed" = the page does not mention it.</text>
+<rect x="420" y="140" width="240" height="64" rx="12" fill="#34d399"/><text x="540.0" y="182" font-size="28" font-weight="700" fill="#0f172a" text-anchor="middle">Unsplash</text>
+<rect x="670" y="140" width="240" height="64" rx="12" fill="#60a5fa"/><text x="790.0" y="182" font-size="28" font-weight="700" fill="#0f172a" text-anchor="middle">Pexels</text>
+<rect x="920" y="140" width="240" height="64" rx="12" fill="#fbbf24"/><text x="1040.0" y="182" font-size="28" font-weight="700" fill="#0f172a" text-anchor="middle">Pixabay</text>
+<text x="60" y="272" font-size="25" font-weight="700" fill="#f8fafc">Credit required?</text>
+<rect x="420" y="222" width="240" height="72" rx="12" fill="#1e293b" stroke="#34d399" stroke-width="3"/>
+<text x="540.0" y="267" font-size="24" fill="#f8fafc" text-anchor="middle">No</text>
+<rect x="670" y="222" width="240" height="72" rx="12" fill="#1e293b" stroke="#60a5fa" stroke-width="3"/>
+<text x="790.0" y="267" font-size="24" fill="#f8fafc" text-anchor="middle">No</text>
+<rect x="920" y="222" width="240" height="72" rx="12" fill="#1e293b" stroke="#fbbf24" stroke-width="3"/>
+<text x="1040.0" y="267" font-size="24" fill="#f8fafc" text-anchor="middle">No</text>
+<text x="60" y="358" font-size="25" font-weight="700" fill="#f8fafc">Sell unaltered copies?</text>
+<rect x="420" y="308" width="240" height="72" rx="12" fill="#1e293b" stroke="#34d399" stroke-width="3"/>
+<text x="540.0" y="353" font-size="24" fill="#f8fafc" text-anchor="middle">Not listed</text>
+<rect x="670" y="308" width="240" height="72" rx="12" fill="#1e293b" stroke="#60a5fa" stroke-width="3"/>
+<text x="790.0" y="353" font-size="24" fill="#f8fafc" text-anchor="middle">Banned</text>
+<rect x="920" y="308" width="240" height="72" rx="12" fill="#1e293b" stroke="#fbbf24" stroke-width="3"/>
+<text x="1040.0" y="353" font-size="19" fill="#f8fafc" text-anchor="middle">Banned (standalone)</text>
+<text x="60" y="444" font-size="25" font-weight="700" fill="#f8fafc">Use as a business name?</text>
+<rect x="420" y="394" width="240" height="72" rx="12" fill="#1e293b" stroke="#34d399" stroke-width="3"/>
+<text x="540.0" y="439" font-size="24" fill="#f8fafc" text-anchor="middle">Not listed</text>
+<rect x="670" y="394" width="240" height="72" rx="12" fill="#1e293b" stroke="#60a5fa" stroke-width="3"/>
+<text x="790.0" y="439" font-size="24" fill="#f8fafc" text-anchor="middle">Banned</text>
+<rect x="920" y="394" width="240" height="72" rx="12" fill="#1e293b" stroke="#fbbf24" stroke-width="3"/>
+<text x="1040.0" y="439" font-size="24" fill="#f8fafc" text-anchor="middle">Banned</text>
+<text x="60" y="530" font-size="25" font-weight="700" fill="#f8fafc">Limits on people?</text>
+<rect x="420" y="480" width="240" height="72" rx="12" fill="#1e293b" stroke="#34d399" stroke-width="3"/>
+<text x="540.0" y="525" font-size="24" fill="#f8fafc" text-anchor="middle">Not listed</text>
+<rect x="670" y="480" width="240" height="72" rx="12" fill="#1e293b" stroke="#60a5fa" stroke-width="3"/>
+<text x="790.0" y="525" font-size="24" fill="#f8fafc" text-anchor="middle">Yes</text>
+<rect x="920" y="480" width="240" height="72" rx="12" fill="#1e293b" stroke="#fbbf24" stroke-width="3"/>
+<text x="1040.0" y="525" font-size="24" fill="#f8fafc" text-anchor="middle">Yes</text>
+</svg>
