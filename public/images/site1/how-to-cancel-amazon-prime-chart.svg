@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" font-family="Arial, Helvetica, sans-serif">
+<defs><marker id="a" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto"><path d="M0,0 L12,6 L0,12 z" fill="#14213d"/></marker></defs>
+<rect width="1200" height="630" fill="#f7f8fb"/>
+<text x="600" y="56" text-anchor="middle" font-size="34" font-weight="700" fill="#14213d">Cancel Amazon Prime: two routes, same idea</text>
+<text x="600" y="90" text-anchor="middle" font-size="20" fill="#4a5568">Steps as described in Amazon's own guide (updated 10 July 2025); screens may differ</text>
+<text x="300" y="150" text-anchor="middle" font-size="26" font-weight="700" fill="#c2410c">On a computer</text>
+<text x="900" y="150" text-anchor="middle" font-size="26" font-weight="700" fill="#c2410c">In the Amazon app</text>
+<g font-size="20" fill="#14213d" text-anchor="middle">
+<rect x="90" y="175" width="420" height="80" rx="12" fill="#fff" stroke="#14213d" stroke-width="2"/><text x="300" y="222">1. Accounts &amp; Lists menu</text>
+<rect x="90" y="300" width="420" height="80" rx="12" fill="#fff" stroke="#14213d" stroke-width="2"/><text x="300" y="347">2. Prime Membership, then Manage</text>
+<rect x="90" y="425" width="420" height="80" rx="12" fill="#fed7aa" stroke="#c2410c" stroke-width="3"/><text x="300" y="472" font-weight="700">3. End Membership</text>
+<rect x="690" y="175" width="420" height="80" rx="12" fill="#fff" stroke="#14213d" stroke-width="2"/><text x="900" y="222">1. Tap Profile</text>
+<rect x="690" y="300" width="420" height="80" rx="12" fill="#fff" stroke="#14213d" stroke-width="2"/><text x="900" y="347">2. Manage Prime Membership</text>
+<rect x="690" y="425" width="420" height="80" rx="12" fill="#fed7aa" stroke="#c2410c" stroke-width="3"/><text x="900" y="472" font-weight="700">3. End Membership</text>
+</g>
+<g stroke="#14213d" stroke-width="3" marker-end="url(#a)"><line x1="300" y1="257" x2="300" y2="296"/><line x1="300" y1="382" x2="300" y2="421"/><line x1="900" y1="257" x2="900" y2="296"/><line x1="900" y1="382" x2="900" y2="421"/></g>
+<text x="600" y="570" text-anchor="middle" font-size="20" fill="#4a5568">Then follow the on-screen steps and keep the confirmation email</text>
+</svg>
