@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" font-family="DejaVu Sans, Arial, sans-serif">
+<rect width="1200" height="630" fill="#f8fafc"/>
+<text x="60" y="66" font-size="36" font-weight="bold" fill="#0f172a">Free note apps: what each page says</text>
+<text x="60" y="102" font-size="20" fill="#475569">Based on the vendor pages cited below, read 24 Oct to 31 Dec 2026. A dash means the page gave no figure.</text>
+<rect x="60" y="130" width="1080" height="54" fill="#0f172a"/>
+<g font-size="21" font-weight="bold" fill="#ffffff">
+<text x="80" y="164">App</text><text x="290" y="164">Works on</text><text x="560" y="164">Free price</text><text x="760" y="164">Storage figure</text><text x="990" y="164">Limit</text>
+</g>
+<g font-size="20" fill="#1e293b">
+<rect x="60" y="184" width="1080" height="96" fill="#eff6ff"/>
+<text x="80" y="226" font-weight="bold">Apple Notes</text><text x="80" y="254" font-size="16" fill="#475569">iCloud sync</text>
+<text x="290" y="226">iPhone, iPad, Mac,</text><text x="290" y="254">iCloud.com</text>
+<text x="560" y="240">None listed</text><text x="760" y="240">-</text><text x="990" y="226">Same Apple</text><text x="990" y="254">Account needed</text>
+<rect x="60" y="280" width="1080" height="96" fill="#f0fdf4"/>
+<text x="80" y="322" font-weight="bold">Google Keep</text><text x="80" y="350" font-size="16" fill="#475569">notes and lists</text>
+<text x="290" y="322">Android phones,</text><text x="290" y="350">tablets, computers</text>
+<text x="560" y="336">None listed</text><text x="760" y="336">-</text><text x="990" y="322">Lists, drawings,</text><text x="990" y="350">reminders</text>
+<rect x="60" y="376" width="1080" height="96" fill="#faf5ff"/>
+<text x="80" y="418" font-weight="bold">OneNote</text><text x="80" y="446" font-size="16" fill="#475569">web version</text>
+<text x="290" y="418">Web only, free</text><text x="290" y="446">Microsoft account</text>
+<text x="560" y="432">Free</text><text x="760" y="418">5 GB account</text><text x="760" y="446">cloud storage</text><text x="990" y="418">Desktop apps</text><text x="990" y="446">need a paid plan</text>
+<rect x="60" y="472" width="1080" height="96" fill="#fff7ed"/>
+<text x="80" y="514" font-weight="bold">Notion Free</text><text x="80" y="542" font-size="16" fill="#475569">pages and databases</text>
+<text x="290" y="514">"Every device"</text><text x="290" y="542">per Notion</text>
+<text x="560" y="528">$0</text><text x="760" y="528">512 MB files</text><text x="990" y="514">5 MB per upload,</text><text x="990" y="542">7 days history</text>
+</g>
+<text x="60" y="600" font-size="16" fill="#475569">Chart created by Stackbrook from the cited pages. Prices and limits can change.</text>
+</svg>
