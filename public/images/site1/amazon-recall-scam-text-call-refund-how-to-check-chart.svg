@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" font-family="Inter,DejaVu Sans,Arial,sans-serif">
+<rect width="1200" height="630" fill="#0f172a"/>
+<text x="60" y="80" font-size="38" font-weight="700" fill="#ffffff">Got an Amazon recall text? Five safe steps</text>
+<text x="60" y="122" font-size="22" fill="#cbd5e1">Based on FTC and CPSC guidance. Follow in order.</text>
+<rect x="60" y="190" width="200" height="300" rx="16" fill="#1e293b" stroke="#fb923c" stroke-width="3"/>
+<circle cx="160" cy="240" r="30" fill="#fb923c"/><text x="160" y="252" font-size="34" font-weight="700" fill="#0f172a" text-anchor="middle">1</text>
+<text x="160" y="315" font-size="22" font-weight="700" fill="#ffffff" text-anchor="middle">Skip the link</text>
+<text x="160" y="355" font-size="17" fill="#cbd5e1" text-anchor="middle">Do not click</text>
+<text x="160" y="383" font-size="17" fill="#cbd5e1" text-anchor="middle">links in an</text>
+<text x="160" y="411" font-size="17" fill="#cbd5e1" text-anchor="middle">unexpected text</text>
+<text x="273" y="345" font-size="26" fill="#4ade80" text-anchor="middle">&#8594;</text>
+<rect x="286" y="190" width="200" height="300" rx="16" fill="#1e293b" stroke="#fb923c" stroke-width="3"/>
+<circle cx="386" cy="240" r="30" fill="#fb923c"/><text x="386" y="252" font-size="34" font-weight="700" fill="#0f172a" text-anchor="middle">2</text>
+<text x="386" y="315" font-size="22" font-weight="700" fill="#ffffff" text-anchor="middle">Do not reply</text>
+<text x="386" y="355" font-size="17" fill="#cbd5e1" text-anchor="middle">The FTC says not</text>
+<text x="386" y="383" font-size="17" fill="#cbd5e1" text-anchor="middle">to respond to it</text>
+<text x="499" y="345" font-size="26" fill="#4ade80" text-anchor="middle">&#8594;</text>
+<rect x="512" y="190" width="200" height="300" rx="16" fill="#1e293b" stroke="#fb923c" stroke-width="3"/>
+<circle cx="612" cy="240" r="30" fill="#fb923c"/><text x="612" y="252" font-size="34" font-weight="700" fill="#0f172a" text-anchor="middle">3</text>
+<text x="612" y="315" font-size="22" font-weight="700" fill="#ffffff" text-anchor="middle">Go to Amazon</text>
+<text x="612" y="355" font-size="17" fill="#cbd5e1" text-anchor="middle">Log in through</text>
+<text x="612" y="383" font-size="17" fill="#cbd5e1" text-anchor="middle">the app or site,</text>
+<text x="612" y="411" font-size="17" fill="#cbd5e1" text-anchor="middle">not the text</text>
+<text x="725" y="345" font-size="26" fill="#4ade80" text-anchor="middle">&#8594;</text>
+<rect x="738" y="190" width="200" height="300" rx="16" fill="#1e293b" stroke="#fb923c" stroke-width="3"/>
+<circle cx="838" cy="240" r="30" fill="#fb923c"/><text x="838" y="252" font-size="34" font-weight="700" fill="#0f172a" text-anchor="middle">4</text>
+<text x="838" y="315" font-size="22" font-weight="700" fill="#ffffff" text-anchor="middle">Search CPSC</text>
+<text x="838" y="355" font-size="17" fill="#cbd5e1" text-anchor="middle">Look up the</text>
+<text x="838" y="383" font-size="17" fill="#cbd5e1" text-anchor="middle">product at</text>
+<text x="838" y="411" font-size="17" fill="#cbd5e1" text-anchor="middle">CPSC.gov/Recalls</text>
+<text x="951" y="345" font-size="26" fill="#4ade80" text-anchor="middle">&#8594;</text>
+<rect x="964" y="190" width="200" height="300" rx="16" fill="#1e293b" stroke="#fb923c" stroke-width="3"/>
+<circle cx="1064" cy="240" r="30" fill="#fb923c"/><text x="1064" y="252" font-size="34" font-weight="700" fill="#0f172a" text-anchor="middle">5</text>
+<text x="1064" y="315" font-size="22" font-weight="700" fill="#ffffff" text-anchor="middle">Report, delete</text>
+<text x="1064" y="355" font-size="17" fill="#cbd5e1" text-anchor="middle">Forward to 7726</text>
+<text x="1064" y="383" font-size="17" fill="#cbd5e1" text-anchor="middle">or report at</text>
+<text x="1064" y="411" font-size="17" fill="#cbd5e1" text-anchor="middle">ReportFraud.ftc.gov</text>
+<text x="60" y="570" font-size="20" fill="#94a3b8">Chart created by Stackbrook from the cited FTC and CPSC pages. Accessed 1 Jan 2027.</text></svg>
