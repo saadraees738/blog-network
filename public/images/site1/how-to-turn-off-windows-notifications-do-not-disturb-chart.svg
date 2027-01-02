@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" font-family="Helvetica, Arial, sans-serif">
+<rect width="1200" height="630" fill="#f7fafc"/>
+<text x="60" y="76" font-size="38" font-weight="700" fill="#12263a">Three ways to quiet Windows notifications</text>
+<text x="60" y="112" font-size="22" fill="#4a5a6a">Menu paths as Microsoft Support describes them (Windows 11 and Windows 10 page)</text>
+<rect x="60" y="150" width="1080" height="110" rx="12" fill="#ffffff" stroke="#0f7b8a" stroke-width="2"/>
+<rect x="60" y="150" width="14" height="110" fill="#0f7b8a"/>
+<text x="96" y="190" font-size="26" font-weight="700" fill="#12263a">1. Everything off</text>
+<text x="96" y="232" font-size="23" fill="#12263a">Start, Settings, System, Notifications, then switch Notifications to Off</text>
+<rect x="60" y="285" width="1080" height="110" rx="12" fill="#ffffff" stroke="#e08a1e" stroke-width="2"/>
+<rect x="60" y="285" width="14" height="110" fill="#e08a1e"/>
+<text x="96" y="325" font-size="26" font-weight="700" fill="#12263a">2. One noisy app off</text>
+<text x="96" y="367" font-size="23" fill="#12263a">Settings, System, Notifications, pick the app, turn its notifications off (or banners only)</text>
+<rect x="60" y="420" width="1080" height="160" rx="12" fill="#ffffff" stroke="#5b6ee1" stroke-width="2"/>
+<rect x="60" y="420" width="14" height="160" fill="#5b6ee1"/>
+<text x="96" y="460" font-size="26" font-weight="700" fill="#12263a">3. Quiet for a while: Do Not Disturb</text>
+<text x="96" y="502" font-size="23" fill="#12263a">Click the clock or bell on the taskbar, then the bell with zZ. It stays on until you turn it off.</text>
+<text x="96" y="542" font-size="21" fill="#4a5a6a">Or set it to switch on by itself: at set times, when gaming, in full-screen apps, or after an update.</text>
+</svg>
